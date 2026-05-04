@@ -1,0 +1,75 @@
+{
+  "ver": "1.0.23",
+  "importer": "image",
+  "imported": true,
+  "uuid": "056442bb-ac35-438b-a010-1ab396208a3d",
+  "files": [
+    ".json",
+    ".png"
+  ],
+  "subMetas": {
+    "6c48a": {
+      "importer": "texture",
+      "uuid": "056442bb-ac35-438b-a010-1ab396208a3d@6c48a",
+      "displayName": "make_poker_bg",
+      "id": "6c48a",
+      "name": "texture",
+      "userData": {
+        "wrapModeS": "clamp-to-edge",
+        "wrapModeT": "clamp-to-edge",
+        "minfilter": "linear",
+        "magfilter": "linear",
+        "mipfilter": "none",
+        "anisotropy": 0,
+        "isUuid": true,
+        "imageUuidOrDatabaseUri": "056442bb-ac35-438b-a010-1ab396208a3d"
+      },
+      "ver": "1.0.21",
+      "imported": true,
+      "files": [
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "f9941": {
+      "importer": "sprite-frame",
+      "uuid": "056442bb-ac35-438b-a010-1ab396208a3d@f9941",
+      "displayName": "make_poker_bg",
+      "id": "f9941",
+      "name": "spriteFrame",
+      "userData": {
+        "trimType": "auto",
+        "trimThreshold": 1,
+        "rotated": false,
+        "offsetX": 0,
+        "offsetY": 0,
+        "trimX": 1,
+        "trimY": 1,
+        "width": 170,
+        "height": 258,
+        "rawWidth": 172,
+        "rawHeight": 260,
+        "borderTop": 47,
+        "borderBottom": 67,
+        "borderLeft": 37,
+        "borderRight": 31,
+        "packable": true,
+        "isUuid": true,
+        "imageUuidOrDatabaseUri": "056442bb-ac35-438b-a010-1ab396208a3d@6c48a",
+        "atlasUuid": ""
+      },
+      "ver": "1.0.9",
+      "imported": true,
+      "files": [
+        ".json"
+      ],
+      "subMetas": {}
+    }
+  },
+  "userData": {
+    "hasAlpha": true,
+    "type": "sprite-frame",
+    "redirect": "056442bb-ac35-438b-a010-1ab396208a3d@f9941",
+    "fixAlphaTransparencyArtifacts": false
+  }
+}

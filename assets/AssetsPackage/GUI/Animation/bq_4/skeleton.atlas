@@ -1,0 +1,132 @@
+
+skeleton.png
+size: 1024,2048
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+huabao
+  rotate: false
+  xy: 0, 415
+  size: 201, 208
+  orig: 201, 208
+  offset: 0, 0
+  index: -1
+huabao1
+  rotate: false
+  xy: 475, 1819
+  size: 190, 226
+  orig: 190, 226
+  offset: 0, 0
+  index: -1
+liuhai1
+  rotate: false
+  xy: 475, 1391
+  size: 127, 141
+  orig: 127, 141
+  offset: 0, 0
+  index: -1
+liuhai2
+  rotate: false
+  xy: 203, 520
+  size: 224, 103
+  orig: 224, 103
+  offset: 0, 0
+  index: -1
+liuhai3
+  rotate: false
+  xy: 667, 1888
+  size: 215, 157
+  orig: 215, 157
+  offset: 0, 0
+  index: -1
+meimao
+  rotate: true
+  xy: 435, 1124
+  size: 191, 20
+  orig: 191, 20
+  offset: 0, 0
+  index: -1
+shou1
+  rotate: false
+  xy: 475, 1320
+  size: 98, 69
+  orig: 98, 69
+  offset: 0, 0
+  index: -1
+shou2
+  rotate: false
+  xy: 0, 0
+  size: 129, 101
+  orig: 129, 101
+  offset: 0, 0
+  index: -1
+tou
+  rotate: false
+  xy: 0, 1317
+  size: 473, 728
+  orig: 473, 728
+  offset: 0, 0
+  index: -1
+toushi
+  rotate: false
+  xy: 884, 1907
+  size: 137, 138
+  orig: 137, 138
+  offset: 0, 0
+  index: -1
+xing
+  rotate: true
+  xy: 0, 625
+  size: 690, 433
+  orig: 690, 433
+  offset: 0, 0
+  index: -1
+xiuzi1
+  rotate: true
+  xy: 754, 1805
+  size: 81, 84
+  orig: 81, 84
+  offset: 0, 0
+  index: -1
+xiuzi2
+  rotate: false
+  xy: 667, 1818
+  size: 85, 68
+  orig: 85, 68
+  offset: 0, 0
+  index: -1
+yanjing1
+  rotate: true
+  xy: 203, 382
+  size: 136, 137
+  orig: 136, 137
+  offset: 0, 0
+  index: -1
+yanjing2
+  rotate: false
+  xy: 475, 1534
+  size: 125, 283
+  orig: 125, 283
+  offset: 0, 0
+  index: -1
+yifu
+  rotate: false
+  xy: 0, 252
+  size: 170, 161
+  orig: 170, 161
+  offset: 0, 0
+  index: -1
+zan
+  rotate: false
+  xy: 0, 103
+  size: 143, 147
+  orig: 143, 147
+  offset: 0, 0
+  index: -1
+zuiba
+  rotate: true
+  xy: 342, 407
+  size: 111, 105
+  orig: 111, 105
+  offset: 0, 0
+  index: -1

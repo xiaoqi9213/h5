@@ -1,0 +1,19 @@
+{
+  "ver": "4.0.23",
+  "importer": "javascript",
+  "imported": true,
+  "uuid": "96b0e45e-0b88-4b86-8f98-3c3f227c4a68",
+  "files": [
+    ".js"
+  ],
+  "subMetas": {},
+  "userData": {
+    "isPlugin": true,
+    "loadPluginInWeb": true,
+    "loadPluginInNative": true,
+    "loadPluginInEditor": true,
+    "simulateGlobals": [
+      "global"
+    ]
+  }
+}

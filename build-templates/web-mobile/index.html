@@ -1,0 +1,228 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+  <meta charset="utf-8">
+
+  <title>游戏名称</title>
+
+  <!--http://www.html5rocks.com/en/mobile/mobifying/-->
+  <meta name="viewport"
+    content="width=device-width,user-scalable=no,initial-scale=1,minimum-scale=1,maximum-scale=1,minimal-ui=true" />
+
+  <!--https://developer.apple.com/library/safari/documentation/AppleApplications/Reference/SafariHTMLRef/Articles/MetaTags.html-->
+  <meta name="apple-mobile-web-app-capable" content="yes">
+  <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+  <meta name="format-detection" content="telephone=no">
+
+  <!-- force webkit on 360 -->
+  <meta name="renderer" content="webkit" />
+  <meta name="force-rendering" content="webkit" />
+  <!-- force edge on IE -->
+  <meta http-equiv="X-UA-Compatible" content="IE=edge,chrome=1" />
+  <meta name="msapplication-tap-highlight" content="no">
+
+  <!-- force full screen on some browser -->
+  <meta name="full-screen" content="yes" />
+  <meta name="x5-fullscreen" content="true" />
+  <meta name="360-fullscreen" content="true" />
+
+  <!--fix fireball/issues/3568 -->
+  <!--<meta name="browsermode" content="application">-->
+  <meta name="x5-page-mode" content="app">
+
+  <!--<link rel="apple-touch-icon" href=".png" />-->
+  <!--<link rel="apple-touch-icon-precomposed" href=".png" />-->
+
+  <link rel="stylesheet" type="text/css" href="style.css" />
+  <style>
+    a, img {
+      -webkit-touch-callout: none;
+    }
+    #loadShade {
+      width: 100%; 
+      height: 100%; 
+      background: #0a0a1a; 
+      background-image: url('UILoading_bg.jpg');
+      background-size: cover;
+      background-position: center;
+      background-repeat: no-repeat;
+      position: fixed; 
+      left: 0; 
+      top: 0; 
+      display: flex; 
+      flex-direction: column; 
+      justify-content: center; 
+      align-items: center;
+      z-index: 1000;
+    }
+    #loadShade img {
+      position: fixed;
+      left: 50%;
+      top: 40%;
+      transform: translate(-50%, -50%);
+      filter: drop-shadow(0 4px 20px rgba(232, 93, 38, 0.5));
+    }
+    .shrimp-progress {
+      position: fixed;
+      left: 50%;
+      top: 50%;
+      transform: translate(-50%, 50px);
+      width: 260px;
+      height: 34px;
+      z-index: 1001;
+    }
+    .shrimp-track {
+      position: absolute;
+      bottom: 0;
+      left: 0;
+      width: 100%;
+      height: 8px;
+      background: rgba(255, 255, 255, 0.15);
+      border-radius: 4px;
+      overflow: hidden;
+      box-shadow: 0 2px 8px rgba(0, 0, 0, 0.3);
+    }
+    .shrimp-track-fill {
+      height: 100%;
+      width: 0%;
+      background: linear-gradient(90deg, #f7a836, #e85d26);
+      border-radius: 4px;
+      transition: width 0.3s ease;
+      animation: trackPulse 1.2s ease-in-out infinite;
+      box-shadow: 0 0 12px rgba(247, 168, 54, 0.6);
+    }
+    @keyframes trackPulse {
+      0%, 100% { opacity: 1; }
+      50% { opacity: 0.6; }
+    }
+    .shrimp-percent {
+      position: absolute;
+      top: 0;
+      left: 50%;
+      transform: translateX(-50%);
+      font-size: 14px;
+      color: #ffeedd;
+      white-space: nowrap;
+      text-shadow: 0 1px 6px rgba(0, 0, 0, 0.7);
+      font-weight: bold;
+    }
+    .load {
+      position: fixed;
+      width: 100%;
+      left: 50%;
+      top: 50%;
+      transform: translate(-50%, 95px);
+      font-size: 13px;
+      text-align: center;
+      color: #eeddcc;
+      transition: all 0.5s;
+      z-index: 1000;
+      text-shadow: 0 1px 6px rgba(0, 0, 0, 0.6);
+    }
+    .refreshTip {
+      color: rgba(255, 255, 255, 0.5);
+      font-size: 11px;
+    }
+    .refresh {
+      color: #f7a836;
+      text-decoration: underline;
+    }
+    #popup {
+      width: 100%;
+      height: 100%;
+      position: absolute;
+      left: 0;
+      top: 0;
+      display: none;
+      justify-content: center;
+      align-items: center;
+      z-index: 99;
+    }
+    #playEnd {
+      width: 0; 
+      height: 0; 
+      display: none; 
+      transition: width 0.5s, height 0.5s;
+    }
+    .close-play-end-btn {
+      width: 73px; height: 82px; position: absolute; left: 15px; top: 25px;
+    }
+    .close-play-end-btn:active {
+      width: 12px; height: 94px;
+    }
+  </style>
+</head>
+
+<body>
+  <div id="GameDiv">
+    <div id="Cocos3dGameContainer">
+      <canvas id="GameCanvas" oncontextmenu="event.preventDefault()" tabindex="0"></canvas>
+    </div>
+  </div>
+  <!--游戏加载中-->
+  <div id="loadShade">
+      <img src="picture/xlr_jiazai_animo-c294ac18de.gif" style="width:100px;">
+      <div class="shrimp-progress">
+          <div class="shrimp-percent" id="shrimpPercent">0%</div>
+          <div class="shrimp-track">
+              <div class="shrimp-track-fill" id="shrimpTrackFill"></div>
+          </div>
+      </div>
+      <div class="load">
+          <div id="load_text">游戏正在加载中...</div>
+          <div class="refreshTip">如果无法进入游戏， <a class="refresh" onclick="refresh()">点击刷新</a></div>
+      </div>
+  </div>
+  <!--分享弹框-->
+  <div id="popup">
+    <!--结算-->
+    <div id="playEnd">
+      <div style="width: 100%; height: 100%; position: relative;">
+        <img id="playEndImage" style="width: 100%;">
+        <img id="closePlayEnd" src="" class="close-play-end-btn">
+      </div>
+    </div>
+  </div>
+
+  <!-- Polyfills bundle. -->
+  <script src="src/polyfills.bundle.js" charset="utf-8"> </script>
+
+  <!-- SystemJS support. -->
+  <script src="src/system.bundle.js" charset="utf-8"> </script>
+
+  <!-- Import map -->
+  <script src="src/import-map.json" type="systemjs-importmap" charset="utf-8"> </script>
+
+  <script>
+    System.import('./index.js').catch(function (err) { console.error(err); })
+
+    function refresh() {
+      window.location.reload();
+    }
+
+    // 进度条更新函数
+    function updateHtmlProgress(percent) {
+      var fill = document.getElementById('shrimpTrackFill');
+      var text = document.getElementById('shrimpPercent');
+      var p = Math.min(percent, 100);
+      if (fill) fill.style.width = p + '%';
+      if (text) text.innerText = Math.floor(p) + '%';
+    }
+    window.updateHtmlProgress = updateHtmlProgress;
+
+    // 模拟初始进度（Cocos引擎加载阶段）
+    var fakeProgress = 0;
+    var fakeTimer = setInterval(function() {
+      fakeProgress += Math.random() * 3;
+      if (fakeProgress >= 30) {
+        clearInterval(fakeTimer);
+        fakeProgress = 30;
+      }
+      updateHtmlProgress(fakeProgress);
+    }, 200);
+  </script>
+
+</body>
+
+</html>

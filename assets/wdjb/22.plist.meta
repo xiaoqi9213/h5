@@ -1,0 +1,120 @@
+{
+  "ver": "1.0.6",
+  "importer": "sprite-atlas",
+  "imported": true,
+  "uuid": "04f8c713-d7ba-4719-a01f-0250d31773e0",
+  "files": [
+    ".json",
+    ".plist"
+  ],
+  "subMetas": {
+    "ed21d": {
+      "importer": "sprite-frame",
+      "uuid": "04f8c713-d7ba-4719-a01f-0250d31773e0@ed21d",
+      "displayName": "",
+      "id": "ed21d",
+      "name": "QQ图片20220824233705",
+      "userData": {
+        "trimType": "auto",
+        "trimThreshold": 1,
+        "rotated": false,
+        "offsetX": 0,
+        "offsetY": -17,
+        "trimX": 1,
+        "trimY": 1,
+        "width": 816,
+        "height": 1402,
+        "rawWidth": 828,
+        "rawHeight": 1436,
+        "borderTop": 0,
+        "borderBottom": 0,
+        "borderLeft": 0,
+        "borderRight": 0,
+        "packable": true,
+        "isUuid": true,
+        "imageUuidOrDatabaseUri": "af7bd676-2da4-4405-b591-f343d9bb5018@6c48a",
+        "atlasUuid": "04f8c713-d7ba-4719-a01f-0250d31773e0"
+      },
+      "ver": "1.0.9",
+      "imported": true,
+      "files": [
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "2c44e": {
+      "importer": "sprite-frame",
+      "uuid": "04f8c713-d7ba-4719-a01f-0250d31773e0@2c44e",
+      "displayName": "",
+      "id": "2c44e",
+      "name": "QQ图片20220824233705_0000_图层-6",
+      "userData": {
+        "trimType": "auto",
+        "trimThreshold": 1,
+        "rotated": false,
+        "offsetX": 0,
+        "offsetY": 0,
+        "trimX": 294,
+        "trimY": 1405,
+        "width": 78,
+        "height": 72,
+        "rawWidth": 78,
+        "rawHeight": 72,
+        "borderTop": 0,
+        "borderBottom": 0,
+        "borderLeft": 0,
+        "borderRight": 0,
+        "packable": true,
+        "isUuid": true,
+        "imageUuidOrDatabaseUri": "af7bd676-2da4-4405-b591-f343d9bb5018@6c48a",
+        "atlasUuid": "04f8c713-d7ba-4719-a01f-0250d31773e0"
+      },
+      "ver": "1.0.9",
+      "imported": true,
+      "files": [
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "d0c56": {
+      "importer": "sprite-frame",
+      "uuid": "04f8c713-d7ba-4719-a01f-0250d31773e0@d0c56",
+      "displayName": "",
+      "id": "d0c56",
+      "name": "QQ图片20220824233705_0001_图层-7",
+      "userData": {
+        "trimType": "auto",
+        "trimThreshold": 1,
+        "rotated": false,
+        "offsetX": 0,
+        "offsetY": 0,
+        "trimX": 1,
+        "trimY": 1405,
+        "width": 291,
+        "height": 111,
+        "rawWidth": 291,
+        "rawHeight": 111,
+        "borderTop": 0,
+        "borderBottom": 0,
+        "borderLeft": 0,
+        "borderRight": 0,
+        "packable": true,
+        "isUuid": true,
+        "imageUuidOrDatabaseUri": "af7bd676-2da4-4405-b591-f343d9bb5018@6c48a",
+        "atlasUuid": "04f8c713-d7ba-4719-a01f-0250d31773e0"
+      },
+      "ver": "1.0.9",
+      "imported": true,
+      "files": [
+        ".json"
+      ],
+      "subMetas": {}
+    }
+  },
+  "userData": {
+    "atlasTextureName": "22.png",
+    "format": 3,
+    "uuid": "04f8c713-d7ba-4719-a01f-0250d31773e0",
+    "textureUuid": "af7bd676-2da4-4405-b591-f343d9bb5018@6c48a"
+  }
+}

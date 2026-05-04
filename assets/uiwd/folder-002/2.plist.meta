@@ -1,0 +1,256 @@
+{
+  "ver": "1.0.6",
+  "importer": "sprite-atlas",
+  "imported": true,
+  "uuid": "e817869d-e23a-453e-8639-c62fca273d55",
+  "files": [
+    ".json",
+    ".plist"
+  ],
+  "subMetas": {
+    "79808": {
+      "importer": "sprite-frame",
+      "uuid": "e817869d-e23a-453e-8639-c62fca273d55@79808",
+      "displayName": "",
+      "id": "79808",
+      "name": "微信图片_20220812112352",
+      "userData": {
+        "trimType": "auto",
+        "trimThreshold": 1,
+        "rotated": true,
+        "offsetX": 0,
+        "offsetY": 0,
+        "trimX": 1703,
+        "trimY": 1068,
+        "width": 245,
+        "height": 94,
+        "rawWidth": 245,
+        "rawHeight": 94,
+        "borderTop": 0,
+        "borderBottom": 0,
+        "borderLeft": 0,
+        "borderRight": 0,
+        "packable": true,
+        "isUuid": true,
+        "imageUuidOrDatabaseUri": "f5f0c240-9b6e-4e0c-9232-b8f1da4829e4@6c48a",
+        "atlasUuid": "e817869d-e23a-453e-8639-c62fca273d55"
+      },
+      "ver": "1.0.9",
+      "imported": true,
+      "files": [
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "8cdfa": {
+      "importer": "sprite-frame",
+      "uuid": "e817869d-e23a-453e-8639-c62fca273d55@8cdfa",
+      "displayName": "",
+      "id": "8cdfa",
+      "name": "DLJM_gezi1-fbd952ca46",
+      "userData": {
+        "trimType": "auto",
+        "trimThreshold": 1,
+        "rotated": true,
+        "offsetX": 0,
+        "offsetY": 0,
+        "trimX": 1607,
+        "trimY": 962,
+        "width": 104,
+        "height": 188,
+        "rawWidth": 104,
+        "rawHeight": 188,
+        "borderTop": 0,
+        "borderBottom": 0,
+        "borderLeft": 0,
+        "borderRight": 0,
+        "packable": true,
+        "isUuid": true,
+        "imageUuidOrDatabaseUri": "f5f0c240-9b6e-4e0c-9232-b8f1da4829e4@6c48a",
+        "atlasUuid": "e817869d-e23a-453e-8639-c62fca273d55"
+      },
+      "ver": "1.0.9",
+      "imported": true,
+      "files": [
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "81ddc": {
+      "importer": "sprite-frame",
+      "uuid": "e817869d-e23a-453e-8639-c62fca273d55@81ddc",
+      "displayName": "",
+      "id": "81ddc",
+      "name": "DLJM_yun01-e0601297a9",
+      "userData": {
+        "trimType": "auto",
+        "trimThreshold": 1,
+        "rotated": true,
+        "offsetX": 0,
+        "offsetY": -98,
+        "trimX": 723,
+        "trimY": 962,
+        "width": 360,
+        "height": 444,
+        "rawWidth": 360,
+        "rawHeight": 640,
+        "borderTop": 0,
+        "borderBottom": 0,
+        "borderLeft": 0,
+        "borderRight": 0,
+        "packable": true,
+        "isUuid": true,
+        "imageUuidOrDatabaseUri": "f5f0c240-9b6e-4e0c-9232-b8f1da4829e4@6c48a",
+        "atlasUuid": "e817869d-e23a-453e-8639-c62fca273d55"
+      },
+      "ver": "1.0.9",
+      "imported": true,
+      "files": [
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "b0c5c": {
+      "importer": "sprite-frame",
+      "uuid": "e817869d-e23a-453e-8639-c62fca273d55@b0c5c",
+      "displayName": "",
+      "id": "b0c5c",
+      "name": "DLJM_yun02-aeec46ccf7",
+      "userData": {
+        "trimType": "auto",
+        "trimThreshold": 1,
+        "rotated": true,
+        "offsetX": 0,
+        "offsetY": -102,
+        "trimX": 1169,
+        "trimY": 962,
+        "width": 360,
+        "height": 436,
+        "rawWidth": 360,
+        "rawHeight": 640,
+        "borderTop": 0,
+        "borderBottom": 0,
+        "borderLeft": 0,
+        "borderRight": 0,
+        "packable": true,
+        "isUuid": true,
+        "imageUuidOrDatabaseUri": "f5f0c240-9b6e-4e0c-9232-b8f1da4829e4@6c48a",
+        "atlasUuid": "e817869d-e23a-453e-8639-c62fca273d55"
+      },
+      "ver": "1.0.9",
+      "imported": true,
+      "files": [
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "bc23f": {
+      "importer": "sprite-frame",
+      "uuid": "e817869d-e23a-453e-8639-c62fca273d55@bc23f",
+      "displayName": "",
+      "id": "bc23f",
+      "name": "DLJM_yun03-a607cf252f",
+      "userData": {
+        "trimType": "auto",
+        "trimThreshold": 1,
+        "rotated": false,
+        "offsetX": 0,
+        "offsetY": 0,
+        "trimX": 723,
+        "trimY": 1,
+        "width": 982,
+        "height": 959,
+        "rawWidth": 982,
+        "rawHeight": 959,
+        "borderTop": 0,
+        "borderBottom": 0,
+        "borderLeft": 0,
+        "borderRight": 0,
+        "packable": true,
+        "isUuid": true,
+        "imageUuidOrDatabaseUri": "f5f0c240-9b6e-4e0c-9232-b8f1da4829e4@6c48a",
+        "atlasUuid": "e817869d-e23a-453e-8639-c62fca273d55"
+      },
+      "ver": "1.0.9",
+      "imported": true,
+      "files": [
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "914e4": {
+      "importer": "sprite-frame",
+      "uuid": "e817869d-e23a-453e-8639-c62fca273d55@914e4",
+      "displayName": "",
+      "id": "914e4",
+      "name": "login_bg-4e8007ea2a",
+      "userData": {
+        "trimType": "auto",
+        "trimThreshold": 1,
+        "rotated": false,
+        "offsetX": 0,
+        "offsetY": 0,
+        "trimX": 1,
+        "trimY": 1,
+        "width": 720,
+        "height": 1280,
+        "rawWidth": 720,
+        "rawHeight": 1280,
+        "borderTop": 0,
+        "borderBottom": 0,
+        "borderLeft": 0,
+        "borderRight": 0,
+        "packable": true,
+        "isUuid": true,
+        "imageUuidOrDatabaseUri": "f5f0c240-9b6e-4e0c-9232-b8f1da4829e4@6c48a",
+        "atlasUuid": "e817869d-e23a-453e-8639-c62fca273d55"
+      },
+      "ver": "1.0.9",
+      "imported": true,
+      "files": [
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "92d73": {
+      "importer": "sprite-frame",
+      "uuid": "e817869d-e23a-453e-8639-c62fca273d55@92d73",
+      "displayName": "",
+      "id": "92d73",
+      "name": "微信图片_20220812112358",
+      "userData": {
+        "trimType": "auto",
+        "trimThreshold": 1,
+        "rotated": true,
+        "offsetX": 0,
+        "offsetY": 0,
+        "trimX": 1607,
+        "trimY": 1068,
+        "width": 246,
+        "height": 94,
+        "rawWidth": 246,
+        "rawHeight": 94,
+        "borderTop": 0,
+        "borderBottom": 0,
+        "borderLeft": 0,
+        "borderRight": 0,
+        "packable": true,
+        "isUuid": true,
+        "imageUuidOrDatabaseUri": "f5f0c240-9b6e-4e0c-9232-b8f1da4829e4@6c48a",
+        "atlasUuid": "e817869d-e23a-453e-8639-c62fca273d55"
+      },
+      "ver": "1.0.9",
+      "imported": true,
+      "files": [
+        ".json"
+      ],
+      "subMetas": {}
+    }
+  },
+  "userData": {
+    "atlasTextureName": "2.png",
+    "format": 3,
+    "uuid": "e817869d-e23a-453e-8639-c62fca273d55",
+    "textureUuid": "f5f0c240-9b6e-4e0c-9232-b8f1da4829e4@6c48a"
+  }
+}

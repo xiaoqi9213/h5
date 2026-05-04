@@ -1,0 +1,139 @@
+
+skeleton.png
+size: 1024,1024
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+biyan1
+  rotate: true
+  xy: 475, 316
+  size: 127, 105
+  orig: 127, 105
+  offset: 0, 0
+  index: -1
+biyan2
+  rotate: true
+  xy: 904, 886
+  size: 126, 105
+  orig: 126, 105
+  offset: 0, 0
+  index: -1
+geboi1
+  rotate: false
+  xy: 409, 133
+  size: 48, 40
+  orig: 48, 40
+  offset: 0, 0
+  index: -1
+huabao
+  rotate: false
+  xy: 475, 804
+  size: 201, 208
+  orig: 201, 208
+  offset: 0, 0
+  index: -1
+huabao1
+  rotate: false
+  xy: 0, 56
+  size: 190, 226
+  orig: 190, 226
+  offset: 0, 0
+  index: -1
+liuhai1
+  rotate: true
+  xy: 678, 780
+  size: 127, 141
+  orig: 127, 141
+  offset: 0, 0
+  index: -1
+liuhai2
+  rotate: false
+  xy: 678, 909
+  size: 224, 103
+  orig: 224, 103
+  offset: 0, 0
+  index: -1
+liuhai3
+  rotate: false
+  xy: 192, 125
+  size: 215, 157
+  orig: 215, 157
+  offset: 0, 0
+  index: -1
+meimao
+  rotate: false
+  xy: 192, 103
+  size: 191, 20
+  orig: 191, 20
+  offset: 0, 0
+  index: -1
+shenti
+  rotate: false
+  xy: 475, 637
+  size: 170, 165
+  orig: 170, 165
+  offset: 0, 0
+  index: -1
+shou1
+  rotate: true
+  xy: 409, 175
+  size: 107, 54
+  orig: 107, 54
+  offset: 0, 0
+  index: -1
+shou2
+  rotate: false
+  xy: 192, 60
+  size: 83, 41
+  orig: 83, 41
+  offset: 0, 0
+  index: -1
+tou
+  rotate: false
+  xy: 0, 284
+  size: 473, 728
+  orig: 473, 728
+  offset: 0, 0
+  index: -1
+toushi
+  rotate: false
+  xy: 647, 640
+  size: 137, 138
+  orig: 137, 138
+  offset: 0, 0
+  index: -1
+xiuzi1
+  rotate: false
+  xy: 821, 861
+  size: 50, 46
+  orig: 50, 46
+  offset: 0, 0
+  index: -1
+xiuzi22
+  rotate: false
+  xy: 576, 556
+  size: 56, 79
+  orig: 56, 79
+  offset: 0, 0
+  index: -1
+yan
+  rotate: false
+  xy: 475, 445
+  size: 99, 190
+  orig: 99, 190
+  offset: 0, 0
+  index: -1
+yan2
+  rotate: false
+  xy: 0, 0
+  size: 123, 54
+  orig: 123, 54
+  offset: 0, 0
+  index: -1
+zuiba
+  rotate: false
+  xy: 125, 20
+  size: 60, 34
+  orig: 60, 34
+  offset: 0, 0
+  index: -1
