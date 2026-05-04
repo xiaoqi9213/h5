@@ -1,0 +1,30 @@
+{
+  "__type__": "cc.SpriteFrame",
+  "content": {
+    "name": "make_poker_bg",
+    "atlas": "",
+    "rect": {
+      "x": 1,
+      "y": 1,
+      "width": 170,
+      "height": 258
+    },
+    "offset": {
+      "x": 0,
+      "y": 0
+    },
+    "originalSize": {
+      "width": 172,
+      "height": 260
+    },
+    "rotated": false,
+    "capInsets": [
+      37,
+      47,
+      31,
+      67
+    ],
+    "texture": "056442bb-ac35-438b-a010-1ab396208a3d@6c48a",
+    "packable": true
+  }
+}

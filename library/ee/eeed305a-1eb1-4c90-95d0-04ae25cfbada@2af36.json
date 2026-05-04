@@ -1,0 +1,30 @@
+{
+  "__type__": "cc.SpriteFrame",
+  "content": {
+    "name": "图层-510",
+    "atlas": "eeed305a-1eb1-4c90-95d0-04ae25cfbada",
+    "rect": {
+      "x": 233,
+      "y": 1,
+      "width": 230,
+      "height": 83
+    },
+    "offset": {
+      "x": 0,
+      "y": 0
+    },
+    "originalSize": {
+      "width": 230,
+      "height": 83
+    },
+    "rotated": false,
+    "capInsets": [
+      0,
+      0,
+      0,
+      0
+    ],
+    "texture": "b296562c-075c-4e63-8c6c-dbb6d8a6a3d4@6c48a",
+    "packable": true
+  }
+}

@@ -1,0 +1,16 @@
+{
+  "__type__": "cc.SpriteAtlas",
+  "content": {
+    "name": "2",
+    "spriteFrames": [
+      "bq1",
+      "14c3033c-a6d0-4be2-9c6d-433d4f8d3867@2a0a8",
+      "bq2",
+      "14c3033c-a6d0-4be2-9c6d-433d4f8d3867@e53ad",
+      "lt1",
+      "14c3033c-a6d0-4be2-9c6d-433d4f8d3867@26122",
+      "lt2",
+      "14c3033c-a6d0-4be2-9c6d-433d4f8d3867@5afbb"
+    ]
+  }
+}

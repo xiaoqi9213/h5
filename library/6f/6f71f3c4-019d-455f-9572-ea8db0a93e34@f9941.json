@@ -1,0 +1,30 @@
+{
+  "__type__": "cc.SpriteFrame",
+  "content": {
+    "name": "switch_bar",
+    "atlas": "",
+    "rect": {
+      "x": 0,
+      "y": 2,
+      "width": 71,
+      "height": 70
+    },
+    "offset": {
+      "x": 0,
+      "y": -1
+    },
+    "originalSize": {
+      "width": 71,
+      "height": 72
+    },
+    "rotated": false,
+    "capInsets": [
+      0,
+      0,
+      0,
+      0
+    ],
+    "texture": "6f71f3c4-019d-455f-9572-ea8db0a93e34@6c48a",
+    "packable": true
+  }
+}

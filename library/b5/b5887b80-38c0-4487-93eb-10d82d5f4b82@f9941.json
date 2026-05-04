@@ -1,0 +1,30 @@
+{
+  "__type__": "cc.SpriteFrame",
+  "content": {
+    "name": "poker_39",
+    "atlas": "",
+    "rect": {
+      "x": 0,
+      "y": 0,
+      "width": 147,
+      "height": 190
+    },
+    "offset": {
+      "x": 0,
+      "y": 0
+    },
+    "originalSize": {
+      "width": 147,
+      "height": 190
+    },
+    "rotated": false,
+    "capInsets": [
+      0,
+      0,
+      0,
+      0
+    ],
+    "texture": "b5887b80-38c0-4487-93eb-10d82d5f4b82@6c48a",
+    "packable": true
+  }
+}

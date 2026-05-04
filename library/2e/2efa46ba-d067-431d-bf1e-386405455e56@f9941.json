@@ -1,0 +1,30 @@
+{
+  "__type__": "cc.SpriteFrame",
+  "content": {
+    "name": "handle_show_fan",
+    "atlas": "",
+    "rect": {
+      "x": 0,
+      "y": 3,
+      "width": 135,
+      "height": 67
+    },
+    "offset": {
+      "x": 0,
+      "y": 0.5
+    },
+    "originalSize": {
+      "width": 135,
+      "height": 74
+    },
+    "rotated": false,
+    "capInsets": [
+      0,
+      0,
+      0,
+      0
+    ],
+    "texture": "2efa46ba-d067-431d-bf1e-386405455e56@6c48a",
+    "packable": true
+  }
+}

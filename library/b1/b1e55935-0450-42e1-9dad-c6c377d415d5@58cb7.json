@@ -1,0 +1,30 @@
+{
+  "__type__": "cc.SpriteFrame",
+  "content": {
+    "name": "bg",
+    "atlas": "b1e55935-0450-42e1-9dad-c6c377d415d5",
+    "rect": {
+      "x": 1,
+      "y": 1,
+      "width": 720,
+      "height": 1280
+    },
+    "offset": {
+      "x": 0,
+      "y": 0
+    },
+    "originalSize": {
+      "width": 720,
+      "height": 1280
+    },
+    "rotated": true,
+    "capInsets": [
+      0,
+      0,
+      0,
+      0
+    ],
+    "texture": "ca450644-78be-4f27-9e88-cb4614a878d2@6c48a",
+    "packable": true
+  }
+}

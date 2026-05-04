@@ -1,0 +1,30 @@
+{
+  "__type__": "cc.SpriteFrame",
+  "content": {
+    "name": "DLJM_yun01-e0601297a9",
+    "atlas": "e817869d-e23a-453e-8639-c62fca273d55",
+    "rect": {
+      "x": 723,
+      "y": 962,
+      "width": 360,
+      "height": 444
+    },
+    "offset": {
+      "x": 0,
+      "y": -98
+    },
+    "originalSize": {
+      "width": 360,
+      "height": 640
+    },
+    "rotated": true,
+    "capInsets": [
+      0,
+      0,
+      0,
+      0
+    ],
+    "texture": "f5f0c240-9b6e-4e0c-9232-b8f1da4829e4@6c48a",
+    "packable": true
+  }
+}

@@ -1,0 +1,30 @@
+{
+  "__type__": "cc.SpriteFrame",
+  "content": {
+    "name": "back_btn",
+    "atlas": "",
+    "rect": {
+      "x": 0,
+      "y": 3,
+      "width": 73,
+      "height": 76
+    },
+    "offset": {
+      "x": 0,
+      "y": 0
+    },
+    "originalSize": {
+      "width": 73,
+      "height": 82
+    },
+    "rotated": false,
+    "capInsets": [
+      0,
+      0,
+      0,
+      0
+    ],
+    "texture": "367a8455-258e-482e-af36-d5771a856d70@6c48a",
+    "packable": true
+  }
+}

@@ -1,0 +1,30 @@
+{
+  "__type__": "cc.SpriteFrame",
+  "content": {
+    "name": "toast_bg",
+    "atlas": "",
+    "rect": {
+      "x": 0,
+      "y": 0,
+      "width": 65,
+      "height": 65
+    },
+    "offset": {
+      "x": 0,
+      "y": 0
+    },
+    "originalSize": {
+      "width": 65,
+      "height": 65
+    },
+    "rotated": false,
+    "capInsets": [
+      15,
+      16,
+      15,
+      15
+    ],
+    "texture": "bce6ba90-c61a-4593-b23b-ebb6e8e96cb6@6c48a",
+    "packable": true
+  }
+}

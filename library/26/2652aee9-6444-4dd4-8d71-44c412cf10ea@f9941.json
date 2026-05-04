@@ -1,0 +1,30 @@
+{
+  "__type__": "cc.SpriteFrame",
+  "content": {
+    "name": "countdown_icon",
+    "atlas": "",
+    "rect": {
+      "x": 1,
+      "y": 30,
+      "width": 219,
+      "height": 220
+    },
+    "offset": {
+      "x": 0.5,
+      "y": -2
+    },
+    "originalSize": {
+      "width": 220,
+      "height": 276
+    },
+    "rotated": false,
+    "capInsets": [
+      0,
+      0,
+      0,
+      0
+    ],
+    "texture": "2652aee9-6444-4dd4-8d71-44c412cf10ea@6c48a",
+    "packable": true
+  }
+}

@@ -1,0 +1,30 @@
+{
+  "__type__": "cc.SpriteFrame",
+  "content": {
+    "name": "handle_show_zou",
+    "atlas": "",
+    "rect": {
+      "x": 0,
+      "y": 0,
+      "width": 139,
+      "height": 75
+    },
+    "offset": {
+      "x": 0,
+      "y": 0
+    },
+    "originalSize": {
+      "width": 139,
+      "height": 75
+    },
+    "rotated": false,
+    "capInsets": [
+      0,
+      0,
+      0,
+      0
+    ],
+    "texture": "b6384ef8-2c85-42ef-8b3e-2b44c7b28bef@6c48a",
+    "packable": true
+  }
+}

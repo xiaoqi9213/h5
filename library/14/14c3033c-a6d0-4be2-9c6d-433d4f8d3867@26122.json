@@ -1,0 +1,30 @@
+{
+  "__type__": "cc.SpriteFrame",
+  "content": {
+    "name": "lt1",
+    "atlas": "14c3033c-a6d0-4be2-9c6d-433d4f8d3867",
+    "rect": {
+      "x": 1,
+      "y": 1,
+      "width": 128,
+      "height": 43
+    },
+    "offset": {
+      "x": 0,
+      "y": 0
+    },
+    "originalSize": {
+      "width": 128,
+      "height": 43
+    },
+    "rotated": false,
+    "capInsets": [
+      0,
+      0,
+      0,
+      0
+    ],
+    "texture": "f5564a10-5a5b-457e-b302-3e8dfb6b23fa@6c48a",
+    "packable": true
+  }
+}

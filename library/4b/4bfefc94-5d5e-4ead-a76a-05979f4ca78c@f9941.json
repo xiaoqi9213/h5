@@ -1,0 +1,30 @@
+{
+  "__type__": "cc.SpriteFrame",
+  "content": {
+    "name": "jinbi",
+    "atlas": "",
+    "rect": {
+      "x": 19,
+      "y": 3,
+      "width": 218,
+      "height": 214
+    },
+    "offset": {
+      "x": 9,
+      "y": -1
+    },
+    "originalSize": {
+      "width": 238,
+      "height": 218
+    },
+    "rotated": false,
+    "capInsets": [
+      0,
+      0,
+      0,
+      0
+    ],
+    "texture": "4bfefc94-5d5e-4ead-a76a-05979f4ca78c@6c48a",
+    "packable": true
+  }
+}

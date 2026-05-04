@@ -1,0 +1,30 @@
+{
+  "__type__": "cc.SpriteFrame",
+  "content": {
+    "name": "ready_icon",
+    "atlas": "",
+    "rect": {
+      "x": 1,
+      "y": 1,
+      "width": 321,
+      "height": 128
+    },
+    "offset": {
+      "x": 0,
+      "y": 0
+    },
+    "originalSize": {
+      "width": 323,
+      "height": 130
+    },
+    "rotated": false,
+    "capInsets": [
+      0,
+      0,
+      0,
+      0
+    ],
+    "texture": "1386cc6e-0271-4c7e-98bc-e3633911498f@6c48a",
+    "packable": true
+  }
+}

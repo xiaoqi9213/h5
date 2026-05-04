@@ -1,0 +1,30 @@
+{
+  "__type__": "cc.SpriteFrame",
+  "content": {
+    "name": "QQ图片20220824233705",
+    "atlas": "04f8c713-d7ba-4719-a01f-0250d31773e0",
+    "rect": {
+      "x": 1,
+      "y": 1,
+      "width": 816,
+      "height": 1402
+    },
+    "offset": {
+      "x": 0,
+      "y": -17
+    },
+    "originalSize": {
+      "width": 828,
+      "height": 1436
+    },
+    "rotated": false,
+    "capInsets": [
+      0,
+      0,
+      0,
+      0
+    ],
+    "texture": "af7bd676-2da4-4405-b591-f343d9bb5018@6c48a",
+    "packable": true
+  }
+}

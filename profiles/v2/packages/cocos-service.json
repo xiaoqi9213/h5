@@ -1,0 +1,17 @@
+{
+  "__version__": "3.0.7",
+  "options": {
+    "web-desktop": {
+      "configID": "e44149",
+      "services": []
+    },
+    "web-mobile": {
+      "configID": "e44149",
+      "services": []
+    }
+  },
+  "builder-options": {
+    "configID": "e44149",
+    "services": []
+  }
+}

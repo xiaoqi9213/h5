@@ -1,0 +1,30 @@
+{
+  "__type__": "cc.SpriteFrame",
+  "content": {
+    "name": "double_bg",
+    "atlas": "",
+    "rect": {
+      "x": 0,
+      "y": 3,
+      "width": 110,
+      "height": 66
+    },
+    "offset": {
+      "x": 0,
+      "y": 0.5
+    },
+    "originalSize": {
+      "width": 110,
+      "height": 73
+    },
+    "rotated": false,
+    "capInsets": [
+      0,
+      0,
+      0,
+      0
+    ],
+    "texture": "3104d2a8-1159-4c98-b6b7-32861c2c762e@6c48a",
+    "packable": true
+  }
+}

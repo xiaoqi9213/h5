@@ -1,0 +1,30 @@
+{
+  "__type__": "cc.SpriteFrame",
+  "content": {
+    "name": "switch_close",
+    "atlas": "",
+    "rect": {
+      "x": 0,
+      "y": 1,
+      "width": 335,
+      "height": 46
+    },
+    "offset": {
+      "x": -0.5,
+      "y": -0.5
+    },
+    "originalSize": {
+      "width": 336,
+      "height": 47
+    },
+    "rotated": false,
+    "capInsets": [
+      27,
+      19,
+      24,
+      20
+    ],
+    "texture": "89d16d7c-7f97-48d1-8740-dc648894eb8b@6c48a",
+    "packable": true
+  }
+}

@@ -1,0 +1,30 @@
+{
+  "__type__": "cc.SpriteFrame",
+  "content": {
+    "name": "hansle_show_sha",
+    "atlas": "",
+    "rect": {
+      "x": 0,
+      "y": 2,
+      "width": 138,
+      "height": 73
+    },
+    "offset": {
+      "x": 0,
+      "y": -1
+    },
+    "originalSize": {
+      "width": 138,
+      "height": 75
+    },
+    "rotated": false,
+    "capInsets": [
+      0,
+      0,
+      0,
+      0
+    ],
+    "texture": "7349fd6a-a3d5-4e33-9652-51a2b68bcaea@6c48a",
+    "packable": true
+  }
+}

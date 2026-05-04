@@ -1,0 +1,1630 @@
+{
+  "b984bd3d-0706-49e3-acb0-83b5048df51a": {
+    "url": "db://assets/AssetsPackage",
+    "value": {}
+  },
+  "b2ec8052-e65d-4ed2-83b3-1927148d4442": {
+    "url": "db://assets/Scenes",
+    "value": {}
+  },
+  "3fe51cdc-3bd0-472c-ab7b-39ebe6616ffa": {
+    "url": "db://assets/Scripts",
+    "value": {}
+  },
+  "41591531-f385-4eb9-92f1-7d57b7f022bd": {
+    "url": "db://assets/AssetsPackage/Audio",
+    "value": {}
+  },
+  "82cc5dc2-9aec-4d95-b262-4489bee3aae9": {
+    "url": "db://assets/AssetsPackage/GUI",
+    "value": {}
+  },
+  "01da17ac-2131-45fe-b1ff-0fadd82b3caa": {
+    "url": "db://assets/AssetsPackage/UILoading",
+    "value": {}
+  },
+  "68ba4cdc-936c-431b-b7aa-b9b221879971": {
+    "url": "db://assets/Scenes/Main.scene",
+    "value": {}
+  },
+  "9024fbab-d5ae-469f-9275-fac294c831ae": {
+    "url": "db://assets/Scripts/3rd",
+    "value": {}
+  },
+  "50adaf41-9056-4502-86c1-4db6c473a517": {
+    "url": "db://assets/Scripts/Framework",
+    "value": {}
+  },
+  "70a51b7a-b6f8-40be-adf1-f7da836838f3": {
+    "url": "db://assets/Scripts/Game",
+    "value": {}
+  },
+  "d8117751-202b-40f8-a654-74eb2d40f270": {
+    "url": "db://assets/Scripts/GameLanch.ts",
+    "value": {}
+  },
+  "5f0fbc74-dab6-4e03-8d65-f3b839e54071": {
+    "url": "db://assets/AssetsPackage/Audio/Musics",
+    "value": {}
+  },
+  "d75db29b-6af6-44ca-af17-2ea42e78aa09": {
+    "url": "db://assets/AssetsPackage/Audio/Sounds",
+    "value": {}
+  },
+  "a481ff93-a1b4-43e5-9dc6-642ccecb9065": {
+    "url": "db://assets/AssetsPackage/GUI/Animation",
+    "value": {}
+  },
+  "ed3b4a24-3c86-4cda-b106-f55cdca54aae": {
+    "url": "db://assets/AssetsPackage/GUI/Component",
+    "value": {}
+  },
+  "f68cdceb-2bba-448e-aadb-a529ec96de75": {
+    "url": "db://assets/AssetsPackage/GUI/Font",
+    "value": {}
+  },
+  "0c036e66-3b43-4f1b-82e4-4adf5c5eccbe": {
+    "url": "db://assets/AssetsPackage/GUI/Texture",
+    "value": {}
+  },
+  "f573e46e-88cc-437e-9e19-9ae52c98ed77": {
+    "url": "db://assets/AssetsPackage/GUI/UIPrefabs",
+    "value": {}
+  },
+  "77294d59-2ab2-4104-bf5d-d45b7aa04366": {
+    "url": "db://assets/AssetsPackage/UILoading/UILoading.prefab",
+    "value": {}
+  },
+  "a141484f-eebb-4606-b928-fff5aa9c89cf": {
+    "url": "db://assets/Scripts/3rd/jweixin-1.6.0.js",
+    "value": {}
+  },
+  "96b0e45e-0b88-4b86-8f98-3c3f227c4a68": {
+    "url": "db://assets/Scripts/3rd/pinus.js",
+    "value": {}
+  },
+  "efbcab0e-fbfa-41fc-a2d7-ce37548bf17c": {
+    "url": "db://assets/Scripts/Framework/Managers",
+    "value": {}
+  },
+  "53336995-8aa5-4a34-843c-d47006addbe0": {
+    "url": "db://assets/Scripts/Framework/Utils",
+    "value": {}
+  },
+  "aae67a24-7570-4a2c-bf9c-369a62001e7b": {
+    "url": "db://assets/Scripts/Game/GameApp.ts",
+    "value": {}
+  },
+  "c7945be1-06fd-4efc-8cbb-395b94a92d17": {
+    "url": "db://assets/Scripts/Game/ServerProxy",
+    "value": {}
+  },
+  "8ea88345-6ac1-4a34-8421-770c7cb7aa55": {
+    "url": "db://assets/Scripts/Game/UIControllers",
+    "value": {}
+  },
+  "8ae4a9df-c39e-44b9-b71c-7d3a50205269": {
+    "url": "db://assets/Scripts/Game/Utils",
+    "value": {}
+  },
+  "d5969e9a-91b9-4139-9001-23f4926cd1f6": {
+    "url": "db://assets/AssetsPackage/Audio/Musics/bg_hall.mp3",
+    "value": {}
+  },
+  "0ab3279e-71f1-4369-9fb1-cd05313b06d6": {
+    "url": "db://assets/AssetsPackage/Audio/Musics/bg_room.mp3",
+    "value": {}
+  },
+  "7d15583b-968b-4a27-9082-80c44d5f823f": {
+    "url": "db://assets/AssetsPackage/Audio/Sounds/buqiang.mp3",
+    "value": {}
+  },
+  "6983715f-3b14-4110-b9aa-d0f62dc2e219": {
+    "url": "db://assets/AssetsPackage/Audio/Sounds/chat_msg_1.mp3",
+    "value": {}
+  },
+  "de4f5e9a-2201-4ca2-8c3d-50504c9234b5": {
+    "url": "db://assets/AssetsPackage/Audio/Sounds/chat_msg_10.mp3",
+    "value": {}
+  },
+  "9bb5124f-680f-4e33-91ea-301b4b3982de": {
+    "url": "db://assets/AssetsPackage/Audio/Sounds/chat_msg_11.mp3",
+    "value": {}
+  },
+  "3324171c-2ebb-4653-8dce-abde7898f700": {
+    "url": "db://assets/AssetsPackage/Audio/Sounds/chat_msg_12.mp3",
+    "value": {}
+  },
+  "489edf90-8337-4056-81b0-4ebb4dd7c219": {
+    "url": "db://assets/AssetsPackage/Audio/Sounds/chat_msg_13.mp3",
+    "value": {}
+  },
+  "832f59a7-0871-40f6-b532-f6c47b44a486": {
+    "url": "db://assets/AssetsPackage/Audio/Sounds/chat_msg_14.mp3",
+    "value": {}
+  },
+  "de1e7aad-8033-4c4d-8984-6c90aa47ea0f": {
+    "url": "db://assets/AssetsPackage/Audio/Sounds/chat_msg_15.mp3",
+    "value": {}
+  },
+  "24acbcd5-1204-4a82-bcbb-fb23961eff00": {
+    "url": "db://assets/AssetsPackage/Audio/Sounds/chat_msg_16.mp3",
+    "value": {}
+  },
+  "e85611ed-f425-4582-aad9-c31eb4777e79": {
+    "url": "db://assets/AssetsPackage/Audio/Sounds/chat_msg_17.mp3",
+    "value": {}
+  },
+  "24953bfe-4ab9-41e8-994c-a3338cc82ac2": {
+    "url": "db://assets/AssetsPackage/Audio/Sounds/chat_msg_18.mp3",
+    "value": {}
+  },
+  "bd0796a5-2ac6-496d-993f-2b18e9751568": {
+    "url": "db://assets/AssetsPackage/Audio/Sounds/chat_msg_19.mp3",
+    "value": {}
+  },
+  "69caa015-6c3b-44cf-ad88-7811557062b2": {
+    "url": "db://assets/AssetsPackage/Audio/Sounds/chat_msg_2.mp3",
+    "value": {}
+  },
+  "73d02306-dcbb-474f-b6b7-c376d1595ffb": {
+    "url": "db://assets/AssetsPackage/Audio/Sounds/chat_msg_20.mp3",
+    "value": {}
+  },
+  "f402e7ac-20d4-4f57-ae87-1341375fa52f": {
+    "url": "db://assets/AssetsPackage/Audio/Sounds/chat_msg_21.mp3",
+    "value": {}
+  },
+  "772bcbaa-9a9b-452f-a33a-024f2a69e247": {
+    "url": "db://assets/AssetsPackage/Audio/Sounds/chat_msg_22.mp3",
+    "value": {}
+  },
+  "a39648c3-137f-48aa-98a6-3464128eee29": {
+    "url": "db://assets/AssetsPackage/Audio/Sounds/chat_msg_3.mp3",
+    "value": {}
+  },
+  "a11651c5-bcf0-4aee-be7a-2db2b699d1fc": {
+    "url": "db://assets/AssetsPackage/Audio/Sounds/chat_msg_4.mp3",
+    "value": {}
+  },
+  "5941cd17-1f4d-447d-9a8d-8d27eeb5617f": {
+    "url": "db://assets/AssetsPackage/Audio/Sounds/chat_msg_5.mp3",
+    "value": {}
+  },
+  "99199811-2608-458a-9dbc-dbb08bf5b843": {
+    "url": "db://assets/AssetsPackage/Audio/Sounds/chat_msg_6.mp3",
+    "value": {}
+  },
+  "a45fbb26-b67c-4721-8e99-1dd74a234dbc": {
+    "url": "db://assets/AssetsPackage/Audio/Sounds/chat_msg_7.mp3",
+    "value": {}
+  },
+  "2442b9cb-6e63-4e3d-adf0-4e395a92c52c": {
+    "url": "db://assets/AssetsPackage/Audio/Sounds/chat_msg_8.mp3",
+    "value": {}
+  },
+  "120a15cf-42a6-43fd-9ae5-57917a3b68db": {
+    "url": "db://assets/AssetsPackage/Audio/Sounds/chat_msg_9.mp3",
+    "value": {}
+  },
+  "cbf31b33-b268-4275-a88f-cdf8c48b4833": {
+    "url": "db://assets/AssetsPackage/Audio/Sounds/click.wav",
+    "value": {}
+  },
+  "73d46aa9-bc0b-4475-9d16-5bd7895cb300": {
+    "url": "db://assets/AssetsPackage/Audio/Sounds/crash.mp3",
+    "value": {}
+  },
+  "0bdcb240-8025-42c0-b570-24b0fc1c54fa": {
+    "url": "db://assets/AssetsPackage/Audio/Sounds/erbei.mp3",
+    "value": {}
+  },
+  "2a3cbf49-e128-46a3-a66f-e50c1784853a": {
+    "url": "db://assets/AssetsPackage/Audio/Sounds/erbeiqiangzhuang.mp3",
+    "value": {}
+  },
+  "0cb76dd9-0885-40ad-8034-08dd155233dd": {
+    "url": "db://assets/AssetsPackage/Audio/Sounds/fan.mp3",
+    "value": {}
+  },
+  "a83a8455-a175-4bf3-94fc-887fed62fde2": {
+    "url": "db://assets/AssetsPackage/Audio/Sounds/fapai.mp3",
+    "value": {}
+  },
+  "f8c9a8ca-f2e0-49b2-bbb2-b77ccd3b1d0a": {
+    "url": "db://assets/AssetsPackage/Audio/Sounds/jinbiliudong.mp3",
+    "value": {}
+  },
+  "fd8911ed-6506-4bae-bc79-af47ca00ec0b": {
+    "url": "db://assets/AssetsPackage/Audio/Sounds/kai.mp3",
+    "value": {}
+  },
+  "9d176c1f-215d-4acf-b8ad-61d36dcc529c": {
+    "url": "db://assets/AssetsPackage/Audio/Sounds/liangpai.mp3",
+    "value": {}
+  },
+  "4735be08-f8cb-4dcc-8941-2459c3131539": {
+    "url": "db://assets/AssetsPackage/Audio/Sounds/menpei.mp3",
+    "value": {}
+  },
+  "eb79507c-ce0c-41d7-87b0-1c5365704ae4": {
+    "url": "db://assets/AssetsPackage/Audio/Sounds/mipai.mp3",
+    "value": {}
+  },
+  "4ff6c81a-4bcb-4103-8833-98289c48955a": {
+    "url": "db://assets/AssetsPackage/Audio/Sounds/qianggong.mp3",
+    "value": {}
+  },
+  "d01a4a99-a270-4fff-9e5b-9bfc22291e14": {
+    "url": "db://assets/AssetsPackage/Audio/Sounds/ren.mp3",
+    "value": {}
+  },
+  "7f3c3e4d-85d8-4d38-bde8-64cbbfbebcc3": {
+    "url": "db://assets/AssetsPackage/Audio/Sounds/sanbei.mp3",
+    "value": {}
+  },
+  "555cf3fb-791c-45db-9492-a01b95c2e728": {
+    "url": "db://assets/AssetsPackage/Audio/Sounds/sanbeiqiangzhuang.mp3",
+    "value": {}
+  },
+  "6d52dadc-d628-491d-8b09-8db3d5b5136e": {
+    "url": "db://assets/AssetsPackage/Audio/Sounds/sapu.mp3",
+    "value": {}
+  },
+  "80e54a39-f687-4e3d-9ae8-af455fe3f32a": {
+    "url": "db://assets/AssetsPackage/Audio/Sounds/sha.mp3",
+    "value": {}
+  },
+  "3c0fe796-e006-4409-843d-6d02c7e158b1": {
+    "url": "db://assets/AssetsPackage/Audio/Sounds/shuiyu.mp3",
+    "value": {}
+  },
+  "c0e19bc7-91c8-4d17-ae85-bc27ce5d56c4": {
+    "url": "db://assets/AssetsPackage/Audio/Sounds/shuiyutianxia.mp3",
+    "value": {}
+  },
+  "1292665e-9fb3-470c-a0ac-3efd5f6dfa70": {
+    "url": "db://assets/AssetsPackage/Audio/Sounds/sibeiqiangzhuang.mp3",
+    "value": {}
+  },
+  "cc555d85-763a-4a2e-8041-b554035f48a4": {
+    "url": "db://assets/AssetsPackage/Audio/Sounds/tiaozhuang.mp3",
+    "value": {}
+  },
+  "aa54a180-544b-4d08-8ca2-0d910142ac1c": {
+    "url": "db://assets/AssetsPackage/Audio/Sounds/wubei.mp3",
+    "value": {}
+  },
+  "15776520-347c-4a38-b8dd-2cddce3471ed": {
+    "url": "db://assets/AssetsPackage/Audio/Sounds/xin.mp3",
+    "value": {}
+  },
+  "9bfa5e2b-75fa-47a8-9b4f-2e002643059c": {
+    "url": "db://assets/AssetsPackage/Audio/Sounds/yibei.mp3",
+    "value": {}
+  },
+  "b9f94a7a-8f6b-4bf2-8872-cef5ced7c1e8": {
+    "url": "db://assets/AssetsPackage/Audio/Sounds/zou.mp3",
+    "value": {}
+  },
+  "9940297d-85fb-4ee5-8af0-0b84c83bc026": {
+    "url": "db://assets/AssetsPackage/GUI/Animation/bq_1",
+    "value": {}
+  },
+  "a0897971-a42e-4a7f-9640-607b2e610680": {
+    "url": "db://assets/AssetsPackage/GUI/Animation/bq_10",
+    "value": {}
+  },
+  "04e76343-d1db-40ca-843d-cbcaa09884e7": {
+    "url": "db://assets/AssetsPackage/GUI/Animation/bq_11",
+    "value": {}
+  },
+  "5c37a847-1cbf-4aa9-bf6a-e056c72dd6dc": {
+    "url": "db://assets/AssetsPackage/GUI/Animation/bq_12",
+    "value": {}
+  },
+  "49395823-e252-4b9b-8dfc-85fe01abc454": {
+    "url": "db://assets/AssetsPackage/GUI/Animation/bq_2",
+    "value": {}
+  },
+  "e4c7b6c3-03bb-4810-ab72-a9af7b30be05": {
+    "url": "db://assets/AssetsPackage/GUI/Animation/bq_3",
+    "value": {}
+  },
+  "995d7a30-5a37-4383-bd76-ade802a22e57": {
+    "url": "db://assets/AssetsPackage/GUI/Animation/bq_4",
+    "value": {}
+  },
+  "70adb055-1b08-4bc3-b352-f44ddf13a6cf": {
+    "url": "db://assets/AssetsPackage/GUI/Animation/bq_5",
+    "value": {}
+  },
+  "e521bdc8-a31a-4002-99f9-a4a8fb9e0d0e": {
+    "url": "db://assets/AssetsPackage/GUI/Animation/bq_6",
+    "value": {}
+  },
+  "ddc31eaf-1584-4c6f-b059-ad253b0737e0": {
+    "url": "db://assets/AssetsPackage/GUI/Animation/bq_7",
+    "value": {}
+  },
+  "99d08527-eec3-453e-ab25-0529666c6317": {
+    "url": "db://assets/AssetsPackage/GUI/Animation/bq_8",
+    "value": {}
+  },
+  "b267f96a-ce1a-4bbb-9573-32708957269e": {
+    "url": "db://assets/AssetsPackage/GUI/Animation/bq_9",
+    "value": {}
+  },
+  "8e6852c0-9618-4e47-9333-b9849a640306": {
+    "url": "db://assets/AssetsPackage/GUI/Animation/particle_jinbi",
+    "value": {}
+  },
+  "7efed08e-568c-4d14-84d6-13bafe47a523": {
+    "url": "db://assets/AssetsPackage/GUI/Animation/win",
+    "value": {}
+  },
+  "15da5561-d096-4497-93ac-bf2f078f35d7": {
+    "url": "db://assets/AssetsPackage/GUI/Component/Room",
+    "value": {}
+  },
+  "d7793f00-ff88-455d-9748-661544523460": {
+    "url": "db://assets/AssetsPackage/GUI/Component/Slider",
+    "value": {}
+  },
+  "56e3c04c-b697-4f17-9e02-4d2cc2268857": {
+    "url": "db://assets/AssetsPackage/GUI/Font/echo_multiple.fnt",
+    "value": {}
+  },
+  "8459b781-4446-4c5c-a996-3875d2f6f8f1": {
+    "url": "db://assets/AssetsPackage/GUI/Font/echo_multiple.png",
+    "value": {}
+  },
+  "87978180-63bf-48d1-bb98-636a8ff7794a": {
+    "url": "db://assets/AssetsPackage/GUI/Font/handle_btn_text.fnt",
+    "value": {}
+  },
+  "cb13b3c6-b7bb-4920-bcc4-df5a75e9f697": {
+    "url": "db://assets/AssetsPackage/GUI/Font/handle_btn_text_0.png",
+    "value": {}
+  },
+  "0f43c900-efde-42fd-8b3c-f651780a59ae": {
+    "url": "db://assets/AssetsPackage/GUI/Font/lose_score_num.fnt",
+    "value": {}
+  },
+  "75e742a4-747d-4eb4-97ae-15a089407792": {
+    "url": "db://assets/AssetsPackage/GUI/Font/lose_score_num_0.png",
+    "value": {}
+  },
+  "f978e5ed-b036-4b08-b7c1-228c9db17a21": {
+    "url": "db://assets/AssetsPackage/GUI/Font/win_score_num.fnt",
+    "value": {}
+  },
+  "4f88cb6b-2ca6-4019-84a9-3716f7997b9a": {
+    "url": "db://assets/AssetsPackage/GUI/Font/win_score_num.png",
+    "value": {}
+  },
+  "066a8735-9084-44b8-adb9-459e8f959fd4": {
+    "url": "db://assets/AssetsPackage/GUI/Texture/Common",
+    "value": {}
+  },
+  "165d5fb5-06be-4d12-88a3-a32e9caafea8": {
+    "url": "db://assets/AssetsPackage/GUI/Texture/CreateRoom",
+    "value": {}
+  },
+  "5513506f-bfed-46a6-9140-74a6373274d6": {
+    "url": "db://assets/AssetsPackage/GUI/Texture/Hall",
+    "value": {}
+  },
+  "d9f3cc67-5870-4209-8128-3faaef4f844c": {
+    "url": "db://assets/AssetsPackage/GUI/Texture/JoinRoom",
+    "value": {}
+  },
+  "c2ce0978-28bc-4f57-b13d-3bd17be25d5c": {
+    "url": "db://assets/AssetsPackage/GUI/Texture/LoginUI",
+    "value": {}
+  },
+  "f7a9e02e-74ad-43f5-b37b-6365dd348e2e": {
+    "url": "db://assets/AssetsPackage/GUI/Texture/Poker",
+    "value": {}
+  },
+  "d175c6af-4305-4461-85b5-2db88999d2ae": {
+    "url": "db://assets/AssetsPackage/GUI/Texture/RoomUI",
+    "value": {}
+  },
+  "aa7d5eab-601c-4d45-a54b-0234464f2390": {
+    "url": "db://assets/AssetsPackage/GUI/Texture/Set",
+    "value": {}
+  },
+  "dd2420b2-3dc7-4d59-ac7c-8a4db34b267e": {
+    "url": "db://assets/AssetsPackage/GUI/UIPrefabs/Alert.prefab",
+    "value": {}
+  },
+  "5cd1d6f4-8684-4706-b944-448f24073896": {
+    "url": "db://assets/AssetsPackage/GUI/UIPrefabs/CreateRoomUI.prefab",
+    "value": {}
+  },
+  "238f7dcb-63aa-49e5-a19d-967117ed9e66": {
+    "url": "db://assets/AssetsPackage/GUI/UIPrefabs/HallUI.prefab",
+    "value": {}
+  },
+  "ff914617-0ae8-45aa-a734-9c63fdc4fa6d": {
+    "url": "db://assets/AssetsPackage/GUI/UIPrefabs/LoadTip.prefab",
+    "value": {}
+  },
+  "0b39c703-8566-4edb-825e-f4a8852162e2": {
+    "url": "db://assets/AssetsPackage/GUI/UIPrefabs/LoginUI.prefab",
+    "value": {}
+  },
+  "07721422-f050-40d3-8bea-9a0310fd97f4": {
+    "url": "db://assets/AssetsPackage/GUI/UIPrefabs/RoomUI.prefab",
+    "value": {}
+  },
+  "e7855e46-eb3b-4d3e-b519-7dce39355383": {
+    "url": "db://assets/AssetsPackage/GUI/UIPrefabs/SetUI.prefab",
+    "value": {}
+  },
+  "9fd740cf-d495-4dc3-a8e9-dc1d3bbd26d2": {
+    "url": "db://assets/AssetsPackage/GUI/UIPrefabs/Toast.prefab",
+    "value": {}
+  },
+  "8a0675a0-478c-4b6d-ab55-97a9f86e4421": {
+    "url": "db://assets/Scripts/Framework/Managers/APP.ts",
+    "value": {}
+  },
+  "bd0abd8e-c504-4f41-98b2-e32e6568f1ea": {
+    "url": "db://assets/Scripts/Framework/Managers/EventMgr.ts",
+    "value": {}
+  },
+  "f15ac20d-50a1-4cbf-bbd7-cde70a37efdb": {
+    "url": "db://assets/Scripts/Framework/Managers/NetMgr.ts",
+    "value": {}
+  },
+  "4854d3c3-96b2-4c6f-b4e6-d745c7f43a56": {
+    "url": "db://assets/Scripts/Framework/Managers/ResMgr.ts",
+    "value": {}
+  },
+  "3dd35456-fca7-40fd-84c3-ecd0b1e3e739": {
+    "url": "db://assets/Scripts/Framework/Managers/SoundMgr.ts",
+    "value": {}
+  },
+  "96f18414-bfb8-4b3f-a518-07976e561798": {
+    "url": "db://assets/Scripts/Framework/Managers/TimerMgr.ts",
+    "value": {}
+  },
+  "a825c1a4-3e5f-4bd7-926e-045acf917a69": {
+    "url": "db://assets/Scripts/Framework/Managers/UICtrl.ts",
+    "value": {}
+  },
+  "f41aabb7-46e4-4742-aa88-2f28be4ee6b1": {
+    "url": "db://assets/Scripts/Framework/Managers/UIMgr.ts",
+    "value": {}
+  },
+  "ff4d82a7-71c6-4365-9203-6e5abbc26fd8": {
+    "url": "db://assets/Scripts/Framework/Utils/Utils.ts",
+    "value": {}
+  },
+  "538b50ad-78e5-4dc9-8e41-2519bbc5071d": {
+    "url": "db://assets/Scripts/Game/ServerProxy/AuthProxy.ts",
+    "value": {}
+  },
+  "c31f6442-7e50-4ada-8cfe-64b327091bae": {
+    "url": "db://assets/Scripts/Game/ServerProxy/Cmd.ts",
+    "value": {}
+  },
+  "d47993b2-d8e3-4bb2-a9c2-286271993fbf": {
+    "url": "db://assets/Scripts/Game/ServerProxy/NetEventDispatcher.ts",
+    "value": {}
+  },
+  "7d2e5ffd-2318-4d07-985f-6793265ab346": {
+    "url": "db://assets/Scripts/Game/ServerProxy/Respones.ts",
+    "value": {}
+  },
+  "49836848-e2fc-4073-ad38-a4c008143f01": {
+    "url": "db://assets/Scripts/Game/ServerProxy/RoomProxy.ts",
+    "value": {}
+  },
+  "f3b7f91a-2063-4612-9de0-2f6218fd2c48": {
+    "url": "db://assets/Scripts/Game/ServerProxy/Stype.ts",
+    "value": {}
+  },
+  "a2c05ffc-40ea-4311-8f2e-c84f027389be": {
+    "url": "db://assets/Scripts/Game/UIControllers/AlertCtrl.ts",
+    "value": {}
+  },
+  "06e054cb-d5bc-45f9-bc9a-76fabe51570a": {
+    "url": "db://assets/Scripts/Game/UIControllers/CreateRoomUICtrl.ts",
+    "value": {}
+  },
+  "e53c2073-bcea-4289-986b-8b8342849c07": {
+    "url": "db://assets/Scripts/Game/UIControllers/HallUICtrl.ts",
+    "value": {}
+  },
+  "6ca9efa0-7eee-47ff-bdf2-35f599483ee9": {
+    "url": "db://assets/Scripts/Game/UIControllers/LoadTipCtrl.ts",
+    "value": {}
+  },
+  "98d66c3e-7a4c-489d-a0a5-81428b647393": {
+    "url": "db://assets/Scripts/Game/UIControllers/LoginUICtrl.ts",
+    "value": {}
+  },
+  "6dcfc4fa-5eb7-4c00-855a-eb7df59207c7": {
+    "url": "db://assets/Scripts/Game/UIControllers/RoomUICtrl.ts",
+    "value": {}
+  },
+  "dd7fcb9c-27dc-48e3-8706-8f105d9c51fe": {
+    "url": "db://assets/Scripts/Game/UIControllers/SetUICtrl.ts",
+    "value": {}
+  },
+  "f0592194-94d4-4a0c-b868-b1fa9518c884": {
+    "url": "db://assets/Scripts/Game/UIControllers/ToastCtrl.ts",
+    "value": {}
+  },
+  "23238a7f-551d-4b76-b56e-c96d3668bdcb": {
+    "url": "db://assets/Scripts/Game/UIControllers/UILoadingCtrl.ts",
+    "value": {}
+  },
+  "a340319a-1357-4cb7-9481-5aa285aef1d0": {
+    "url": "db://assets/Scripts/Game/Utils/CaptureHelper.ts",
+    "value": {}
+  },
+  "3918decb-42ba-4df6-89db-30f801d9f06a": {
+    "url": "db://assets/Scripts/Game/Utils/GameData.ts",
+    "value": {}
+  },
+  "2db045cf-fabf-4603-ba9c-4f7ccfa4bbaf": {
+    "url": "db://assets/Scripts/Game/Utils/Tools.ts",
+    "value": {}
+  },
+  "6785943a-732b-4bc9-9321-9e0a29d05706": {
+    "url": "db://assets/AssetsPackage/GUI/Animation/bq_1/skeleton.atlas",
+    "value": {}
+  },
+  "f46bd0da-2d94-40b4-a41a-71c910bd9a23": {
+    "url": "db://assets/AssetsPackage/GUI/Animation/bq_1/skeleton.json",
+    "value": {}
+  },
+  "d70e22c9-8c6e-4f9e-b0c9-b0138c5a639a": {
+    "url": "db://assets/AssetsPackage/GUI/Animation/bq_1/skeleton.png",
+    "value": {}
+  },
+  "08939182-3559-469a-9bd8-7636b70fd135": {
+    "url": "db://assets/AssetsPackage/GUI/Animation/bq_10/skeleton.atlas",
+    "value": {}
+  },
+  "d769dfcb-dc6c-4ea8-9b59-459ba89a48e6": {
+    "url": "db://assets/AssetsPackage/GUI/Animation/bq_10/skeleton.json",
+    "value": {}
+  },
+  "e661d33a-1966-4d65-a667-d44d298ba77e": {
+    "url": "db://assets/AssetsPackage/GUI/Animation/bq_10/skeleton.png",
+    "value": {}
+  },
+  "f85f32d8-4437-4cc3-8e6a-e81fb949c7e7": {
+    "url": "db://assets/AssetsPackage/GUI/Animation/bq_11/skeleton.atlas",
+    "value": {}
+  },
+  "c3974d90-3a80-4b27-8f4b-781f2e789f23": {
+    "url": "db://assets/AssetsPackage/GUI/Animation/bq_11/skeleton.json",
+    "value": {}
+  },
+  "0e2e9534-2359-401f-a410-7b73181295a8": {
+    "url": "db://assets/AssetsPackage/GUI/Animation/bq_11/skeleton.png",
+    "value": {}
+  },
+  "678a487a-c0f5-4ea0-8451-1572347a62af": {
+    "url": "db://assets/AssetsPackage/GUI/Animation/bq_12/skeleton.atlas",
+    "value": {}
+  },
+  "b6e770cf-f614-49df-bd34-ab0f9da75d64": {
+    "url": "db://assets/AssetsPackage/GUI/Animation/bq_12/skeleton.json",
+    "value": {}
+  },
+  "d87523fb-93ed-45e0-b3fb-a2ba5850cd25": {
+    "url": "db://assets/AssetsPackage/GUI/Animation/bq_12/skeleton.png",
+    "value": {}
+  },
+  "8fcc2c97-c069-48d2-b6e2-d22fe8bc7334": {
+    "url": "db://assets/AssetsPackage/GUI/Animation/bq_2/skeleton.atlas",
+    "value": {}
+  },
+  "b4404d53-836e-4cda-b9dc-95b2b156a240": {
+    "url": "db://assets/AssetsPackage/GUI/Animation/bq_2/skeleton.json",
+    "value": {}
+  },
+  "714da425-e5f1-46d0-84c8-e8983cc375d0": {
+    "url": "db://assets/AssetsPackage/GUI/Animation/bq_2/skeleton.png",
+    "value": {}
+  },
+  "89938c61-5db5-4a24-bfbe-419f91fb767f": {
+    "url": "db://assets/AssetsPackage/GUI/Animation/bq_3/skeleton.atlas",
+    "value": {}
+  },
+  "99cd2a89-a0ac-4cc7-89ab-1c37840c1c0d": {
+    "url": "db://assets/AssetsPackage/GUI/Animation/bq_3/skeleton.json",
+    "value": {}
+  },
+  "90b03817-b726-4f5b-924b-fe25dbaa73ca": {
+    "url": "db://assets/AssetsPackage/GUI/Animation/bq_3/skeleton.png",
+    "value": {}
+  },
+  "3d76c8ad-d27e-4ddf-9a1b-93fd9f9f2aa6": {
+    "url": "db://assets/AssetsPackage/GUI/Animation/bq_4/skeleton.atlas",
+    "value": {}
+  },
+  "f27d6f3a-6d54-4372-ab5c-d31c8a88dfdd": {
+    "url": "db://assets/AssetsPackage/GUI/Animation/bq_4/skeleton.json",
+    "value": {}
+  },
+  "5ef50c00-327f-486e-8c94-8a391f078437": {
+    "url": "db://assets/AssetsPackage/GUI/Animation/bq_4/skeleton.png",
+    "value": {}
+  },
+  "3b5b7dd8-197e-4b01-a94e-17c03d754dcc": {
+    "url": "db://assets/AssetsPackage/GUI/Animation/bq_5/skeleton.atlas",
+    "value": {}
+  },
+  "d2643199-56d0-4cdb-98af-9f5a0bda2695": {
+    "url": "db://assets/AssetsPackage/GUI/Animation/bq_5/skeleton.json",
+    "value": {}
+  },
+  "b3bc9b8b-5ca9-4ae1-995e-6560c94c3ec7": {
+    "url": "db://assets/AssetsPackage/GUI/Animation/bq_5/skeleton.png",
+    "value": {}
+  },
+  "f62dd6a7-6263-44cc-a8c9-b59b91943081": {
+    "url": "db://assets/AssetsPackage/GUI/Animation/bq_6/skeleton.atlas",
+    "value": {}
+  },
+  "5f7fcb88-2dc1-4733-a035-70ddbadab065": {
+    "url": "db://assets/AssetsPackage/GUI/Animation/bq_6/skeleton.json",
+    "value": {}
+  },
+  "1d8469a3-e5f4-430c-a2b3-21afdd79dd12": {
+    "url": "db://assets/AssetsPackage/GUI/Animation/bq_6/skeleton.png",
+    "value": {}
+  },
+  "f9df6b74-b3ec-44c5-95ea-7fc05745154d": {
+    "url": "db://assets/AssetsPackage/GUI/Animation/bq_7/skeleton.atlas",
+    "value": {}
+  },
+  "7b64d22d-8511-4d64-b7bb-4b4fcc5afaa9": {
+    "url": "db://assets/AssetsPackage/GUI/Animation/bq_7/skeleton.json",
+    "value": {}
+  },
+  "dd1dd5b7-d96a-4f52-8ae8-8fbb4b4e6925": {
+    "url": "db://assets/AssetsPackage/GUI/Animation/bq_7/skeleton.png",
+    "value": {}
+  },
+  "ebfda3b3-d955-4dea-a93f-8a81cab9dcda": {
+    "url": "db://assets/AssetsPackage/GUI/Animation/bq_8/skeleton.atlas",
+    "value": {}
+  },
+  "d5a9b757-3b9a-45a2-9663-d1cacbda2aaf": {
+    "url": "db://assets/AssetsPackage/GUI/Animation/bq_8/skeleton.json",
+    "value": {}
+  },
+  "ed33529a-a6e4-4e01-aa92-62dda299b1d5": {
+    "url": "db://assets/AssetsPackage/GUI/Animation/bq_8/skeleton.png",
+    "value": {}
+  },
+  "0d8e5610-300d-4764-92d2-4713d8868853": {
+    "url": "db://assets/AssetsPackage/GUI/Animation/bq_9/skeleton.atlas",
+    "value": {}
+  },
+  "ee4e4eb3-06f1-4cc7-ae6a-44c9402c114e": {
+    "url": "db://assets/AssetsPackage/GUI/Animation/bq_9/skeleton.json",
+    "value": {}
+  },
+  "1b77b64b-0547-4bcc-8ad8-30cdf79dcf70": {
+    "url": "db://assets/AssetsPackage/GUI/Animation/bq_9/skeleton.png",
+    "value": {}
+  },
+  "d7bccaeb-1959-471d-adc0-c20c8096fba4": {
+    "url": "db://assets/AssetsPackage/GUI/Animation/win/dzz_cj_wl.atlas",
+    "value": {}
+  },
+  "14989e57-67ef-40bb-bec2-0b035b3f2de4": {
+    "url": "db://assets/AssetsPackage/GUI/Animation/particle_jinbi/jinbi.plist",
+    "value": {}
+  },
+  "d5b6d8aa-0439-4af6-aac4-d2a162233dc2": {
+    "url": "db://assets/AssetsPackage/GUI/Animation/win/dzz_cj_wl.json",
+    "value": {}
+  },
+  "0c14b03d-d888-4987-b148-da719df7f4df": {
+    "url": "db://assets/AssetsPackage/GUI/Animation/win/dzz_cj_wl.png",
+    "value": {}
+  },
+  "bbe37b61-a1da-4171-8042-8c90063dab76": {
+    "url": "db://assets/AssetsPackage/GUI/Component/Room/player-bottom.prefab",
+    "value": {}
+  },
+  "b00c4cf5-645a-49f2-82cb-a2a7df89c3e8": {
+    "url": "db://assets/AssetsPackage/GUI/Component/Room/player-left.prefab",
+    "value": {}
+  },
+  "5b8294f5-e943-4ea6-9b23-1796b35e8783": {
+    "url": "db://assets/AssetsPackage/GUI/Component/Room/player-right.prefab",
+    "value": {}
+  },
+  "b509785d-5f37-490b-a60f-1c0b995211ea": {
+    "url": "db://assets/AssetsPackage/GUI/Component/Room/player-top.prefab",
+    "value": {}
+  },
+  "b83f802a-2578-4b8c-829a-4e91ace8ddf5": {
+    "url": "db://assets/AssetsPackage/GUI/Component/Room/PlayerCtrl.ts",
+    "value": {}
+  },
+  "c2539d9d-c43b-4d1a-852f-1a2b42e8d36e": {
+    "url": "db://assets/AssetsPackage/GUI/Component/Slider/Slider.prefab",
+    "value": {}
+  },
+  "e88d3028-157e-40e6-9007-b9c68f36eb04": {
+    "url": "db://assets/AssetsPackage/GUI/Component/Slider/SliderCtrl.ts",
+    "value": {}
+  },
+  "aa8c743f-6212-4980-b0e2-84dd8994067c": {
+    "url": "db://assets/AssetsPackage/GUI/Texture/Common/auto-atlas.pac",
+    "value": {}
+  },
+  "0859efb4-c5b4-4509-bcc6-853e509db5c2": {
+    "url": "db://assets/AssetsPackage/GUI/Texture/Common/avatar_demo.jpg",
+    "value": {}
+  },
+  "f9314f4a-6ac4-4885-b8a1-6c9b36180f0c": {
+    "url": "db://assets/AssetsPackage/GUI/Texture/Common/back_btn.png",
+    "value": {}
+  },
+  "cbbf79e0-c37b-42da-acaa-47d30f1f09ac": {
+    "url": "db://assets/AssetsPackage/GUI/Texture/Common/btn1.png",
+    "value": {}
+  },
+  "561548dd-11ec-47f3-bdaa-0b44ab537195": {
+    "url": "db://assets/AssetsPackage/GUI/Texture/Common/btn2.png",
+    "value": {}
+  },
+  "e6eaed38-d558-43cc-adf3-5ac754160727": {
+    "url": "db://assets/AssetsPackage/GUI/Texture/Common/cancel_btn.png",
+    "value": {}
+  },
+  "7794937f-915c-4191-8a6b-9345d292879c": {
+    "url": "db://assets/AssetsPackage/GUI/Texture/Common/cancel_btn_text.png",
+    "value": {}
+  },
+  "78c77a45-3d72-4d43-8435-54d8d3dd6fc9": {
+    "url": "db://assets/AssetsPackage/GUI/Texture/Common/close_btn.png",
+    "value": {}
+  },
+  "e620af5f-60d1-4f2b-bdaa-c048c37ea69f": {
+    "url": "db://assets/AssetsPackage/GUI/Texture/Common/confirm_btn.png",
+    "value": {}
+  },
+  "8e57bc40-b49c-49ce-9e23-39a7334c3c7d": {
+    "url": "db://assets/AssetsPackage/GUI/Texture/Common/confirm_btn_text.png",
+    "value": {}
+  },
+  "e2b324a0-6d08-486f-b8d0-f1fb8c3ab02d": {
+    "url": "db://assets/AssetsPackage/GUI/Texture/Common/load_icon.png",
+    "value": {}
+  },
+  "6703a539-45d6-4a6d-8bcc-706867e07818": {
+    "url": "db://assets/AssetsPackage/GUI/Texture/Common/panel_bg_1.png",
+    "value": {}
+  },
+  "10f11620-ada5-43fa-a374-7110753909d4": {
+    "url": "db://assets/AssetsPackage/GUI/Texture/Common/panel_bg_2.png",
+    "value": {}
+  },
+  "cd7ac385-30ef-4d82-aa63-5bc325387178": {
+    "url": "db://assets/AssetsPackage/GUI/Texture/Common/panel_bg_3.png",
+    "value": {}
+  },
+  "79229c2c-1d5c-4afe-80aa-d20eba28a7b0": {
+    "url": "db://assets/AssetsPackage/GUI/Texture/Common/panel_bg_4.png",
+    "value": {}
+  },
+  "df736d47-b51e-403a-ac4e-25f6bbd0a48c": {
+    "url": "db://assets/AssetsPackage/GUI/Texture/Common/panel_bg_5.png",
+    "value": {}
+  },
+  "100e64cb-afbe-4ce4-96ff-b1bf455aebe0": {
+    "url": "db://assets/AssetsPackage/GUI/Texture/Common/panel_bg_6.png",
+    "value": {}
+  },
+  "729868c0-75fd-410d-9c0e-f4075f06ab0a": {
+    "url": "db://assets/AssetsPackage/GUI/Texture/Common/panel_bg_7.png",
+    "value": {}
+  },
+  "0288b5e2-ce49-4f4f-958c-8e29bb798a8c": {
+    "url": "db://assets/AssetsPackage/GUI/Texture/Common/panel_title_bg1.png",
+    "value": {}
+  },
+  "bce6ba90-c61a-4593-b23b-ebb6e8e96cb6": {
+    "url": "db://assets/AssetsPackage/GUI/Texture/Common/toast_bg.png",
+    "value": {}
+  },
+  "b7724551-7d1a-4b15-be83-dee879c314ec": {
+    "url": "db://assets/AssetsPackage/GUI/Texture/Poker/auto-atlas.pac",
+    "value": {}
+  },
+  "499823a4-fd6a-4da4-9c53-b0e5427d1283": {
+    "url": "db://assets/AssetsPackage/GUI/Texture/Poker/poker_0.png",
+    "value": {}
+  },
+  "dfc2200f-c1a0-4733-abfc-38da3f4a13ee": {
+    "url": "db://assets/AssetsPackage/GUI/Texture/Poker/poker_1.png",
+    "value": {}
+  },
+  "9094a5d1-836f-4fbd-ac41-8b48d210a9aa": {
+    "url": "db://assets/AssetsPackage/GUI/Texture/Poker/poker_10.png",
+    "value": {}
+  },
+  "f408dca6-c4d9-4f63-a281-3d24931e5341": {
+    "url": "db://assets/AssetsPackage/GUI/Texture/Poker/poker_11.png",
+    "value": {}
+  },
+  "4db50b36-7a8a-462a-9d1c-db9f41c0e93c": {
+    "url": "db://assets/AssetsPackage/GUI/Texture/Poker/poker_12.png",
+    "value": {}
+  },
+  "83c97f09-b658-4235-a710-bdb71eac9c6c": {
+    "url": "db://assets/AssetsPackage/GUI/Texture/Poker/poker_13.png",
+    "value": {}
+  },
+  "11d32daa-b535-4d4f-951e-674dc45694d6": {
+    "url": "db://assets/AssetsPackage/GUI/Texture/Poker/poker_14.png",
+    "value": {}
+  },
+  "2883b639-7102-4546-be95-15dbceb9c9f2": {
+    "url": "db://assets/AssetsPackage/GUI/Texture/Poker/poker_15.png",
+    "value": {}
+  },
+  "11f8b307-1bf1-4ab8-9870-bc6300f076b5": {
+    "url": "db://assets/AssetsPackage/GUI/Texture/Poker/poker_16.png",
+    "value": {}
+  },
+  "7b458656-fdf2-4a5c-98fa-6690a2bb6fca": {
+    "url": "db://assets/AssetsPackage/GUI/Texture/Poker/poker_17.png",
+    "value": {}
+  },
+  "721a6914-1d49-43c7-ab18-4287a1ea562b": {
+    "url": "db://assets/AssetsPackage/GUI/Texture/Poker/poker_18.png",
+    "value": {}
+  },
+  "8cccc2d5-1b03-4860-8022-0e1f33a33b00": {
+    "url": "db://assets/AssetsPackage/GUI/Texture/Poker/poker_19.png",
+    "value": {}
+  },
+  "99641ebc-eeff-4537-b30b-44c6b09a9b8e": {
+    "url": "db://assets/AssetsPackage/GUI/Texture/Poker/poker_2.png",
+    "value": {}
+  },
+  "67661cc5-f68d-4cdb-b875-49628e5e4715": {
+    "url": "db://assets/AssetsPackage/GUI/Texture/Poker/poker_20.png",
+    "value": {}
+  },
+  "07906ced-e8b2-4059-aa50-341aac384d74": {
+    "url": "db://assets/AssetsPackage/GUI/Texture/Poker/poker_21.png",
+    "value": {}
+  },
+  "9d210f4f-54e0-446e-80c3-073eff9a0061": {
+    "url": "db://assets/AssetsPackage/GUI/Texture/Poker/poker_22.png",
+    "value": {}
+  },
+  "b90008e4-23c4-4965-a127-edcf01c15842": {
+    "url": "db://assets/AssetsPackage/GUI/Texture/Poker/poker_23.png",
+    "value": {}
+  },
+  "4d1ee8c3-6e62-4a22-b3e8-3988e698c21b": {
+    "url": "db://assets/AssetsPackage/GUI/Texture/Poker/poker_24.png",
+    "value": {}
+  },
+  "da0a67a6-0a8a-4323-9b8a-ff3713dbcc7c": {
+    "url": "db://assets/AssetsPackage/GUI/Texture/Poker/poker_25.png",
+    "value": {}
+  },
+  "f588dd17-bbd3-4231-b850-440f815d27fb": {
+    "url": "db://assets/AssetsPackage/GUI/Texture/Poker/poker_26.png",
+    "value": {}
+  },
+  "069c4d96-529b-424a-8653-316e507328a9": {
+    "url": "db://assets/AssetsPackage/GUI/Texture/Poker/poker_27.png",
+    "value": {}
+  },
+  "e516d56a-261b-4d6b-8163-83578f575986": {
+    "url": "db://assets/AssetsPackage/GUI/Texture/Poker/poker_28.png",
+    "value": {}
+  },
+  "58c0990c-eb81-474e-a327-76eded49fb31": {
+    "url": "db://assets/AssetsPackage/GUI/Texture/Poker/poker_29.png",
+    "value": {}
+  },
+  "fdc9c76f-bc13-409e-b2d1-d095b3efde9e": {
+    "url": "db://assets/AssetsPackage/GUI/Texture/Poker/poker_3.png",
+    "value": {}
+  },
+  "47384687-cbe6-4889-8102-9c1b29619d62": {
+    "url": "db://assets/AssetsPackage/GUI/Texture/Poker/poker_30.png",
+    "value": {}
+  },
+  "376b8157-89e1-4cde-8d4c-3215b8c0ddcb": {
+    "url": "db://assets/AssetsPackage/GUI/Texture/Poker/poker_31.png",
+    "value": {}
+  },
+  "9449acab-fe53-44b8-9ec4-dd08d60c2222": {
+    "url": "db://assets/AssetsPackage/GUI/Texture/Poker/poker_32.png",
+    "value": {}
+  },
+  "09bc8995-0b2f-4c05-a5e5-e0436ed46f1b": {
+    "url": "db://assets/AssetsPackage/GUI/Texture/Poker/poker_33.png",
+    "value": {}
+  },
+  "22a87938-04c8-4942-85b4-9cc58995fbb7": {
+    "url": "db://assets/AssetsPackage/GUI/Texture/Poker/poker_34.png",
+    "value": {}
+  },
+  "34c9efa5-ed62-4379-913f-88a9b662b328": {
+    "url": "db://assets/AssetsPackage/GUI/Texture/Poker/poker_35.png",
+    "value": {}
+  },
+  "4aacf848-81ec-4c3e-891e-85b03e697df4": {
+    "url": "db://assets/AssetsPackage/GUI/Texture/Poker/poker_36.png",
+    "value": {}
+  },
+  "fff51eab-bfb9-4f7b-9cca-fd8aa178f8ce": {
+    "url": "db://assets/AssetsPackage/GUI/Texture/Poker/poker_37.png",
+    "value": {}
+  },
+  "da9a1aab-d3e6-4b0f-b9df-3015a90e3a82": {
+    "url": "db://assets/AssetsPackage/GUI/Texture/Poker/poker_38.png",
+    "value": {}
+  },
+  "b5887b80-38c0-4487-93eb-10d82d5f4b82": {
+    "url": "db://assets/AssetsPackage/GUI/Texture/Poker/poker_39.png",
+    "value": {}
+  },
+  "092dcd77-d266-4709-a689-7a24ce406acc": {
+    "url": "db://assets/AssetsPackage/GUI/Texture/Poker/poker_4.png",
+    "value": {}
+  },
+  "ce677504-8a21-4ab2-8ef1-b8fa70c77987": {
+    "url": "db://assets/AssetsPackage/GUI/Texture/Poker/poker_40.png",
+    "value": {}
+  },
+  "a80f6fe1-f445-48e8-ad52-fff99cd313ff": {
+    "url": "db://assets/AssetsPackage/GUI/Texture/Poker/poker_41.png",
+    "value": {}
+  },
+  "822554f9-c41f-48f8-91df-4542366264d8": {
+    "url": "db://assets/AssetsPackage/GUI/Texture/Poker/poker_42.png",
+    "value": {}
+  },
+  "63c68a26-e5a4-4fbd-a6f1-9972a65dfe82": {
+    "url": "db://assets/AssetsPackage/GUI/Texture/Poker/poker_43.png",
+    "value": {}
+  },
+  "8a427dc4-5c7a-491b-ba99-1dc2cfee68b2": {
+    "url": "db://assets/AssetsPackage/GUI/Texture/Poker/poker_44.png",
+    "value": {}
+  },
+  "dd73940e-8630-41b6-8697-f9c0ebe71e99": {
+    "url": "db://assets/AssetsPackage/GUI/Texture/Poker/poker_45.png",
+    "value": {}
+  },
+  "e655892f-385d-4ab1-80bc-f8e30af0a99a": {
+    "url": "db://assets/AssetsPackage/GUI/Texture/Poker/poker_46.png",
+    "value": {}
+  },
+  "91faa61d-8542-4d60-ad36-6936e1fe21c5": {
+    "url": "db://assets/AssetsPackage/GUI/Texture/Poker/poker_47.png",
+    "value": {}
+  },
+  "9dc9451d-b644-4be9-b720-fba3d8237896": {
+    "url": "db://assets/AssetsPackage/GUI/Texture/Poker/poker_48.png",
+    "value": {}
+  },
+  "4b07e173-6cc3-4583-867b-83d369434f8d": {
+    "url": "db://assets/AssetsPackage/GUI/Texture/Poker/poker_49.png",
+    "value": {}
+  },
+  "b346b849-c45b-4e64-a959-26f17a14a630": {
+    "url": "db://assets/AssetsPackage/GUI/Texture/Poker/poker_5.png",
+    "value": {}
+  },
+  "36295025-d3c8-4bc1-84ce-f2e4a9c8b3ad": {
+    "url": "db://assets/AssetsPackage/GUI/Texture/Poker/poker_50.png",
+    "value": {}
+  },
+  "e173bef1-6c78-4dd4-94ad-62af95a9c9bd": {
+    "url": "db://assets/AssetsPackage/GUI/Texture/Poker/poker_51.png",
+    "value": {}
+  },
+  "8bd98af1-70d7-4ea9-973f-022716c7b92f": {
+    "url": "db://assets/AssetsPackage/GUI/Texture/Poker/poker_52.png",
+    "value": {}
+  },
+  "ccee22a9-e1c1-46c0-8a9c-7add23d7da93": {
+    "url": "db://assets/AssetsPackage/GUI/Texture/Poker/poker_6.png",
+    "value": {}
+  },
+  "d0d6312a-408e-47bc-9532-ff994511e63c": {
+    "url": "db://assets/AssetsPackage/GUI/Texture/Poker/poker_7.png",
+    "value": {}
+  },
+  "8f30a8bc-d345-413a-b7e4-9a68f2ae6176": {
+    "url": "db://assets/AssetsPackage/GUI/Texture/Poker/poker_8.png",
+    "value": {}
+  },
+  "2d5cac44-02d7-40fe-9d2f-1484248637a5": {
+    "url": "db://assets/AssetsPackage/GUI/Texture/Poker/poker_9.png",
+    "value": {}
+  },
+  "fb0aec81-68ff-463d-93e3-0c5835d61fbe": {
+    "url": "db://assets/AssetsPackage/GUI/Texture/RoomUI/auto-atlas.pac",
+    "value": {}
+  },
+  "962c40e7-55a1-49da-bfa9-1dbf81b8fdee": {
+    "url": "db://assets/AssetsPackage/GUI/Texture/RoomUI/avatar_border_1.png",
+    "value": {}
+  },
+  "21af6d49-d7ff-483b-a6cc-46a5138b095c": {
+    "url": "db://assets/AssetsPackage/GUI/Texture/RoomUI/avatar_border_2.png",
+    "value": {}
+  },
+  "5ca1dc63-181d-416f-8eb1-a494176a6b04": {
+    "url": "db://assets/AssetsPackage/GUI/Texture/RoomUI/avatar_border_3.png",
+    "value": {}
+  },
+  "242c88e7-c18e-4645-8bba-876f9805fd1c": {
+    "url": "db://assets/AssetsPackage/GUI/Texture/RoomUI/avatar_border_4.png",
+    "value": {}
+  },
+  "367a8455-258e-482e-af36-d5771a856d70": {
+    "url": "db://assets/AssetsPackage/GUI/Texture/RoomUI/back_btn.png",
+    "value": {}
+  },
+  "7154fb4b-362d-4a38-bf32-f33cfcd2b1b8": {
+    "url": "db://assets/AssetsPackage/GUI/Texture/RoomUI/bg.png",
+    "value": {}
+  },
+  "38356d14-43b2-42c3-b87b-33dfd3f9793b": {
+    "url": "db://assets/AssetsPackage/GUI/Texture/RoomUI/bottom_mask.png",
+    "value": {}
+  },
+  "955cc6b8-fbe1-4fb8-b77f-2e556dac6613": {
+    "url": "db://assets/AssetsPackage/GUI/Texture/RoomUI/chat_bg.png",
+    "value": {}
+  },
+  "a2ab18b9-2d1d-46ee-ad99-6c15977aa7fc": {
+    "url": "db://assets/AssetsPackage/GUI/Texture/RoomUI/chat_btn.png",
+    "value": {}
+  },
+  "7bf1f149-434e-4120-a6ff-0b6778b900f4": {
+    "url": "db://assets/AssetsPackage/GUI/Texture/RoomUI/chat_line.png",
+    "value": {}
+  },
+  "4258ae14-eea1-4538-82e0-87888ae0ea65": {
+    "url": "db://assets/AssetsPackage/GUI/Texture/RoomUI/chat_panel_bg.png",
+    "value": {}
+  },
+  "9f93c8ea-0bf9-4b13-8979-77a86c120e82": {
+    "url": "db://assets/AssetsPackage/GUI/Texture/RoomUI/chat_tab_1_icon.png",
+    "value": {}
+  },
+  "0f304a4f-12a4-4a14-97b7-882671bd79f7": {
+    "url": "db://assets/AssetsPackage/GUI/Texture/RoomUI/chat_tab_2_icon.png",
+    "value": {}
+  },
+  "ce69fdb7-dd5b-4a82-b9ff-96ef52074c1c": {
+    "url": "db://assets/AssetsPackage/GUI/Texture/RoomUI/chat_tab_normal.png",
+    "value": {}
+  },
+  "48d20315-6b01-420c-a2ef-50a5ea031393": {
+    "url": "db://assets/AssetsPackage/GUI/Texture/RoomUI/chat_tab_select.png",
+    "value": {}
+  },
+  "3d4d1e77-5c5e-473d-9d2c-22a43050fca5": {
+    "url": "db://assets/AssetsPackage/GUI/Texture/RoomUI/clear_avatar_border.png",
+    "value": {}
+  },
+  "9af4ffb6-c1bb-495d-ae42-d3f264775343": {
+    "url": "db://assets/AssetsPackage/GUI/Texture/RoomUI/clear_avatar_border2.png",
+    "value": {}
+  },
+  "d647dc08-0ddf-49c7-bd3a-134fdf6c2905": {
+    "url": "db://assets/AssetsPackage/GUI/Texture/RoomUI/clear_bg_1.png",
+    "value": {}
+  },
+  "55181ae6-9e62-41bd-bfa3-7d8e29c9aed7": {
+    "url": "db://assets/AssetsPackage/GUI/Texture/RoomUI/clear_bg_2.png",
+    "value": {}
+  },
+  "2c5bbc48-ecbe-42f8-a6ce-c984cea22c3a": {
+    "url": "db://assets/AssetsPackage/GUI/Texture/RoomUI/clear_item_bg.png",
+    "value": {}
+  },
+  "9177bc7f-0292-4dd2-8b14-896ef06b4ee0": {
+    "url": "db://assets/AssetsPackage/GUI/Texture/RoomUI/clear_share_btn.png",
+    "value": {}
+  },
+  "9eeab7ec-1d69-4905-a06d-0eb41246fb7b": {
+    "url": "db://assets/AssetsPackage/GUI/Texture/RoomUI/clear_text_jf.png",
+    "value": {}
+  },
+  "06daa175-328e-4ea5-9a8a-43472cff75d3": {
+    "url": "db://assets/AssetsPackage/GUI/Texture/RoomUI/clear_text_wj.png",
+    "value": {}
+  },
+  "d75706bb-e834-4366-bdce-0f3301b90865": {
+    "url": "db://assets/AssetsPackage/GUI/Texture/RoomUI/clear_text_xh.png",
+    "value": {}
+  },
+  "6948201e-d3ad-4710-a26e-d6a2e5f3c7cd": {
+    "url": "db://assets/AssetsPackage/GUI/Texture/RoomUI/clear_title.png",
+    "value": {}
+  },
+  "9b46e34c-6ca2-4562-a5f2-8b26610d4521": {
+    "url": "db://assets/AssetsPackage/GUI/Texture/RoomUI/clear_top_1.png",
+    "value": {}
+  },
+  "0168cc48-f95c-4cb5-b5da-a4d6bf4abf46": {
+    "url": "db://assets/AssetsPackage/GUI/Texture/RoomUI/clear_top_2.png",
+    "value": {}
+  },
+  "4331d367-2c8c-4fc6-bafe-8201eebafc24": {
+    "url": "db://assets/AssetsPackage/GUI/Texture/RoomUI/clear_top_3.png",
+    "value": {}
+  },
+  "2652aee9-6444-4dd4-8d71-44c412cf10ea": {
+    "url": "db://assets/AssetsPackage/GUI/Texture/RoomUI/countdown_icon.png",
+    "value": {}
+  },
+  "91cfb0dc-9b76-4c1a-bf3b-7d06ca1ce3ac": {
+    "url": "db://assets/AssetsPackage/GUI/Texture/RoomUI/dealer_icon.png",
+    "value": {}
+  },
+  "3104d2a8-1159-4c98-b6b7-32861c2c762e": {
+    "url": "db://assets/AssetsPackage/GUI/Texture/RoomUI/double_bg.png",
+    "value": {}
+  },
+  "a6fccfbd-e9f9-44e9-b324-244e933010f4": {
+    "url": "db://assets/AssetsPackage/GUI/Texture/RoomUI/double_btn_text.png",
+    "value": {}
+  },
+  "18fdfcf5-8caa-4c09-b5ec-6dd7e1151568": {
+    "url": "db://assets/AssetsPackage/GUI/Texture/RoomUI/echo_double_text.png",
+    "value": {}
+  },
+  "2efa46ba-d067-431d-bf1e-386405455e56": {
+    "url": "db://assets/AssetsPackage/GUI/Texture/RoomUI/handle_show_fan.png",
+    "value": {}
+  },
+  "18496e21-fd6b-411a-8927-2a4935dd75df": {
+    "url": "db://assets/AssetsPackage/GUI/Texture/RoomUI/handle_show_kai.png",
+    "value": {}
+  },
+  "b7cecf55-9dab-46e5-b434-114f60bbda90": {
+    "url": "db://assets/AssetsPackage/GUI/Texture/RoomUI/handle_show_menpai.png",
+    "value": {}
+  },
+  "c33f864b-0402-428d-a275-5b0a7f619db1": {
+    "url": "db://assets/AssetsPackage/GUI/Texture/RoomUI/handle_show_menpei.png",
+    "value": {}
+  },
+  "57477d7f-f779-4e80-a967-ef35fd304cfe": {
+    "url": "db://assets/AssetsPackage/GUI/Texture/RoomUI/handle_show_qianggong.png",
+    "value": {}
+  },
+  "ca607359-0c63-4a78-a2e6-13a537bf2531": {
+    "url": "db://assets/AssetsPackage/GUI/Texture/RoomUI/handle_show_ren.png",
+    "value": {}
+  },
+  "4d04cf15-d69b-4e8b-8ae5-4621094d8305": {
+    "url": "db://assets/AssetsPackage/GUI/Texture/RoomUI/handle_show_xin.png",
+    "value": {}
+  },
+  "b6384ef8-2c85-42ef-8b3e-2b44c7b28bef": {
+    "url": "db://assets/AssetsPackage/GUI/Texture/RoomUI/handle_show_zou.png",
+    "value": {}
+  },
+  "7349fd6a-a3d5-4e33-9652-51a2b68bcaea": {
+    "url": "db://assets/AssetsPackage/GUI/Texture/RoomUI/hansle_show_sha.png",
+    "value": {}
+  },
+  "9519b6f7-fb0d-4e3e-a402-5d3c527db13b": {
+    "url": "db://assets/AssetsPackage/GUI/Texture/RoomUI/invite_text.png",
+    "value": {}
+  },
+  "4bfefc94-5d5e-4ead-a76a-05979f4ca78c": {
+    "url": "db://assets/AssetsPackage/GUI/Texture/RoomUI/jinbi.png",
+    "value": {}
+  },
+  "056442bb-ac35-438b-a010-1ab396208a3d": {
+    "url": "db://assets/AssetsPackage/GUI/Texture/RoomUI/make_poker_bg.png",
+    "value": {}
+  },
+  "9fa8e731-dd22-481a-a2a0-6ad7616013ac": {
+    "url": "db://assets/AssetsPackage/GUI/Texture/RoomUI/make_poker_panel.png",
+    "value": {}
+  },
+  "c24fa49f-b405-43fa-8144-1385dc981da0": {
+    "url": "db://assets/AssetsPackage/GUI/Texture/RoomUI/multiple_bg.png",
+    "value": {}
+  },
+  "b4b1796b-dccf-46d5-9546-0b05859306d6": {
+    "url": "db://assets/AssetsPackage/GUI/Texture/RoomUI/offline_icon.png",
+    "value": {}
+  },
+  "1386cc6e-0271-4c7e-98bc-e3633911498f": {
+    "url": "db://assets/AssetsPackage/GUI/Texture/RoomUI/ready_icon.png",
+    "value": {}
+  },
+  "e760dee0-e424-4fcd-b754-9eaadcdcabe5": {
+    "url": "db://assets/AssetsPackage/GUI/Texture/RoomUI/score_bg_1.png",
+    "value": {}
+  },
+  "600b8386-c328-4c58-a770-3bde86770fb3": {
+    "url": "db://assets/AssetsPackage/GUI/Texture/RoomUI/score_bg_2.png",
+    "value": {}
+  },
+  "60305d06-8b6c-4e7e-b0d5-4d4c3bbe2881": {
+    "url": "db://assets/AssetsPackage/GUI/Texture/RoomUI/set_btn.png",
+    "value": {}
+  },
+  "082db91f-66f8-40ce-b05c-34ff6abbc414": {
+    "url": "db://assets/AssetsPackage/GUI/Texture/RoomUI/share_btn.png",
+    "value": {}
+  },
+  "58022095-a8ec-470d-ada6-a49dd82e9857": {
+    "url": "db://assets/AssetsPackage/GUI/Texture/RoomUI/top_mask.png",
+    "value": {}
+  },
+  "27b36fa5-7b3f-4d77-9fdd-9ed523eae05d": {
+    "url": "db://assets/AssetsPackage/GUI/Texture/RoomUI/undouble_btn_text.png",
+    "value": {}
+  },
+  "9b219374-e2ea-4562-97a0-27868572baf7": {
+    "url": "db://assets/AssetsPackage/GUI/Texture/Set/auto-atlas.pac",
+    "value": {}
+  },
+  "6f71f3c4-019d-455f-9572-ea8db0a93e34": {
+    "url": "db://assets/AssetsPackage/GUI/Texture/Set/switch_bar.png",
+    "value": {}
+  },
+  "89d16d7c-7f97-48d1-8740-dc648894eb8b": {
+    "url": "db://assets/AssetsPackage/GUI/Texture/Set/switch_close.png",
+    "value": {}
+  },
+  "1c6cfcdb-667a-4849-9d72-a75fe36e5dc0": {
+    "url": "db://assets/AssetsPackage/GUI/Texture/Set/switch_open.png",
+    "value": {}
+  },
+  "1c690c64-1515-48bf-af42-4e124a50acb2": {
+    "url": "db://assets/AssetsPackage/GUI/Texture/Set/text_qhzh.png",
+    "value": {}
+  },
+  "f3e40710-4e87-4de4-b750-6fefdf9aec69": {
+    "url": "db://assets/AssetsPackage/GUI/Texture/Set/title.png",
+    "value": {}
+  },
+  "fab26b03-cb60-4d56-bfa2-066e6438d85a": {
+    "url": "db://assets/uiwd",
+    "value": {}
+  },
+  "a1d7fa07-ed08-4ce2-85a3-bc10c6601c7c": {
+    "url": "db://assets/uiwd/sy2.png",
+    "value": {}
+  },
+  "2d6a3cf0-6ec0-4a35-938a-84432df34601": {
+    "url": "db://assets/uiwd/sy3.png",
+    "value": {}
+  },
+  "de45fde2-f023-4b7c-9f42-b04fcb26b98c": {
+    "url": "db://assets/uiwd/sy5.png",
+    "value": {}
+  },
+  "f6c174d1-e0a1-4512-a19d-fd89d94c8db0": {
+    "url": "db://assets/uiwd/sy7.png",
+    "value": {}
+  },
+  "53a29843-7d0b-4a68-bf61-289adba217ad": {
+    "url": "db://assets/uiwd/sy8.png",
+    "value": {}
+  },
+  "0fe15ccb-1077-4e05-8e29-6a06de744974": {
+    "url": "db://assets/uiwd/sy6.png",
+    "value": {}
+  },
+  "b65b8ca8-8f9e-40d2-9dcd-7248835a5c9c": {
+    "url": "db://assets/uiwd/sy21.png",
+    "value": {}
+  },
+  "a087ce21-d5a9-4b5e-a21c-0b8c7436e72a": {
+    "url": "db://assets/uiwd/bq1.png",
+    "value": {}
+  },
+  "6e033693-0cda-421a-b654-b89e27173737": {
+    "url": "db://assets/uiwd/bq.png",
+    "value": {}
+  },
+  "fc91a531-bc85-4633-956e-aa3fba8141d5": {
+    "url": "db://assets/uiwd/sy4.png",
+    "value": {}
+  },
+  "b8a45ceb-0bb4-4c9e-86ac-04d8975531c2": {
+    "url": "db://assets/uiwd/sy1.png",
+    "value": {}
+  },
+  "263221c2-6e64-4408-ba6a-597ab951fcee": {
+    "url": "db://assets/wdjb",
+    "value": {}
+  },
+  "306de2f7-248c-43df-8177-8bf2d26db415": {
+    "url": "db://assets/wdjb/hdt.ts",
+    "value": {}
+  },
+  "8a672fdb-eb19-41bc-b698-471c3fdc2157": {
+    "url": "db://assets/wdjb/hdt.ts",
+    "value": {}
+  },
+  "52172061-448d-4915-b88a-8e08d776e14c": {
+    "url": "db://assets/wdjb/NewComponen.ts",
+    "value": {}
+  },
+  "f97f5327-52d3-483c-8cff-e46153db33af": {
+    "url": "db://assets/uiwd/qidy",
+    "value": {}
+  },
+  "5be7485f-5e19-4f71-88c6-f422abbca1fd": {
+    "url": "db://assets/uiwd/qidy/loadingbg.jpg",
+    "value": {}
+  },
+  "c5b97f66-ec4c-44ac-9599-d1959bdf62de": {
+    "url": "db://assets/uiwd/pro.png",
+    "value": {}
+  },
+  "d283561c-a222-47fb-bdaa-588c003d5456": {
+    "url": "db://assets/uiwd/pro$bar.png",
+    "value": {}
+  },
+  "830e54d2-d994-4232-ad97-0450ba6f17ff": {
+    "url": "db://assets/AssetsPackage/GUI/Texture/Poker/render-texture.rt",
+    "value": {}
+  },
+  "5be1e1dd-d379-4e10-be1b-243e6b7ead7c": {
+    "url": "db://assets/AssetsPackage/GUI/Texture/Poker/NewComponent.ts",
+    "value": {}
+  },
+  "acbf9735-8901-4fd0-a49f-d9afce27dd20": {
+    "url": "db://assets/AssetsPackage/GUI/Texture/RoomUI/bg.png",
+    "value": {}
+  },
+  "dd871c3b-1e0d-47c1-a6b6-14e851d7fefd": {
+    "url": "db://assets/auto-atlas.pac",
+    "value": {}
+  },
+  "33bfbb6f-e9af-4dc8-8e1b-bf4b28c5e23e": {
+    "url": "db://assets/uiwd/folder",
+    "value": {}
+  },
+  "eeed305a-1eb1-4c90-95d0-04ae25cfbada": {
+    "url": "db://assets/uiwd/folder/11.plist",
+    "value": {}
+  },
+  "b296562c-075c-4e63-8c6c-dbb6d8a6a3d4": {
+    "url": "db://assets/uiwd/folder/11.png",
+    "value": {}
+  },
+  "03275ba6-8087-41b1-b827-27f12a148b7f": {
+    "url": "db://assets/uiwd/folder-001",
+    "value": {}
+  },
+  "14c3033c-a6d0-4be2-9c6d-433d4f8d3867": {
+    "url": "db://assets/uiwd/folder-001/2.plist",
+    "value": {}
+  },
+  "f5564a10-5a5b-457e-b302-3e8dfb6b23fa": {
+    "url": "db://assets/uiwd/folder-001/2.png",
+    "value": {}
+  },
+  "06618c4f-a3a1-4886-a1c1-bbf4b3bf4e87": {
+    "url": "db://assets/uiwd/folder/tc.png",
+    "value": {}
+  },
+  "a74b3e05-fe5f-4819-83dd-e69759e6879d": {
+    "url": "db://assets/uiwd/folder/z.png",
+    "value": {}
+  },
+  "fdec77fa-f41e-44a9-9e09-dd7366eaaca1": {
+    "url": "db://assets/uiwd/folder/x1.png",
+    "value": {}
+  },
+  "4cd13378-b410-4db6-9420-f5bcf2bba569": {
+    "url": "db://assets/uiwd/folder-002",
+    "value": {}
+  },
+  "e817869d-e23a-453e-8639-c62fca273d55": {
+    "url": "db://assets/uiwd/folder-002/2.plist",
+    "value": {}
+  },
+  "f5f0c240-9b6e-4e0c-9232-b8f1da4829e4": {
+    "url": "db://assets/uiwd/folder-002/2.png",
+    "value": {}
+  },
+  "38139c7a-f4a9-44b9-925e-b527d05e5a1e": {
+    "url": "db://assets/uiwd/folder-002/dl.plist",
+    "value": {}
+  },
+  "b95ae8ea-d7f3-4627-9fc3-aaafa918c960": {
+    "url": "db://assets/uiwd/folder-002/dl.png",
+    "value": {}
+  },
+  "5f273764-d2a9-4460-8df8-fe17e98770e1": {
+    "url": "db://assets/uiwd/qidy/dl.png",
+    "value": {}
+  },
+  "7c430a98-8216-4a33-a9bc-dd36c1a3d287": {
+    "url": "db://assets/uiwd/qidy/111.png",
+    "value": {}
+  },
+  "a4eeb9a7-dd07-4d06-b57c-4ff9ee824b5a": {
+    "url": "db://assets/AssetsPackage/GUI/UIPrefabs/AnimationGraphComponent.ts",
+    "value": {}
+  },
+  "857aee9b-dcb0-47eb-97da-37302d1d7bdf": {
+    "url": "db://assets/AnimationGraphComponent-001.ts",
+    "value": {}
+  },
+  "00de836a-e587-49c3-a944-096da147591d": {
+    "url": "db://assets/wdjb/Animation Graph.animgraph",
+    "value": {}
+  },
+  "b636c18b-a61c-4730-9196-6d6ad2b97ad3": {
+    "url": "db://assets/wdjb/animation.anim",
+    "value": {}
+  },
+  "94ae8352-ce3b-4751-a2ad-5a3e1c9d3c38": {
+    "url": "db://assets/wdjb/animation.anim",
+    "value": {}
+  },
+  "93deca99-c483-467c-ae63-ab74aff23d0c": {
+    "url": "db://assets/wdjb/Animation Graph.animgraph",
+    "value": {}
+  },
+  "b1e55935-0450-42e1-9dad-c6c377d415d5": {
+    "url": "db://assets/uiwd/folder-001/99.plist",
+    "value": {}
+  },
+  "ca450644-78be-4f27-9e88-cb4614a878d2": {
+    "url": "db://assets/uiwd/folder-001/99.png",
+    "value": {}
+  },
+  "a7cc9d77-28e0-4e88-9787-7adcf9c270b8": {
+    "url": "db://assets/AssetsPackage/GUI/UIPrefabs/folder",
+    "value": {}
+  },
+  "7eab6881-56ef-4eba-9070-27c8f0ede31a": {
+    "url": "db://assets/AssetsPackage/GUI/UIPrefabs/folder/scene-2d.scene",
+    "value": {}
+  },
+  "56d53d40-0ab1-4efe-b6da-6f8e396a7496": {
+    "url": "db://assets/AssetsPackage/GUI/UIPrefabs/folder/cubemap.cubemap",
+    "value": {}
+  },
+  "a201ef71-60a7-4864-a161-f15d4afabdf3": {
+    "url": "db://assets/AssetsPackage/GUI/UIPrefabs/fenxiang.prefab",
+    "value": {}
+  },
+  "bfb6b4ad-fe9f-4f29-9590-adb78a1e090d": {
+    "url": "db://assets/uiwd/folder-001/20220824153136.png",
+    "value": {}
+  },
+  "82a5c54d-4b2d-4686-ac46-0150937987da": {
+    "url": "db://assets/111.plist",
+    "value": {}
+  },
+  "cff7b59a-2a41-4de1-b14c-fe47b4e1fe5f": {
+    "url": "db://assets/uiwd/folder-001/jnbi.png",
+    "value": {}
+  },
+  "52b76e2a-dd90-44fd-9a58-33862980fda7": {
+    "url": "db://assets/uiwd/folder-001/jnbi.plist",
+    "value": {}
+  },
+  "d5fd3839-fe25-46a8-bfb4-058a66d9d22f": {
+    "url": "db://assets/wdjb/jb.mtl",
+    "value": {}
+  },
+  "74cc226d-ec02-45af-b04e-2d44186040a4": {
+    "url": "db://assets/wdjb/scene-2d.scene",
+    "value": {}
+  },
+  "a6866913-b7ca-466c-b1de-a3a9019e653c": {
+    "url": "db://assets/wdjb/cubemap.cubemap",
+    "value": {}
+  },
+  "9685fe2e-ee53-4a62-983b-77363c46c004": {
+    "url": "db://assets/AssetsPackage/GUI/UIPrefabs/folder/AnimationGraphComponent.ts",
+    "value": {}
+  },
+  "558439b5-0148-4bb8-a74a-dbf20d098d62": {
+    "url": "db://assets/atom.plist",
+    "value": {}
+  },
+  "8ba8072f-8296-49e6-b41a-c05f06469b3f": {
+    "url": "db://assets/22.plist",
+    "value": {}
+  },
+  "4fe6f0ca-ea9e-4d5f-8967-babcd8e08112": {
+    "url": "db://assets/22.plist",
+    "value": {}
+  },
+  "a3479ff7-8bbd-4b3f-809a-3d9c4a21e2df": {
+    "url": "db://assets/1.plist",
+    "value": {}
+  },
+  "a7378f47-8f0a-4b76-bc9d-a453cadc0e3c": {
+    "url": "db://assets/AssetsPackage/GUI/UIPrefabs/fenxiang-001.prefab",
+    "value": {}
+  },
+  "694ef786-8533-4afb-881a-5ddb83a45b42": {
+    "url": "db://assets/Scripts/Game/UIControllers/fenxiangCtrl.ts",
+    "value": {}
+  },
+  "54782aea-7dba-4407-a687-16e32ffc5e72": {
+    "url": "db://assets/Scripts/Game/UIControllers/NewComponent-002.ts",
+    "value": {}
+  },
+  "98b9005b-9b74-4b52-9a56-d5a76c345920": {
+    "url": "db://assets/Scripts/Game/UIControllers/fenxiangCtrl.prefab",
+    "value": {}
+  },
+  "d2976f7f-3b43-4a1f-99fe-a96583347c7d": {
+    "url": "db://assets/Scripts/Game/UIControllers/fenxiang.prefab",
+    "value": {}
+  },
+  "f7baa0a5-b2cc-4054-b73b-299aaae244b5": {
+    "url": "db://assets/uiwd/folder/1661354555160.png",
+    "value": {}
+  },
+  "40156233-5eee-4cc0-9d44-500295f92aca": {
+    "url": "db://assets/wdjb/22.plist",
+    "value": {}
+  },
+  "064b914d-3551-4ef2-9506-81bacae9b302": {
+    "url": "db://assets/wdjb/22.png",
+    "value": {}
+  },
+  "04f8c713-d7ba-4719-a01f-0250d31773e0": {
+    "url": "db://assets/wdjb/22.plist",
+    "value": {}
+  },
+  "af7bd676-2da4-4405-b591-f343d9bb5018": {
+    "url": "db://assets/wdjb/22.png",
+    "value": {}
+  },
+  "ed222198-054a-48e5-8e3f-ad3ada2876b9": {
+    "url": "db://assets/scene.scene",
+    "value": {}
+  },
+  "bf3e28fb-3980-4cab-8187-d6a5786cdc4d": {
+    "url": "db://assets/AssetsPackage/UILoading/UILoading_bg.jpg",
+    "value": {}
+  },
+  "8c534398-c00a-4975-a29b-259c548160ce": {
+    "url": "db://assets/resources",
+    "value": {}
+  },
+  "394be81e-ebc0-4580-b00d-de63a4cf6d2d": {
+    "url": "db://assets/resources/texture",
+    "value": {}
+  },
+  "1cacb4ec-d03c-4d92-850b-f20a00ea054b": {
+    "url": "db://assets/resources/texture/handle_show_shuiyu.png",
+    "value": {}
+  },
+  "5b4edc7e-8d82-4b74-a597-ac835acfb62a": {
+    "url": "db://assets/resources/texture/handle_show_shuiyutianxia.png",
+    "value": {}
+  }
+}

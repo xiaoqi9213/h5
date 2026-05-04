@@ -1,0 +1,30 @@
+{
+  "__type__": "cc.SpriteFrame",
+  "content": {
+    "name": "handle_btn_text_0",
+    "atlas": "",
+    "rect": {
+      "x": 0,
+      "y": 1,
+      "width": 282,
+      "height": 292
+    },
+    "offset": {
+      "x": -9,
+      "y": 3
+    },
+    "originalSize": {
+      "width": 300,
+      "height": 300
+    },
+    "rotated": false,
+    "capInsets": [
+      0,
+      0,
+      0,
+      0
+    ],
+    "texture": "cb13b3c6-b7bb-4920-bcc4-df5a75e9f697@6c48a",
+    "packable": true
+  }
+}

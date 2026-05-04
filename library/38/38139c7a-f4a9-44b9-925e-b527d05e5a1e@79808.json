@@ -1,0 +1,30 @@
+{
+  "__type__": "cc.SpriteFrame",
+  "content": {
+    "name": "微信图片_20220812112352",
+    "atlas": "38139c7a-f4a9-44b9-925e-b527d05e5a1e",
+    "rect": {
+      "x": 249,
+      "y": 376,
+      "width": 245,
+      "height": 94
+    },
+    "offset": {
+      "x": 0,
+      "y": 0
+    },
+    "originalSize": {
+      "width": 245,
+      "height": 94
+    },
+    "rotated": false,
+    "capInsets": [
+      0,
+      0,
+      0,
+      0
+    ],
+    "texture": "b95ae8ea-d7f3-4627-9fc3-aaafa918c960@6c48a",
+    "packable": true
+  }
+}

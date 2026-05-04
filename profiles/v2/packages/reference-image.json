@@ -1,0 +1,31 @@
+{
+  "__version__": "1.0.0",
+  "show": false,
+  "opacity": 50,
+  "root-path": "C:\\Users\\86151\\Desktop\\水鱼\\设计图\\正式图\\水鱼金榜",
+  "config": {
+    "images": [
+      {
+        "path": "C:\\Users\\86151\\Desktop\\水鱼\\设计图\\正式图\\大厅更多\\设置标注.png",
+        "x": 0,
+        "y": 0,
+        "opacity": 50
+      },
+      {
+        "path": "C:\\Users\\86151\\Desktop\\水鱼\\设计图\\正式图\\水鱼金榜\\标注.png",
+        "x": 0,
+        "y": 0,
+        "opacity": 50
+      }
+    ],
+    "sceneUUID": {
+      "68ba4cdc-936c-431b-b7aa-b9b221879971": {
+        "path": "C:\\Users\\86151\\Desktop\\水鱼\\设计图\\正式图\\大厅更多\\设置标注.png"
+      },
+      "07721422-f050-40d3-8bea-9a0310fd97f4": {
+        "path": "C:\\Users\\86151\\Desktop\\水鱼\\设计图\\正式图\\水鱼金榜\\标注.png"
+      }
+    },
+    "scene": "07721422-f050-40d3-8bea-9a0310fd97f4"
+  }
+}

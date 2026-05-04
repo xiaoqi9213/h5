@@ -1,0 +1,30 @@
+{
+  "__type__": "cc.SpriteFrame",
+  "content": {
+    "name": "handle_show_xin",
+    "atlas": "",
+    "rect": {
+      "x": 1,
+      "y": 1,
+      "width": 133,
+      "height": 74
+    },
+    "offset": {
+      "x": 0,
+      "y": 0
+    },
+    "originalSize": {
+      "width": 135,
+      "height": 76
+    },
+    "rotated": false,
+    "capInsets": [
+      0,
+      0,
+      0,
+      0
+    ],
+    "texture": "4d04cf15-d69b-4e8b-8ae5-4621094d8305@6c48a",
+    "packable": true
+  }
+}

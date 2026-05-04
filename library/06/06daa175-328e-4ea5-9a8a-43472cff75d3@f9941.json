@@ -1,0 +1,30 @@
+{
+  "__type__": "cc.SpriteFrame",
+  "content": {
+    "name": "clear_text_wj",
+    "atlas": "",
+    "rect": {
+      "x": 1,
+      "y": 1,
+      "width": 79,
+      "height": 45
+    },
+    "offset": {
+      "x": -0.5,
+      "y": 0
+    },
+    "originalSize": {
+      "width": 82,
+      "height": 47
+    },
+    "rotated": false,
+    "capInsets": [
+      0,
+      0,
+      0,
+      0
+    ],
+    "texture": "06daa175-328e-4ea5-9a8a-43472cff75d3@6c48a",
+    "packable": true
+  }
+}

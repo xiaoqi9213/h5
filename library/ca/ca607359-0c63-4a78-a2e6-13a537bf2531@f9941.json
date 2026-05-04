@@ -1,0 +1,30 @@
+{
+  "__type__": "cc.SpriteFrame",
+  "content": {
+    "name": "handle_show_ren",
+    "atlas": "",
+    "rect": {
+      "x": 2,
+      "y": 2,
+      "width": 135,
+      "height": 71
+    },
+    "offset": {
+      "x": 0,
+      "y": 0
+    },
+    "originalSize": {
+      "width": 139,
+      "height": 75
+    },
+    "rotated": false,
+    "capInsets": [
+      0,
+      0,
+      0,
+      0
+    ],
+    "texture": "ca607359-0c63-4a78-a2e6-13a537bf2531@6c48a",
+    "packable": true
+  }
+}

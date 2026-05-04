@@ -1,0 +1,30 @@
+{
+  "__type__": "cc.SpriteFrame",
+  "content": {
+    "name": "multiple_bg",
+    "atlas": "",
+    "rect": {
+      "x": 17,
+      "y": 0,
+      "width": 109,
+      "height": 80
+    },
+    "offset": {
+      "x": 8.5,
+      "y": 0.5
+    },
+    "originalSize": {
+      "width": 126,
+      "height": 81
+    },
+    "rotated": false,
+    "capInsets": [
+      0,
+      0,
+      0,
+      0
+    ],
+    "texture": "c24fa49f-b405-43fa-8144-1385dc981da0@6c48a",
+    "packable": true
+  }
+}

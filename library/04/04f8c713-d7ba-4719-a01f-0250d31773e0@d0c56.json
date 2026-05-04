@@ -1,0 +1,30 @@
+{
+  "__type__": "cc.SpriteFrame",
+  "content": {
+    "name": "QQ图片20220824233705_0001_图层-7",
+    "atlas": "04f8c713-d7ba-4719-a01f-0250d31773e0",
+    "rect": {
+      "x": 1,
+      "y": 1405,
+      "width": 291,
+      "height": 111
+    },
+    "offset": {
+      "x": 0,
+      "y": 0
+    },
+    "originalSize": {
+      "width": 291,
+      "height": 111
+    },
+    "rotated": false,
+    "capInsets": [
+      0,
+      0,
+      0,
+      0
+    ],
+    "texture": "af7bd676-2da4-4405-b591-f343d9bb5018@6c48a",
+    "packable": true
+  }
+}

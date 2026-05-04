@@ -1,0 +1,30 @@
+{
+  "__type__": "cc.SpriteFrame",
+  "content": {
+    "name": "chat_tab_normal",
+    "atlas": "",
+    "rect": {
+      "x": 218,
+      "y": 71,
+      "width": 1,
+      "height": 1
+    },
+    "offset": {
+      "x": 109,
+      "y": -35.5
+    },
+    "originalSize": {
+      "width": 219,
+      "height": 72
+    },
+    "rotated": false,
+    "capInsets": [
+      0,
+      0,
+      0,
+      0
+    ],
+    "texture": "ce69fdb7-dd5b-4a82-b9ff-96ef52074c1c@6c48a",
+    "packable": true
+  }
+}

@@ -1,0 +1,30 @@
+{
+  "__type__": "cc.SpriteFrame",
+  "content": {
+    "name": "sy21",
+    "atlas": "",
+    "rect": {
+      "x": 0,
+      "y": 0,
+      "width": 46,
+      "height": 42
+    },
+    "offset": {
+      "x": 0,
+      "y": 0
+    },
+    "originalSize": {
+      "width": 46,
+      "height": 42
+    },
+    "rotated": false,
+    "capInsets": [
+      0,
+      0,
+      0,
+      0
+    ],
+    "texture": "b65b8ca8-8f9e-40d2-9dcd-7248835a5c9c@6c48a",
+    "packable": true
+  }
+}

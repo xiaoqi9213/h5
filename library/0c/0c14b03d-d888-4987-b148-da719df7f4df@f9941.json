@@ -1,0 +1,30 @@
+{
+  "__type__": "cc.SpriteFrame",
+  "content": {
+    "name": "dzz_cj_wl",
+    "atlas": "",
+    "rect": {
+      "x": 117,
+      "y": 475,
+      "width": 758,
+      "height": 1380
+    },
+    "offset": {
+      "x": -528,
+      "y": -141
+    },
+    "originalSize": {
+      "width": 2048,
+      "height": 2048
+    },
+    "rotated": false,
+    "capInsets": [
+      0,
+      0,
+      0,
+      0
+    ],
+    "texture": "0c14b03d-d888-4987-b148-da719df7f4df@6c48a",
+    "packable": true
+  }
+}

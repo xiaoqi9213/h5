@@ -1,0 +1,30 @@
+{
+  "__type__": "cc.SpriteFrame",
+  "content": {
+    "name": "confirm_btn",
+    "atlas": "",
+    "rect": {
+      "x": 1,
+      "y": 1,
+      "width": 281,
+      "height": 109
+    },
+    "offset": {
+      "x": 0,
+      "y": 0
+    },
+    "originalSize": {
+      "width": 283,
+      "height": 111
+    },
+    "rotated": false,
+    "capInsets": [
+      0,
+      0,
+      0,
+      0
+    ],
+    "texture": "e620af5f-60d1-4f2b-bdaa-c048c37ea69f@6c48a",
+    "packable": true
+  }
+}

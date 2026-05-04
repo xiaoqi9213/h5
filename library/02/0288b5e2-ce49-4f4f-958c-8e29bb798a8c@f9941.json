@@ -1,0 +1,30 @@
+{
+  "__type__": "cc.SpriteFrame",
+  "content": {
+    "name": "panel_title_bg1",
+    "atlas": "",
+    "rect": {
+      "x": 3,
+      "y": 3,
+      "width": 565,
+      "height": 161
+    },
+    "offset": {
+      "x": 0,
+      "y": -0.5
+    },
+    "originalSize": {
+      "width": 571,
+      "height": 166
+    },
+    "rotated": false,
+    "capInsets": [
+      0,
+      0,
+      0,
+      0
+    ],
+    "texture": "0288b5e2-ce49-4f4f-958c-8e29bb798a8c@6c48a",
+    "packable": true
+  }
+}

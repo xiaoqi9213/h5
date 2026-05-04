@@ -1,0 +1,30 @@
+{
+  "__type__": "cc.SpriteFrame",
+  "content": {
+    "name": "win_score_num",
+    "atlas": "",
+    "rect": {
+      "x": 1,
+      "y": 1,
+      "width": 223,
+      "height": 166
+    },
+    "offset": {
+      "x": -7.5,
+      "y": 16
+    },
+    "originalSize": {
+      "width": 240,
+      "height": 200
+    },
+    "rotated": false,
+    "capInsets": [
+      0,
+      0,
+      0,
+      0
+    ],
+    "texture": "4f88cb6b-2ca6-4019-84a9-3716f7997b9a@6c48a",
+    "packable": true
+  }
+}

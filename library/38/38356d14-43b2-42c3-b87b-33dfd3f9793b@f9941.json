@@ -1,0 +1,30 @@
+{
+  "__type__": "cc.SpriteFrame",
+  "content": {
+    "name": "bottom_mask",
+    "atlas": "",
+    "rect": {
+      "x": 1,
+      "y": 0,
+      "width": 1081,
+      "height": 141
+    },
+    "offset": {
+      "x": 0.5,
+      "y": 0
+    },
+    "originalSize": {
+      "width": 1082,
+      "height": 141
+    },
+    "rotated": false,
+    "capInsets": [
+      849,
+      141,
+      106,
+      0
+    ],
+    "texture": "38356d14-43b2-42c3-b87b-33dfd3f9793b@6c48a",
+    "packable": true
+  }
+}

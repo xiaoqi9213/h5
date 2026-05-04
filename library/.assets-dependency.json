@@ -1,0 +1,876 @@
+{
+  "path": {
+    "F:\\banya\\cocos\\project\\fish\\assets\\AssetsPackage\\GUI\\Font\\handle_btn_text.fnt": [
+      "F:\\banya\\cocos\\project\\fish\\assets\\AssetsPackage\\GUI\\Font\\handle_btn_text_0.png"
+    ],
+    "F:\\banya\\cocos\\project\\fish\\assets\\AssetsPackage\\GUI\\Font\\lose_score_num.fnt": [
+      "F:\\banya\\cocos\\project\\fish\\assets\\AssetsPackage\\GUI\\Font\\lose_score_num_0.png"
+    ],
+    "F:\\banya\\cocos\\project\\fish\\assets\\AssetsPackage\\GUI\\Font\\echo_multiple.fnt": [
+      "F:\\banya\\cocos\\project\\fish\\assets\\AssetsPackage\\GUI\\Font\\echo_multiple.png"
+    ],
+    "F:\\banya\\cocos\\project\\fish\\assets\\AssetsPackage\\GUI\\Font\\win_score_num.fnt": [
+      "F:\\banya\\cocos\\project\\fish\\assets\\AssetsPackage\\GUI\\Font\\win_score_num.png"
+    ],
+    "F:\\banya\\cocos\\project\\fish\\assets\\AssetsPackage\\GUI\\Animation\\create_room_btn\\ui_chuangjian.json": [
+      "F:\\banya\\cocos\\project\\fish\\assets\\AssetsPackage\\GUI\\Animation\\create_room_btn\\ui_chuangjian.atlas"
+    ],
+    "F:\\banya\\cocos\\project\\fish\\assets\\AssetsPackage\\GUI\\Animation\\bg_paopao\\bg_paopao.json": [
+      "F:\\banya\\cocos\\project\\fish\\assets\\AssetsPackage\\GUI\\Animation\\bg_paopao\\bg_paopao.atlas"
+    ],
+    "F:\\banya\\cocos\\project\\fish\\assets\\AssetsPackage\\GUI\\Animation\\ddz_btn\\ui_doudizhu.json": [
+      "F:\\banya\\cocos\\project\\fish\\assets\\AssetsPackage\\GUI\\Animation\\ddz_btn\\ui_doudizhu.atlas"
+    ],
+    "F:\\banya\\cocos\\project\\fish\\assets\\AssetsPackage\\GUI\\Animation\\join_room_btn\\ui_jiaru.json": [
+      "F:\\banya\\cocos\\project\\fish\\assets\\AssetsPackage\\GUI\\Animation\\join_room_btn\\ui_jiaru.atlas"
+    ],
+    "F:\\banya\\cocos\\project\\fish\\assets\\AssetsPackage\\GUI\\Animation\\hall_yu\\shouye-yu.json": [
+      "F:\\banya\\cocos\\project\\fish\\assets\\AssetsPackage\\GUI\\Animation\\hall_yu\\shouye-yu.atlas"
+    ],
+    "F:\\banya\\cocos\\project\\fish\\assets\\AssetsPackage\\GUI\\Animation\\jiazai_yu\\jiazai_yu.json": [
+      "F:\\banya\\cocos\\project\\fish\\assets\\AssetsPackage\\GUI\\Animation\\jiazai_yu\\jiazai_yu.atlas"
+    ],
+    "F:\\banya\\cocos\\project\\fish\\assets\\AssetsPackage\\GUI\\Animation\\rest_btn\\ui_xiuxianchang.json": [
+      "F:\\banya\\cocos\\project\\fish\\assets\\AssetsPackage\\GUI\\Animation\\rest_btn\\ui_xiuxianchang.atlas"
+    ],
+    "F:\\banya\\cocos\\project\\fish\\assets\\AssetsPackage\\GUI\\Animation\\sign_in_btn\\ui_02.json": [
+      "F:\\banya\\cocos\\project\\fish\\assets\\AssetsPackage\\GUI\\Animation\\sign_in_btn\\ui_02.atlas"
+    ],
+    "F:\\banya\\cocos\\project\\fish\\assets\\AssetsPackage\\GUI\\Animation\\pub_btn\\ui_shuiyu.json": [
+      "F:\\banya\\cocos\\project\\fish\\assets\\AssetsPackage\\GUI\\Animation\\pub_btn\\ui_shuiyu.atlas"
+    ],
+    "F:\\banya\\cocos\\project\\fish\\assets\\AssetsPackage\\GUI\\Animation\\vip_btn\\ui_01.json": [
+      "F:\\banya\\cocos\\project\\fish\\assets\\AssetsPackage\\GUI\\Animation\\vip_btn\\ui_01.atlas"
+    ],
+    "F:\\banya\\cocos\\project\\fish\\assets\\AssetsPackage\\GUI\\Animation\\turntable_btn\\ui_03.json": [
+      "F:\\banya\\cocos\\project\\fish\\assets\\AssetsPackage\\GUI\\Animation\\turntable_btn\\ui_03.atlas"
+    ],
+    "F:\\banya\\cocos\\project\\fish\\assets\\AssetsPackage\\GUI\\Animation\\yun\\yun.json": [
+      "F:\\banya\\cocos\\project\\fish\\assets\\AssetsPackage\\GUI\\Animation\\yun\\yun.atlas"
+    ],
+    "F:\\banya\\cocos\\project\\fish\\assets\\AssetsPackage\\GUI\\Animation\\win\\dzz_cj_wl.json": [
+      "F:\\banya\\cocos\\project\\fish\\assets\\AssetsPackage\\GUI\\Animation\\win\\dzz_cj_wl.atlas"
+    ],
+    "F:\\banya\\cocos\\project\\fish\\assets\\AssetsPackage\\GUI\\Animation\\bq_6\\skeleton.json": [
+      "F:\\banya\\cocos\\project\\fish\\assets\\AssetsPackage\\GUI\\Animation\\bq_6\\skeleton.atlas"
+    ],
+    "F:\\banya\\cocos\\project\\fish\\assets\\AssetsPackage\\GUI\\Animation\\bq_9\\skeleton.json": [
+      "F:\\banya\\cocos\\project\\fish\\assets\\AssetsPackage\\GUI\\Animation\\bq_9\\skeleton.atlas"
+    ],
+    "F:\\banya\\cocos\\project\\fish\\assets\\AssetsPackage\\GUI\\Animation\\bq_8\\skeleton.json": [
+      "F:\\banya\\cocos\\project\\fish\\assets\\AssetsPackage\\GUI\\Animation\\bq_8\\skeleton.atlas"
+    ],
+    "F:\\banya\\cocos\\project\\fish\\assets\\AssetsPackage\\GUI\\Animation\\bq_10\\skeleton.json": [
+      "F:\\banya\\cocos\\project\\fish\\assets\\AssetsPackage\\GUI\\Animation\\bq_10\\skeleton.atlas"
+    ],
+    "F:\\banya\\cocos\\project\\fish\\assets\\AssetsPackage\\GUI\\Animation\\bq_11\\skeleton.json": [
+      "F:\\banya\\cocos\\project\\fish\\assets\\AssetsPackage\\GUI\\Animation\\bq_11\\skeleton.atlas"
+    ],
+    "F:\\banya\\cocos\\project\\fish\\assets\\AssetsPackage\\GUI\\Animation\\bq_12\\skeleton.json": [
+      "F:\\banya\\cocos\\project\\fish\\assets\\AssetsPackage\\GUI\\Animation\\bq_12\\skeleton.atlas"
+    ],
+    "F:\\banya\\cocos\\project\\fish\\assets\\AssetsPackage\\GUI\\Animation\\bq_1\\skeleton.json": [
+      "F:\\banya\\cocos\\project\\fish\\assets\\AssetsPackage\\GUI\\Animation\\bq_1\\skeleton.atlas"
+    ],
+    "F:\\banya\\cocos\\project\\fish\\assets\\AssetsPackage\\GUI\\Animation\\bq_2\\skeleton.json": [
+      "F:\\banya\\cocos\\project\\fish\\assets\\AssetsPackage\\GUI\\Animation\\bq_2\\skeleton.atlas"
+    ],
+    "F:\\banya\\cocos\\project\\fish\\assets\\AssetsPackage\\GUI\\Animation\\bq_4\\skeleton.json": [
+      "F:\\banya\\cocos\\project\\fish\\assets\\AssetsPackage\\GUI\\Animation\\bq_4\\skeleton.atlas"
+    ],
+    "F:\\banya\\cocos\\project\\fish\\assets\\AssetsPackage\\GUI\\Animation\\bq_3\\skeleton.json": [
+      "F:\\banya\\cocos\\project\\fish\\assets\\AssetsPackage\\GUI\\Animation\\bq_3\\skeleton.atlas"
+    ],
+    "F:\\banya\\cocos\\project\\fish\\assets\\AssetsPackage\\GUI\\Animation\\bq_7\\skeleton.json": [
+      "F:\\banya\\cocos\\project\\fish\\assets\\AssetsPackage\\GUI\\Animation\\bq_7\\skeleton.atlas"
+    ],
+    "F:\\banya\\cocos\\project\\fish\\assets\\AssetsPackage\\GUI\\Animation\\bq_5\\skeleton.json": [
+      "F:\\banya\\cocos\\project\\fish\\assets\\AssetsPackage\\GUI\\Animation\\bq_5\\skeleton.atlas"
+    ],
+    "F:\\banya\\cocos\\project\\shuiyu\\assets\\AssetsPackage\\GUI\\Font\\lose_score_num.fnt": [
+      "F:\\banya\\cocos\\project\\shuiyu\\assets\\AssetsPackage\\GUI\\Font\\lose_score_num_0.png"
+    ],
+    "F:\\banya\\cocos\\project\\shuiyu\\assets\\AssetsPackage\\GUI\\Font\\handle_btn_text.fnt": [
+      "F:\\banya\\cocos\\project\\shuiyu\\assets\\AssetsPackage\\GUI\\Font\\handle_btn_text_0.png"
+    ],
+    "F:\\banya\\cocos\\project\\shuiyu\\assets\\AssetsPackage\\GUI\\Font\\echo_multiple.fnt": [
+      "F:\\banya\\cocos\\project\\shuiyu\\assets\\AssetsPackage\\GUI\\Font\\echo_multiple.png"
+    ],
+    "F:\\banya\\cocos\\project\\shuiyu\\assets\\AssetsPackage\\GUI\\Font\\win_score_num.fnt": [
+      "F:\\banya\\cocos\\project\\shuiyu\\assets\\AssetsPackage\\GUI\\Font\\win_score_num.png"
+    ],
+    "F:\\banya\\cocos\\project\\shuiyu\\assets\\AssetsPackage\\GUI\\Animation\\bg_paopao\\bg_paopao.json": [
+      "F:\\banya\\cocos\\project\\shuiyu\\assets\\AssetsPackage\\GUI\\Animation\\bg_paopao\\bg_paopao.atlas"
+    ],
+    "F:\\banya\\cocos\\project\\shuiyu\\assets\\AssetsPackage\\GUI\\Animation\\bq_10\\skeleton.json": [
+      "F:\\banya\\cocos\\project\\shuiyu\\assets\\AssetsPackage\\GUI\\Animation\\bq_10\\skeleton.atlas"
+    ],
+    "F:\\banya\\cocos\\project\\shuiyu\\assets\\AssetsPackage\\GUI\\Animation\\bq_1\\skeleton.json": [
+      "F:\\banya\\cocos\\project\\shuiyu\\assets\\AssetsPackage\\GUI\\Animation\\bq_1\\skeleton.atlas"
+    ],
+    "F:\\banya\\cocos\\project\\shuiyu\\assets\\AssetsPackage\\GUI\\Animation\\bq_11\\skeleton.json": [
+      "F:\\banya\\cocos\\project\\shuiyu\\assets\\AssetsPackage\\GUI\\Animation\\bq_11\\skeleton.atlas"
+    ],
+    "F:\\banya\\cocos\\project\\shuiyu\\assets\\AssetsPackage\\GUI\\Animation\\bq_12\\skeleton.json": [
+      "F:\\banya\\cocos\\project\\shuiyu\\assets\\AssetsPackage\\GUI\\Animation\\bq_12\\skeleton.atlas"
+    ],
+    "F:\\banya\\cocos\\project\\shuiyu\\assets\\AssetsPackage\\GUI\\Animation\\bq_3\\skeleton.json": [
+      "F:\\banya\\cocos\\project\\shuiyu\\assets\\AssetsPackage\\GUI\\Animation\\bq_3\\skeleton.atlas"
+    ],
+    "F:\\banya\\cocos\\project\\shuiyu\\assets\\AssetsPackage\\GUI\\Animation\\bq_2\\skeleton.json": [
+      "F:\\banya\\cocos\\project\\shuiyu\\assets\\AssetsPackage\\GUI\\Animation\\bq_2\\skeleton.atlas"
+    ],
+    "F:\\banya\\cocos\\project\\shuiyu\\assets\\AssetsPackage\\GUI\\Animation\\bq_4\\skeleton.json": [
+      "F:\\banya\\cocos\\project\\shuiyu\\assets\\AssetsPackage\\GUI\\Animation\\bq_4\\skeleton.atlas"
+    ],
+    "F:\\banya\\cocos\\project\\shuiyu\\assets\\AssetsPackage\\GUI\\Animation\\bq_5\\skeleton.json": [
+      "F:\\banya\\cocos\\project\\shuiyu\\assets\\AssetsPackage\\GUI\\Animation\\bq_5\\skeleton.atlas"
+    ],
+    "F:\\banya\\cocos\\project\\shuiyu\\assets\\AssetsPackage\\GUI\\Animation\\bq_6\\skeleton.json": [
+      "F:\\banya\\cocos\\project\\shuiyu\\assets\\AssetsPackage\\GUI\\Animation\\bq_6\\skeleton.atlas"
+    ],
+    "F:\\banya\\cocos\\project\\shuiyu\\assets\\AssetsPackage\\GUI\\Animation\\bq_7\\skeleton.json": [
+      "F:\\banya\\cocos\\project\\shuiyu\\assets\\AssetsPackage\\GUI\\Animation\\bq_7\\skeleton.atlas"
+    ],
+    "F:\\banya\\cocos\\project\\shuiyu\\assets\\AssetsPackage\\GUI\\Animation\\bq_9\\skeleton.json": [
+      "F:\\banya\\cocos\\project\\shuiyu\\assets\\AssetsPackage\\GUI\\Animation\\bq_9\\skeleton.atlas"
+    ],
+    "F:\\banya\\cocos\\project\\shuiyu\\assets\\AssetsPackage\\GUI\\Animation\\bq_8\\skeleton.json": [
+      "F:\\banya\\cocos\\project\\shuiyu\\assets\\AssetsPackage\\GUI\\Animation\\bq_8\\skeleton.atlas"
+    ],
+    "F:\\banya\\cocos\\project\\shuiyu\\assets\\AssetsPackage\\GUI\\Animation\\create_room_btn\\ui_chuangjian.json": [
+      "F:\\banya\\cocos\\project\\shuiyu\\assets\\AssetsPackage\\GUI\\Animation\\create_room_btn\\ui_chuangjian.atlas"
+    ],
+    "F:\\banya\\cocos\\project\\shuiyu\\assets\\AssetsPackage\\GUI\\Animation\\hall_yu\\shouye-yu.json": [
+      "F:\\banya\\cocos\\project\\shuiyu\\assets\\AssetsPackage\\GUI\\Animation\\hall_yu\\shouye-yu.atlas"
+    ],
+    "F:\\banya\\cocos\\project\\shuiyu\\assets\\AssetsPackage\\GUI\\Animation\\ddz_btn\\ui_doudizhu.json": [
+      "F:\\banya\\cocos\\project\\shuiyu\\assets\\AssetsPackage\\GUI\\Animation\\ddz_btn\\ui_doudizhu.atlas"
+    ],
+    "F:\\banya\\cocos\\project\\shuiyu\\assets\\AssetsPackage\\GUI\\Animation\\jiazai_yu\\jiazai_yu.json": [
+      "F:\\banya\\cocos\\project\\shuiyu\\assets\\AssetsPackage\\GUI\\Animation\\jiazai_yu\\jiazai_yu.atlas"
+    ],
+    "F:\\banya\\cocos\\project\\shuiyu\\assets\\AssetsPackage\\GUI\\Animation\\join_room_btn\\ui_jiaru.json": [
+      "F:\\banya\\cocos\\project\\shuiyu\\assets\\AssetsPackage\\GUI\\Animation\\join_room_btn\\ui_jiaru.atlas"
+    ],
+    "F:\\banya\\cocos\\project\\shuiyu\\assets\\AssetsPackage\\GUI\\Animation\\pub_btn\\ui_shuiyu.json": [
+      "F:\\banya\\cocos\\project\\shuiyu\\assets\\AssetsPackage\\GUI\\Animation\\pub_btn\\ui_shuiyu.atlas"
+    ],
+    "F:\\banya\\cocos\\project\\shuiyu\\assets\\AssetsPackage\\GUI\\Animation\\rest_btn\\ui_xiuxianchang.json": [
+      "F:\\banya\\cocos\\project\\shuiyu\\assets\\AssetsPackage\\GUI\\Animation\\rest_btn\\ui_xiuxianchang.atlas"
+    ],
+    "F:\\banya\\cocos\\project\\shuiyu\\assets\\AssetsPackage\\GUI\\Animation\\turntable_btn\\ui_03.json": [
+      "F:\\banya\\cocos\\project\\shuiyu\\assets\\AssetsPackage\\GUI\\Animation\\turntable_btn\\ui_03.atlas"
+    ],
+    "F:\\banya\\cocos\\project\\shuiyu\\assets\\AssetsPackage\\GUI\\Animation\\sign_in_btn\\ui_02.json": [
+      "F:\\banya\\cocos\\project\\shuiyu\\assets\\AssetsPackage\\GUI\\Animation\\sign_in_btn\\ui_02.atlas"
+    ],
+    "F:\\banya\\cocos\\project\\shuiyu\\assets\\AssetsPackage\\GUI\\Animation\\vip_btn\\ui_01.json": [
+      "F:\\banya\\cocos\\project\\shuiyu\\assets\\AssetsPackage\\GUI\\Animation\\vip_btn\\ui_01.atlas"
+    ],
+    "F:\\banya\\cocos\\project\\shuiyu\\assets\\AssetsPackage\\GUI\\Animation\\win\\dzz_cj_wl.json": [
+      "F:\\banya\\cocos\\project\\shuiyu\\assets\\AssetsPackage\\GUI\\Animation\\win\\dzz_cj_wl.atlas"
+    ],
+    "F:\\banya\\cocos\\project\\shuiyu\\assets\\AssetsPackage\\GUI\\Animation\\yun\\yun.json": [
+      "F:\\banya\\cocos\\project\\shuiyu\\assets\\AssetsPackage\\GUI\\Animation\\yun\\yun.atlas"
+    ],
+    "C:\\Users\\Administrator\\Desktop\\11\\前端源码\\shuiyu\\assets\\AssetsPackage\\GUI\\Font\\handle_btn_text.fnt": [
+      "C:\\Users\\Administrator\\Desktop\\11\\前端源码\\shuiyu\\assets\\AssetsPackage\\GUI\\Font\\handle_btn_text_0.png"
+    ],
+    "C:\\Users\\Administrator\\Desktop\\11\\前端源码\\shuiyu\\assets\\AssetsPackage\\GUI\\Font\\echo_multiple.fnt": [
+      "C:\\Users\\Administrator\\Desktop\\11\\前端源码\\shuiyu\\assets\\AssetsPackage\\GUI\\Font\\echo_multiple.png"
+    ],
+    "C:\\Users\\Administrator\\Desktop\\11\\前端源码\\shuiyu\\assets\\AssetsPackage\\GUI\\Font\\lose_score_num.fnt": [
+      "C:\\Users\\Administrator\\Desktop\\11\\前端源码\\shuiyu\\assets\\AssetsPackage\\GUI\\Font\\lose_score_num_0.png"
+    ],
+    "C:\\Users\\Administrator\\Desktop\\11\\前端源码\\shuiyu\\assets\\AssetsPackage\\GUI\\Font\\win_score_num.fnt": [
+      "C:\\Users\\Administrator\\Desktop\\11\\前端源码\\shuiyu\\assets\\AssetsPackage\\GUI\\Font\\win_score_num.png"
+    ],
+    "C:\\Users\\Administrator\\Desktop\\11\\前端源码\\shuiyu\\assets\\AssetsPackage\\GUI\\Animation\\bq_1\\skeleton.json": [
+      "C:\\Users\\Administrator\\Desktop\\11\\前端源码\\shuiyu\\assets\\AssetsPackage\\GUI\\Animation\\bq_1\\skeleton.atlas"
+    ],
+    "C:\\Users\\Administrator\\Desktop\\11\\前端源码\\shuiyu\\assets\\AssetsPackage\\GUI\\Animation\\bq_10\\skeleton.json": [
+      "C:\\Users\\Administrator\\Desktop\\11\\前端源码\\shuiyu\\assets\\AssetsPackage\\GUI\\Animation\\bq_10\\skeleton.atlas"
+    ],
+    "C:\\Users\\Administrator\\Desktop\\11\\前端源码\\shuiyu\\assets\\AssetsPackage\\GUI\\Animation\\bq_11\\skeleton.json": [
+      "C:\\Users\\Administrator\\Desktop\\11\\前端源码\\shuiyu\\assets\\AssetsPackage\\GUI\\Animation\\bq_11\\skeleton.atlas"
+    ],
+    "C:\\Users\\Administrator\\Desktop\\11\\前端源码\\shuiyu\\assets\\AssetsPackage\\GUI\\Animation\\bq_12\\skeleton.json": [
+      "C:\\Users\\Administrator\\Desktop\\11\\前端源码\\shuiyu\\assets\\AssetsPackage\\GUI\\Animation\\bq_12\\skeleton.atlas"
+    ],
+    "C:\\Users\\Administrator\\Desktop\\11\\前端源码\\shuiyu\\assets\\AssetsPackage\\GUI\\Animation\\bq_3\\skeleton.json": [
+      "C:\\Users\\Administrator\\Desktop\\11\\前端源码\\shuiyu\\assets\\AssetsPackage\\GUI\\Animation\\bq_3\\skeleton.atlas"
+    ],
+    "C:\\Users\\Administrator\\Desktop\\11\\前端源码\\shuiyu\\assets\\AssetsPackage\\GUI\\Animation\\bq_4\\skeleton.json": [
+      "C:\\Users\\Administrator\\Desktop\\11\\前端源码\\shuiyu\\assets\\AssetsPackage\\GUI\\Animation\\bq_4\\skeleton.atlas"
+    ],
+    "C:\\Users\\Administrator\\Desktop\\11\\前端源码\\shuiyu\\assets\\AssetsPackage\\GUI\\Animation\\bq_5\\skeleton.json": [
+      "C:\\Users\\Administrator\\Desktop\\11\\前端源码\\shuiyu\\assets\\AssetsPackage\\GUI\\Animation\\bq_5\\skeleton.atlas"
+    ],
+    "C:\\Users\\Administrator\\Desktop\\11\\前端源码\\shuiyu\\assets\\AssetsPackage\\GUI\\Animation\\bq_2\\skeleton.json": [
+      "C:\\Users\\Administrator\\Desktop\\11\\前端源码\\shuiyu\\assets\\AssetsPackage\\GUI\\Animation\\bq_2\\skeleton.atlas"
+    ],
+    "C:\\Users\\Administrator\\Desktop\\11\\前端源码\\shuiyu\\assets\\AssetsPackage\\GUI\\Animation\\bq_7\\skeleton.json": [
+      "C:\\Users\\Administrator\\Desktop\\11\\前端源码\\shuiyu\\assets\\AssetsPackage\\GUI\\Animation\\bq_7\\skeleton.atlas"
+    ],
+    "C:\\Users\\Administrator\\Desktop\\11\\前端源码\\shuiyu\\assets\\AssetsPackage\\GUI\\Animation\\bq_6\\skeleton.json": [
+      "C:\\Users\\Administrator\\Desktop\\11\\前端源码\\shuiyu\\assets\\AssetsPackage\\GUI\\Animation\\bq_6\\skeleton.atlas"
+    ],
+    "C:\\Users\\Administrator\\Desktop\\11\\前端源码\\shuiyu\\assets\\AssetsPackage\\GUI\\Animation\\bq_8\\skeleton.json": [
+      "C:\\Users\\Administrator\\Desktop\\11\\前端源码\\shuiyu\\assets\\AssetsPackage\\GUI\\Animation\\bq_8\\skeleton.atlas"
+    ],
+    "C:\\Users\\Administrator\\Desktop\\11\\前端源码\\shuiyu\\assets\\AssetsPackage\\GUI\\Animation\\bq_9\\skeleton.json": [
+      "C:\\Users\\Administrator\\Desktop\\11\\前端源码\\shuiyu\\assets\\AssetsPackage\\GUI\\Animation\\bq_9\\skeleton.atlas"
+    ],
+    "C:\\Users\\Administrator\\Desktop\\11\\前端源码\\shuiyu\\assets\\AssetsPackage\\GUI\\Animation\\win\\dzz_cj_wl.json": [
+      "C:\\Users\\Administrator\\Desktop\\11\\前端源码\\shuiyu\\assets\\AssetsPackage\\GUI\\Animation\\win\\dzz_cj_wl.atlas"
+    ],
+    "C:\\Users\\Administrator\\Desktop\\zixshuiu\\assets\\AssetsPackage\\GUI\\Font\\lose_score_num.fnt": [
+      "C:\\Users\\Administrator\\Desktop\\zixshuiu\\assets\\AssetsPackage\\GUI\\Font\\lose_score_num_0.png"
+    ],
+    "C:\\Users\\Administrator\\Desktop\\zixshuiu\\assets\\AssetsPackage\\GUI\\Font\\win_score_num.fnt": [
+      "C:\\Users\\Administrator\\Desktop\\zixshuiu\\assets\\AssetsPackage\\GUI\\Font\\win_score_num.png"
+    ],
+    "C:\\Users\\Administrator\\Desktop\\zixshuiu\\assets\\AssetsPackage\\GUI\\Font\\echo_multiple.fnt": [
+      "C:\\Users\\Administrator\\Desktop\\zixshuiu\\assets\\AssetsPackage\\GUI\\Font\\echo_multiple.png"
+    ],
+    "C:\\Users\\Administrator\\Desktop\\zixshuiu\\assets\\AssetsPackage\\GUI\\Font\\handle_btn_text.fnt": [
+      "C:\\Users\\Administrator\\Desktop\\zixshuiu\\assets\\AssetsPackage\\GUI\\Font\\handle_btn_text_0.png"
+    ],
+    "C:\\Users\\Administrator\\Desktop\\zixshuiu\\assets\\AssetsPackage\\GUI\\Animation\\bq_1\\skeleton.json": [
+      "C:\\Users\\Administrator\\Desktop\\zixshuiu\\assets\\AssetsPackage\\GUI\\Animation\\bq_1\\skeleton.atlas"
+    ],
+    "C:\\Users\\Administrator\\Desktop\\zixshuiu\\assets\\AssetsPackage\\GUI\\Animation\\bq_11\\skeleton.json": [
+      "C:\\Users\\Administrator\\Desktop\\zixshuiu\\assets\\AssetsPackage\\GUI\\Animation\\bq_11\\skeleton.atlas"
+    ],
+    "C:\\Users\\Administrator\\Desktop\\zixshuiu\\assets\\AssetsPackage\\GUI\\Animation\\bq_12\\skeleton.json": [
+      "C:\\Users\\Administrator\\Desktop\\zixshuiu\\assets\\AssetsPackage\\GUI\\Animation\\bq_12\\skeleton.atlas"
+    ],
+    "C:\\Users\\Administrator\\Desktop\\zixshuiu\\assets\\AssetsPackage\\GUI\\Animation\\bq_10\\skeleton.json": [
+      "C:\\Users\\Administrator\\Desktop\\zixshuiu\\assets\\AssetsPackage\\GUI\\Animation\\bq_10\\skeleton.atlas"
+    ],
+    "C:\\Users\\Administrator\\Desktop\\zixshuiu\\assets\\AssetsPackage\\GUI\\Animation\\bq_3\\skeleton.json": [
+      "C:\\Users\\Administrator\\Desktop\\zixshuiu\\assets\\AssetsPackage\\GUI\\Animation\\bq_3\\skeleton.atlas"
+    ],
+    "C:\\Users\\Administrator\\Desktop\\zixshuiu\\assets\\AssetsPackage\\GUI\\Animation\\bq_4\\skeleton.json": [
+      "C:\\Users\\Administrator\\Desktop\\zixshuiu\\assets\\AssetsPackage\\GUI\\Animation\\bq_4\\skeleton.atlas"
+    ],
+    "C:\\Users\\Administrator\\Desktop\\zixshuiu\\assets\\AssetsPackage\\GUI\\Animation\\bq_2\\skeleton.json": [
+      "C:\\Users\\Administrator\\Desktop\\zixshuiu\\assets\\AssetsPackage\\GUI\\Animation\\bq_2\\skeleton.atlas"
+    ],
+    "C:\\Users\\Administrator\\Desktop\\zixshuiu\\assets\\AssetsPackage\\GUI\\Animation\\bq_5\\skeleton.json": [
+      "C:\\Users\\Administrator\\Desktop\\zixshuiu\\assets\\AssetsPackage\\GUI\\Animation\\bq_5\\skeleton.atlas"
+    ],
+    "C:\\Users\\Administrator\\Desktop\\zixshuiu\\assets\\AssetsPackage\\GUI\\Animation\\bq_7\\skeleton.json": [
+      "C:\\Users\\Administrator\\Desktop\\zixshuiu\\assets\\AssetsPackage\\GUI\\Animation\\bq_7\\skeleton.atlas"
+    ],
+    "C:\\Users\\Administrator\\Desktop\\zixshuiu\\assets\\AssetsPackage\\GUI\\Animation\\bq_6\\skeleton.json": [
+      "C:\\Users\\Administrator\\Desktop\\zixshuiu\\assets\\AssetsPackage\\GUI\\Animation\\bq_6\\skeleton.atlas"
+    ],
+    "C:\\Users\\Administrator\\Desktop\\zixshuiu\\assets\\AssetsPackage\\GUI\\Animation\\bq_8\\skeleton.json": [
+      "C:\\Users\\Administrator\\Desktop\\zixshuiu\\assets\\AssetsPackage\\GUI\\Animation\\bq_8\\skeleton.atlas"
+    ],
+    "C:\\Users\\Administrator\\Desktop\\zixshuiu\\assets\\AssetsPackage\\GUI\\Animation\\bq_9\\skeleton.json": [
+      "C:\\Users\\Administrator\\Desktop\\zixshuiu\\assets\\AssetsPackage\\GUI\\Animation\\bq_9\\skeleton.atlas"
+    ],
+    "C:\\Users\\Administrator\\Desktop\\zixshuiu\\assets\\uiwd\\folder\\11.plist": [
+      "C:\\Users\\Administrator\\Desktop\\zixshuiu\\assets\\uiwd\\folder\\11.png"
+    ],
+    "C:\\Users\\Administrator\\Desktop\\zixshuiu\\assets\\uiwd\\folder-001\\2.plist": [
+      "C:\\Users\\Administrator\\Desktop\\zixshuiu\\assets\\uiwd\\folder-001\\2.png"
+    ],
+    "C:\\Users\\Administrator\\Desktop\\zixshuiu\\assets\\uiwd\\folder-002\\2.plist": [
+      "C:\\Users\\Administrator\\Desktop\\zixshuiu\\assets\\uiwd\\folder-002\\2.png"
+    ],
+    "C:\\Users\\Administrator\\Desktop\\zixshuiu\\assets\\uiwd\\folder-002\\dl.plist": [
+      "C:\\Users\\Administrator\\Desktop\\zixshuiu\\assets\\uiwd\\folder-002\\dl.png"
+    ],
+    "C:\\Users\\Administrator\\Desktop\\zixshuiu\\assets\\uiwd\\folder-001\\99.plist": [
+      "C:\\Users\\Administrator\\Desktop\\zixshuiu\\assets\\uiwd\\folder-001\\99.png"
+    ],
+    "C:\\Users\\Administrator\\Desktop\\zixshuiu\\assets\\AssetsPackage\\GUI\\Animation\\win\\dzz_cj_wl.json": [
+      "C:\\Users\\Administrator\\Desktop\\zixshuiu\\assets\\AssetsPackage\\GUI\\Animation\\win\\dzz_cj_wl.atlas"
+    ],
+    "C:\\Users\\Administrator\\Desktop\\zixshuiu\\assets\\1.plist": [
+      "C:\\Users\\Administrator\\Desktop\\zixshuiu\\assets\\atom.png"
+    ],
+    "C:\\Users\\Administrator\\Desktop\\zixshuiu\\assets\\wdjb\\22.plist": [
+      "C:\\Users\\Administrator\\Desktop\\zixshuiu\\assets\\wdjb\\22.png"
+    ],
+    "C:\\Users\\Admin\\Desktop\\yu\\前端-水鱼Cocos3.5.2-主开发版\\assets\\uiwd\\folder\\11.plist": [
+      "C:\\Users\\Admin\\Desktop\\yu\\前端-水鱼Cocos3.5.2-主开发版\\assets\\uiwd\\folder\\11.png"
+    ],
+    "C:\\Users\\Admin\\Desktop\\yu\\前端-水鱼Cocos3.5.2-主开发版\\assets\\wdjb\\22.plist": [
+      "C:\\Users\\Admin\\Desktop\\yu\\前端-水鱼Cocos3.5.2-主开发版\\assets\\wdjb\\22.png"
+    ],
+    "C:\\Users\\Admin\\Desktop\\yu\\前端-水鱼Cocos3.5.2-主开发版\\assets\\uiwd\\folder-002\\dl.plist": [
+      "C:\\Users\\Admin\\Desktop\\yu\\前端-水鱼Cocos3.5.2-主开发版\\assets\\uiwd\\folder-002\\dl.png"
+    ],
+    "C:\\Users\\Admin\\Desktop\\yu\\前端-水鱼Cocos3.5.2-主开发版\\assets\\uiwd\\folder-001\\2.plist": [
+      "C:\\Users\\Admin\\Desktop\\yu\\前端-水鱼Cocos3.5.2-主开发版\\assets\\uiwd\\folder-001\\2.png"
+    ],
+    "C:\\Users\\Admin\\Desktop\\yu\\前端-水鱼Cocos3.5.2-主开发版\\assets\\uiwd\\folder-001\\99.plist": [
+      "C:\\Users\\Admin\\Desktop\\yu\\前端-水鱼Cocos3.5.2-主开发版\\assets\\uiwd\\folder-001\\99.png"
+    ],
+    "C:\\Users\\Admin\\Desktop\\yu\\前端-水鱼Cocos3.5.2-主开发版\\assets\\uiwd\\folder-002\\2.plist": [
+      "C:\\Users\\Admin\\Desktop\\yu\\前端-水鱼Cocos3.5.2-主开发版\\assets\\uiwd\\folder-002\\2.png"
+    ],
+    "C:\\Users\\Admin\\Desktop\\yu\\前端-水鱼Cocos3.5.2-主开发版\\assets\\AssetsPackage\\GUI\\Font\\echo_multiple.fnt": [
+      "C:\\Users\\Admin\\Desktop\\yu\\前端-水鱼Cocos3.5.2-主开发版\\assets\\AssetsPackage\\GUI\\Font\\echo_multiple.png"
+    ],
+    "C:\\Users\\Admin\\Desktop\\yu\\前端-水鱼Cocos3.5.2-主开发版\\assets\\AssetsPackage\\GUI\\Font\\handle_btn_text.fnt": [
+      "C:\\Users\\Admin\\Desktop\\yu\\前端-水鱼Cocos3.5.2-主开发版\\assets\\AssetsPackage\\GUI\\Font\\handle_btn_text_0.png"
+    ],
+    "C:\\Users\\Admin\\Desktop\\yu\\前端-水鱼Cocos3.5.2-主开发版\\assets\\AssetsPackage\\GUI\\Font\\lose_score_num.fnt": [
+      "C:\\Users\\Admin\\Desktop\\yu\\前端-水鱼Cocos3.5.2-主开发版\\assets\\AssetsPackage\\GUI\\Font\\lose_score_num_0.png"
+    ],
+    "C:\\Users\\Admin\\Desktop\\yu\\前端-水鱼Cocos3.5.2-主开发版\\assets\\AssetsPackage\\GUI\\Font\\win_score_num.fnt": [
+      "C:\\Users\\Admin\\Desktop\\yu\\前端-水鱼Cocos3.5.2-主开发版\\assets\\AssetsPackage\\GUI\\Font\\win_score_num.png"
+    ],
+    "C:\\Users\\Admin\\Desktop\\yu\\前端-水鱼Cocos3.5.2-主开发版\\assets\\AssetsPackage\\GUI\\Animation\\bq_1\\skeleton.json": [
+      "C:\\Users\\Admin\\Desktop\\yu\\前端-水鱼Cocos3.5.2-主开发版\\assets\\AssetsPackage\\GUI\\Animation\\bq_1\\skeleton.atlas"
+    ],
+    "C:\\Users\\Admin\\Desktop\\yu\\前端-水鱼Cocos3.5.2-主开发版\\assets\\AssetsPackage\\GUI\\Animation\\bq_11\\skeleton.json": [
+      "C:\\Users\\Admin\\Desktop\\yu\\前端-水鱼Cocos3.5.2-主开发版\\assets\\AssetsPackage\\GUI\\Animation\\bq_11\\skeleton.atlas"
+    ],
+    "C:\\Users\\Admin\\Desktop\\yu\\前端-水鱼Cocos3.5.2-主开发版\\assets\\AssetsPackage\\GUI\\Animation\\bq_10\\skeleton.json": [
+      "C:\\Users\\Admin\\Desktop\\yu\\前端-水鱼Cocos3.5.2-主开发版\\assets\\AssetsPackage\\GUI\\Animation\\bq_10\\skeleton.atlas"
+    ],
+    "C:\\Users\\Admin\\Desktop\\yu\\前端-水鱼Cocos3.5.2-主开发版\\assets\\AssetsPackage\\GUI\\Animation\\bq_12\\skeleton.json": [
+      "C:\\Users\\Admin\\Desktop\\yu\\前端-水鱼Cocos3.5.2-主开发版\\assets\\AssetsPackage\\GUI\\Animation\\bq_12\\skeleton.atlas"
+    ],
+    "C:\\Users\\Admin\\Desktop\\yu\\前端-水鱼Cocos3.5.2-主开发版\\assets\\AssetsPackage\\GUI\\Animation\\bq_3\\skeleton.json": [
+      "C:\\Users\\Admin\\Desktop\\yu\\前端-水鱼Cocos3.5.2-主开发版\\assets\\AssetsPackage\\GUI\\Animation\\bq_3\\skeleton.atlas"
+    ],
+    "C:\\Users\\Admin\\Desktop\\yu\\前端-水鱼Cocos3.5.2-主开发版\\assets\\AssetsPackage\\GUI\\Animation\\bq_4\\skeleton.json": [
+      "C:\\Users\\Admin\\Desktop\\yu\\前端-水鱼Cocos3.5.2-主开发版\\assets\\AssetsPackage\\GUI\\Animation\\bq_4\\skeleton.atlas"
+    ],
+    "C:\\Users\\Admin\\Desktop\\yu\\前端-水鱼Cocos3.5.2-主开发版\\assets\\AssetsPackage\\GUI\\Animation\\bq_2\\skeleton.json": [
+      "C:\\Users\\Admin\\Desktop\\yu\\前端-水鱼Cocos3.5.2-主开发版\\assets\\AssetsPackage\\GUI\\Animation\\bq_2\\skeleton.atlas"
+    ],
+    "C:\\Users\\Admin\\Desktop\\yu\\前端-水鱼Cocos3.5.2-主开发版\\assets\\AssetsPackage\\GUI\\Animation\\bq_5\\skeleton.json": [
+      "C:\\Users\\Admin\\Desktop\\yu\\前端-水鱼Cocos3.5.2-主开发版\\assets\\AssetsPackage\\GUI\\Animation\\bq_5\\skeleton.atlas"
+    ],
+    "C:\\Users\\Admin\\Desktop\\yu\\前端-水鱼Cocos3.5.2-主开发版\\assets\\AssetsPackage\\GUI\\Animation\\bq_7\\skeleton.json": [
+      "C:\\Users\\Admin\\Desktop\\yu\\前端-水鱼Cocos3.5.2-主开发版\\assets\\AssetsPackage\\GUI\\Animation\\bq_7\\skeleton.atlas"
+    ],
+    "C:\\Users\\Admin\\Desktop\\yu\\前端-水鱼Cocos3.5.2-主开发版\\assets\\AssetsPackage\\GUI\\Animation\\bq_6\\skeleton.json": [
+      "C:\\Users\\Admin\\Desktop\\yu\\前端-水鱼Cocos3.5.2-主开发版\\assets\\AssetsPackage\\GUI\\Animation\\bq_6\\skeleton.atlas"
+    ],
+    "C:\\Users\\Admin\\Desktop\\yu\\前端-水鱼Cocos3.5.2-主开发版\\assets\\AssetsPackage\\GUI\\Animation\\bq_8\\skeleton.json": [
+      "C:\\Users\\Admin\\Desktop\\yu\\前端-水鱼Cocos3.5.2-主开发版\\assets\\AssetsPackage\\GUI\\Animation\\bq_8\\skeleton.atlas"
+    ],
+    "C:\\Users\\Admin\\Desktop\\yu\\前端-水鱼Cocos3.5.2-主开发版\\assets\\AssetsPackage\\GUI\\Animation\\bq_9\\skeleton.json": [
+      "C:\\Users\\Admin\\Desktop\\yu\\前端-水鱼Cocos3.5.2-主开发版\\assets\\AssetsPackage\\GUI\\Animation\\bq_9\\skeleton.atlas"
+    ],
+    "C:\\Users\\Admin\\Desktop\\yu\\前端-水鱼Cocos3.5.2-主开发版\\assets\\AssetsPackage\\GUI\\Animation\\win\\dzz_cj_wl.json": [
+      "C:\\Users\\Admin\\Desktop\\yu\\前端-水鱼Cocos3.5.2-主开发版\\assets\\AssetsPackage\\GUI\\Animation\\win\\dzz_cj_wl.atlas"
+    ],
+    "C:\\Users\\Admin\\Desktop\\yu\\前端-水鱼Cocos3.5.2-主开发版\\assets\\1.plist": [
+      "C:\\Users\\Admin\\Desktop\\yu\\前端-水鱼Cocos3.5.2-主开发版\\assets\\atom.png"
+    ],
+    "C:\\Users\\Admin\\Desktop\\yu\\备份-微信登录-前端\\assets\\uiwd\\folder\\11.plist": [
+      "C:\\Users\\Admin\\Desktop\\yu\\备份-微信登录-前端\\assets\\uiwd\\folder\\11.png"
+    ],
+    "C:\\Users\\Admin\\Desktop\\yu\\备份-微信登录-前端\\assets\\wdjb\\22.plist": [
+      "C:\\Users\\Admin\\Desktop\\yu\\备份-微信登录-前端\\assets\\wdjb\\22.png"
+    ],
+    "C:\\Users\\Admin\\Desktop\\yu\\备份-微信登录-前端\\assets\\uiwd\\folder-001\\2.plist": [
+      "C:\\Users\\Admin\\Desktop\\yu\\备份-微信登录-前端\\assets\\uiwd\\folder-001\\2.png"
+    ],
+    "C:\\Users\\Admin\\Desktop\\yu\\备份-微信登录-前端\\assets\\uiwd\\folder-001\\99.plist": [
+      "C:\\Users\\Admin\\Desktop\\yu\\备份-微信登录-前端\\assets\\uiwd\\folder-001\\99.png"
+    ],
+    "C:\\Users\\Admin\\Desktop\\yu\\备份-微信登录-前端\\assets\\uiwd\\folder-002\\dl.plist": [
+      "C:\\Users\\Admin\\Desktop\\yu\\备份-微信登录-前端\\assets\\uiwd\\folder-002\\dl.png"
+    ],
+    "C:\\Users\\Admin\\Desktop\\yu\\备份-微信登录-前端\\assets\\uiwd\\folder-002\\2.plist": [
+      "C:\\Users\\Admin\\Desktop\\yu\\备份-微信登录-前端\\assets\\uiwd\\folder-002\\2.png"
+    ],
+    "C:\\Users\\Admin\\Desktop\\yu\\备份-微信登录-前端\\assets\\AssetsPackage\\GUI\\Font\\echo_multiple.fnt": [
+      "C:\\Users\\Admin\\Desktop\\yu\\备份-微信登录-前端\\assets\\AssetsPackage\\GUI\\Font\\echo_multiple.png"
+    ],
+    "C:\\Users\\Admin\\Desktop\\yu\\备份-微信登录-前端\\assets\\AssetsPackage\\GUI\\Font\\lose_score_num.fnt": [
+      "C:\\Users\\Admin\\Desktop\\yu\\备份-微信登录-前端\\assets\\AssetsPackage\\GUI\\Font\\lose_score_num_0.png"
+    ],
+    "C:\\Users\\Admin\\Desktop\\yu\\备份-微信登录-前端\\assets\\AssetsPackage\\GUI\\Font\\handle_btn_text.fnt": [
+      "C:\\Users\\Admin\\Desktop\\yu\\备份-微信登录-前端\\assets\\AssetsPackage\\GUI\\Font\\handle_btn_text_0.png"
+    ],
+    "C:\\Users\\Admin\\Desktop\\yu\\备份-微信登录-前端\\assets\\AssetsPackage\\GUI\\Font\\win_score_num.fnt": [
+      "C:\\Users\\Admin\\Desktop\\yu\\备份-微信登录-前端\\assets\\AssetsPackage\\GUI\\Font\\win_score_num.png"
+    ],
+    "C:\\Users\\Admin\\Desktop\\yu\\备份-微信登录-前端\\assets\\AssetsPackage\\GUI\\Animation\\bq_1\\skeleton.json": [
+      "C:\\Users\\Admin\\Desktop\\yu\\备份-微信登录-前端\\assets\\AssetsPackage\\GUI\\Animation\\bq_1\\skeleton.atlas"
+    ],
+    "C:\\Users\\Admin\\Desktop\\yu\\备份-微信登录-前端\\assets\\AssetsPackage\\GUI\\Animation\\bq_10\\skeleton.json": [
+      "C:\\Users\\Admin\\Desktop\\yu\\备份-微信登录-前端\\assets\\AssetsPackage\\GUI\\Animation\\bq_10\\skeleton.atlas"
+    ],
+    "C:\\Users\\Admin\\Desktop\\yu\\备份-微信登录-前端\\assets\\AssetsPackage\\GUI\\Animation\\bq_11\\skeleton.json": [
+      "C:\\Users\\Admin\\Desktop\\yu\\备份-微信登录-前端\\assets\\AssetsPackage\\GUI\\Animation\\bq_11\\skeleton.atlas"
+    ],
+    "C:\\Users\\Admin\\Desktop\\yu\\备份-微信登录-前端\\assets\\AssetsPackage\\GUI\\Animation\\bq_12\\skeleton.json": [
+      "C:\\Users\\Admin\\Desktop\\yu\\备份-微信登录-前端\\assets\\AssetsPackage\\GUI\\Animation\\bq_12\\skeleton.atlas"
+    ],
+    "C:\\Users\\Admin\\Desktop\\yu\\备份-微信登录-前端\\assets\\AssetsPackage\\GUI\\Animation\\bq_3\\skeleton.json": [
+      "C:\\Users\\Admin\\Desktop\\yu\\备份-微信登录-前端\\assets\\AssetsPackage\\GUI\\Animation\\bq_3\\skeleton.atlas"
+    ],
+    "C:\\Users\\Admin\\Desktop\\yu\\备份-微信登录-前端\\assets\\AssetsPackage\\GUI\\Animation\\bq_4\\skeleton.json": [
+      "C:\\Users\\Admin\\Desktop\\yu\\备份-微信登录-前端\\assets\\AssetsPackage\\GUI\\Animation\\bq_4\\skeleton.atlas"
+    ],
+    "C:\\Users\\Admin\\Desktop\\yu\\备份-微信登录-前端\\assets\\AssetsPackage\\GUI\\Animation\\bq_5\\skeleton.json": [
+      "C:\\Users\\Admin\\Desktop\\yu\\备份-微信登录-前端\\assets\\AssetsPackage\\GUI\\Animation\\bq_5\\skeleton.atlas"
+    ],
+    "C:\\Users\\Admin\\Desktop\\yu\\备份-微信登录-前端\\assets\\AssetsPackage\\GUI\\Animation\\bq_2\\skeleton.json": [
+      "C:\\Users\\Admin\\Desktop\\yu\\备份-微信登录-前端\\assets\\AssetsPackage\\GUI\\Animation\\bq_2\\skeleton.atlas"
+    ],
+    "C:\\Users\\Admin\\Desktop\\yu\\备份-微信登录-前端\\assets\\AssetsPackage\\GUI\\Animation\\bq_8\\skeleton.json": [
+      "C:\\Users\\Admin\\Desktop\\yu\\备份-微信登录-前端\\assets\\AssetsPackage\\GUI\\Animation\\bq_8\\skeleton.atlas"
+    ],
+    "C:\\Users\\Admin\\Desktop\\yu\\备份-微信登录-前端\\assets\\AssetsPackage\\GUI\\Animation\\bq_9\\skeleton.json": [
+      "C:\\Users\\Admin\\Desktop\\yu\\备份-微信登录-前端\\assets\\AssetsPackage\\GUI\\Animation\\bq_9\\skeleton.atlas"
+    ],
+    "C:\\Users\\Admin\\Desktop\\yu\\备份-微信登录-前端\\assets\\AssetsPackage\\GUI\\Animation\\bq_7\\skeleton.json": [
+      "C:\\Users\\Admin\\Desktop\\yu\\备份-微信登录-前端\\assets\\AssetsPackage\\GUI\\Animation\\bq_7\\skeleton.atlas"
+    ],
+    "C:\\Users\\Admin\\Desktop\\yu\\备份-微信登录-前端\\assets\\AssetsPackage\\GUI\\Animation\\bq_6\\skeleton.json": [
+      "C:\\Users\\Admin\\Desktop\\yu\\备份-微信登录-前端\\assets\\AssetsPackage\\GUI\\Animation\\bq_6\\skeleton.atlas"
+    ],
+    "C:\\Users\\Admin\\Desktop\\yu\\备份-微信登录-前端\\assets\\AssetsPackage\\GUI\\Animation\\win\\dzz_cj_wl.json": [
+      "C:\\Users\\Admin\\Desktop\\yu\\备份-微信登录-前端\\assets\\AssetsPackage\\GUI\\Animation\\win\\dzz_cj_wl.atlas"
+    ],
+    "C:\\Users\\Admin\\Desktop\\yu\\备份-微信登录-前端\\assets\\1.plist": [
+      "C:\\Users\\Admin\\Desktop\\yu\\备份-微信登录-前端\\assets\\atom.png"
+    ],
+    "C:\\Users\\Admin\\Desktop\\weixin - 副本\\qianduan\\assets\\1.plist": [
+      "C:\\Users\\Admin\\Desktop\\weixin - 副本\\qianduan\\assets\\atom.png"
+    ],
+    "C:\\Users\\Admin\\Desktop\\weixin - 副本\\qianduan\\assets\\uiwd\\folder\\11.plist": [
+      "C:\\Users\\Admin\\Desktop\\weixin - 副本\\qianduan\\assets\\uiwd\\folder\\11.png"
+    ],
+    "C:\\Users\\Admin\\Desktop\\weixin - 副本\\qianduan\\assets\\wdjb\\22.plist": [
+      "C:\\Users\\Admin\\Desktop\\weixin - 副本\\qianduan\\assets\\wdjb\\22.png"
+    ],
+    "C:\\Users\\Admin\\Desktop\\weixin - 副本\\qianduan\\assets\\uiwd\\folder-001\\2.plist": [
+      "C:\\Users\\Admin\\Desktop\\weixin - 副本\\qianduan\\assets\\uiwd\\folder-001\\2.png"
+    ],
+    "C:\\Users\\Admin\\Desktop\\weixin - 副本\\qianduan\\assets\\uiwd\\folder-001\\99.plist": [
+      "C:\\Users\\Admin\\Desktop\\weixin - 副本\\qianduan\\assets\\uiwd\\folder-001\\99.png"
+    ],
+    "C:\\Users\\Admin\\Desktop\\weixin - 副本\\qianduan\\assets\\uiwd\\folder-002\\dl.plist": [
+      "C:\\Users\\Admin\\Desktop\\weixin - 副本\\qianduan\\assets\\uiwd\\folder-002\\dl.png"
+    ],
+    "C:\\Users\\Admin\\Desktop\\weixin - 副本\\qianduan\\assets\\uiwd\\folder-002\\2.plist": [
+      "C:\\Users\\Admin\\Desktop\\weixin - 副本\\qianduan\\assets\\uiwd\\folder-002\\2.png"
+    ],
+    "C:\\Users\\Admin\\Desktop\\weixin - 副本\\qianduan\\assets\\AssetsPackage\\GUI\\Font\\echo_multiple.fnt": [
+      "C:\\Users\\Admin\\Desktop\\weixin - 副本\\qianduan\\assets\\AssetsPackage\\GUI\\Font\\echo_multiple.png"
+    ],
+    "C:\\Users\\Admin\\Desktop\\weixin - 副本\\qianduan\\assets\\AssetsPackage\\GUI\\Font\\handle_btn_text.fnt": [
+      "C:\\Users\\Admin\\Desktop\\weixin - 副本\\qianduan\\assets\\AssetsPackage\\GUI\\Font\\handle_btn_text_0.png"
+    ],
+    "C:\\Users\\Admin\\Desktop\\weixin - 副本\\qianduan\\assets\\AssetsPackage\\GUI\\Font\\lose_score_num.fnt": [
+      "C:\\Users\\Admin\\Desktop\\weixin - 副本\\qianduan\\assets\\AssetsPackage\\GUI\\Font\\lose_score_num_0.png"
+    ],
+    "C:\\Users\\Admin\\Desktop\\weixin - 副本\\qianduan\\assets\\AssetsPackage\\GUI\\Font\\win_score_num.fnt": [
+      "C:\\Users\\Admin\\Desktop\\weixin - 副本\\qianduan\\assets\\AssetsPackage\\GUI\\Font\\win_score_num.png"
+    ],
+    "C:\\Users\\Admin\\Desktop\\weixin - 副本\\qianduan\\assets\\AssetsPackage\\GUI\\Animation\\bq_1\\skeleton.json": [
+      "C:\\Users\\Admin\\Desktop\\weixin - 副本\\qianduan\\assets\\AssetsPackage\\GUI\\Animation\\bq_1\\skeleton.atlas"
+    ],
+    "C:\\Users\\Admin\\Desktop\\weixin - 副本\\qianduan\\assets\\AssetsPackage\\GUI\\Animation\\bq_10\\skeleton.json": [
+      "C:\\Users\\Admin\\Desktop\\weixin - 副本\\qianduan\\assets\\AssetsPackage\\GUI\\Animation\\bq_10\\skeleton.atlas"
+    ],
+    "C:\\Users\\Admin\\Desktop\\weixin - 副本\\qianduan\\assets\\AssetsPackage\\GUI\\Animation\\bq_11\\skeleton.json": [
+      "C:\\Users\\Admin\\Desktop\\weixin - 副本\\qianduan\\assets\\AssetsPackage\\GUI\\Animation\\bq_11\\skeleton.atlas"
+    ],
+    "C:\\Users\\Admin\\Desktop\\weixin - 副本\\qianduan\\assets\\AssetsPackage\\GUI\\Animation\\bq_12\\skeleton.json": [
+      "C:\\Users\\Admin\\Desktop\\weixin - 副本\\qianduan\\assets\\AssetsPackage\\GUI\\Animation\\bq_12\\skeleton.atlas"
+    ],
+    "C:\\Users\\Admin\\Desktop\\weixin - 副本\\qianduan\\assets\\AssetsPackage\\GUI\\Animation\\bq_3\\skeleton.json": [
+      "C:\\Users\\Admin\\Desktop\\weixin - 副本\\qianduan\\assets\\AssetsPackage\\GUI\\Animation\\bq_3\\skeleton.atlas"
+    ],
+    "C:\\Users\\Admin\\Desktop\\weixin - 副本\\qianduan\\assets\\AssetsPackage\\GUI\\Animation\\bq_4\\skeleton.json": [
+      "C:\\Users\\Admin\\Desktop\\weixin - 副本\\qianduan\\assets\\AssetsPackage\\GUI\\Animation\\bq_4\\skeleton.atlas"
+    ],
+    "C:\\Users\\Admin\\Desktop\\weixin - 副本\\qianduan\\assets\\AssetsPackage\\GUI\\Animation\\bq_2\\skeleton.json": [
+      "C:\\Users\\Admin\\Desktop\\weixin - 副本\\qianduan\\assets\\AssetsPackage\\GUI\\Animation\\bq_2\\skeleton.atlas"
+    ],
+    "C:\\Users\\Admin\\Desktop\\weixin - 副本\\qianduan\\assets\\AssetsPackage\\GUI\\Animation\\bq_5\\skeleton.json": [
+      "C:\\Users\\Admin\\Desktop\\weixin - 副本\\qianduan\\assets\\AssetsPackage\\GUI\\Animation\\bq_5\\skeleton.atlas"
+    ],
+    "C:\\Users\\Admin\\Desktop\\weixin - 副本\\qianduan\\assets\\AssetsPackage\\GUI\\Animation\\bq_8\\skeleton.json": [
+      "C:\\Users\\Admin\\Desktop\\weixin - 副本\\qianduan\\assets\\AssetsPackage\\GUI\\Animation\\bq_8\\skeleton.atlas"
+    ],
+    "C:\\Users\\Admin\\Desktop\\weixin - 副本\\qianduan\\assets\\AssetsPackage\\GUI\\Animation\\bq_7\\skeleton.json": [
+      "C:\\Users\\Admin\\Desktop\\weixin - 副本\\qianduan\\assets\\AssetsPackage\\GUI\\Animation\\bq_7\\skeleton.atlas"
+    ],
+    "C:\\Users\\Admin\\Desktop\\weixin - 副本\\qianduan\\assets\\AssetsPackage\\GUI\\Animation\\bq_6\\skeleton.json": [
+      "C:\\Users\\Admin\\Desktop\\weixin - 副本\\qianduan\\assets\\AssetsPackage\\GUI\\Animation\\bq_6\\skeleton.atlas"
+    ],
+    "C:\\Users\\Admin\\Desktop\\weixin - 副本\\qianduan\\assets\\AssetsPackage\\GUI\\Animation\\bq_9\\skeleton.json": [
+      "C:\\Users\\Admin\\Desktop\\weixin - 副本\\qianduan\\assets\\AssetsPackage\\GUI\\Animation\\bq_9\\skeleton.atlas"
+    ],
+    "C:\\Users\\Admin\\Desktop\\weixin - 副本\\qianduan\\assets\\AssetsPackage\\GUI\\Animation\\win\\dzz_cj_wl.json": [
+      "C:\\Users\\Admin\\Desktop\\weixin - 副本\\qianduan\\assets\\AssetsPackage\\GUI\\Animation\\win\\dzz_cj_wl.atlas"
+    ]
+  },
+  "uuid": {
+    "F:\\banya\\cocos\\project\\fish\\assets\\AssetsPackage\\GUI\\Animation\\bg_paopao\\bg_paopao.json": [
+      "ad9f967e-15d7-48ed-934f-24127a6a178a@6c48a"
+    ],
+    "F:\\banya\\cocos\\project\\fish\\assets\\AssetsPackage\\GUI\\Animation\\create_room_btn\\ui_chuangjian.json": [
+      "a8d85546-cef7-4733-a279-3bb95369cef1@6c48a"
+    ],
+    "F:\\banya\\cocos\\project\\fish\\assets\\AssetsPackage\\GUI\\Animation\\ddz_btn\\ui_doudizhu.json": [
+      "46907a56-7f12-49da-8360-b95d3242c722@6c48a"
+    ],
+    "F:\\banya\\cocos\\project\\fish\\assets\\AssetsPackage\\GUI\\Animation\\hall_yu\\shouye-yu.json": [
+      "007518b7-09e3-4d8e-9524-d14170b7fca3@6c48a"
+    ],
+    "F:\\banya\\cocos\\project\\fish\\assets\\AssetsPackage\\GUI\\Animation\\jiazai_yu\\jiazai_yu.json": [
+      "8c003e5a-56c3-435f-80f9-f9fcbf131b27@6c48a"
+    ],
+    "F:\\banya\\cocos\\project\\fish\\assets\\AssetsPackage\\GUI\\Animation\\join_room_btn\\ui_jiaru.json": [
+      "d8e072fc-3df6-481e-9308-c6cf4434cf49@6c48a"
+    ],
+    "F:\\banya\\cocos\\project\\fish\\assets\\AssetsPackage\\GUI\\Animation\\pub_btn\\ui_shuiyu.json": [
+      "042eef45-ea45-4034-b641-63e2ef136db0@6c48a"
+    ],
+    "F:\\banya\\cocos\\project\\fish\\assets\\AssetsPackage\\GUI\\Animation\\rest_btn\\ui_xiuxianchang.json": [
+      "2982c2a2-e3b4-4b6e-af42-bdc6bb0f0d72@6c48a"
+    ],
+    "F:\\banya\\cocos\\project\\fish\\assets\\AssetsPackage\\GUI\\Animation\\sign_in_btn\\ui_02.json": [
+      "94f6c224-4866-4111-8703-e143612cc79b@6c48a"
+    ],
+    "F:\\banya\\cocos\\project\\fish\\assets\\AssetsPackage\\GUI\\Animation\\turntable_btn\\ui_03.json": [
+      "50bd75da-d07e-4053-919c-63e51140ab7d@6c48a"
+    ],
+    "F:\\banya\\cocos\\project\\fish\\assets\\AssetsPackage\\GUI\\Animation\\vip_btn\\ui_01.json": [
+      "29af9217-2c44-48fb-b80d-0ee24970c87c@6c48a"
+    ],
+    "F:\\banya\\cocos\\project\\fish\\assets\\AssetsPackage\\GUI\\Animation\\yun\\yun.json": [
+      "376cac8c-5bcb-4c34-ae19-6a1868f2e94f@6c48a"
+    ],
+    "F:\\banya\\cocos\\project\\fish\\assets\\AssetsPackage\\GUI\\Animation\\win\\dzz_cj_wl.json": [
+      "0c14b03d-d888-4987-b148-da719df7f4df@6c48a"
+    ],
+    "F:\\banya\\cocos\\project\\fish\\assets\\AssetsPackage\\GUI\\Animation\\bq_1\\skeleton.json": [
+      "d70e22c9-8c6e-4f9e-b0c9-b0138c5a639a@6c48a"
+    ],
+    "F:\\banya\\cocos\\project\\fish\\assets\\AssetsPackage\\GUI\\Animation\\bq_4\\skeleton.json": [
+      "5ef50c00-327f-486e-8c94-8a391f078437@6c48a"
+    ],
+    "F:\\banya\\cocos\\project\\fish\\assets\\AssetsPackage\\GUI\\Animation\\bq_2\\skeleton.json": [
+      "714da425-e5f1-46d0-84c8-e8983cc375d0@6c48a"
+    ],
+    "F:\\banya\\cocos\\project\\fish\\assets\\AssetsPackage\\GUI\\Animation\\bq_3\\skeleton.json": [
+      "90b03817-b726-4f5b-924b-fe25dbaa73ca@6c48a"
+    ],
+    "F:\\banya\\cocos\\project\\fish\\assets\\AssetsPackage\\GUI\\Animation\\bq_7\\skeleton.json": [
+      "dd1dd5b7-d96a-4f52-8ae8-8fbb4b4e6925@6c48a"
+    ],
+    "F:\\banya\\cocos\\project\\fish\\assets\\AssetsPackage\\GUI\\Animation\\bq_5\\skeleton.json": [
+      "b3bc9b8b-5ca9-4ae1-995e-6560c94c3ec7@6c48a"
+    ],
+    "F:\\banya\\cocos\\project\\fish\\assets\\AssetsPackage\\GUI\\Animation\\bq_6\\skeleton.json": [
+      "1d8469a3-e5f4-430c-a2b3-21afdd79dd12@6c48a"
+    ],
+    "F:\\banya\\cocos\\project\\fish\\assets\\AssetsPackage\\GUI\\Animation\\bq_9\\skeleton.json": [
+      "1b77b64b-0547-4bcc-8ad8-30cdf79dcf70@6c48a"
+    ],
+    "F:\\banya\\cocos\\project\\fish\\assets\\AssetsPackage\\GUI\\Animation\\bq_8\\skeleton.json": [
+      "ed33529a-a6e4-4e01-aa92-62dda299b1d5@6c48a"
+    ],
+    "F:\\banya\\cocos\\project\\fish\\assets\\AssetsPackage\\GUI\\Animation\\bq_10\\skeleton.json": [
+      "e661d33a-1966-4d65-a667-d44d298ba77e@6c48a"
+    ],
+    "F:\\banya\\cocos\\project\\fish\\assets\\AssetsPackage\\GUI\\Animation\\bq_11\\skeleton.json": [
+      "0e2e9534-2359-401f-a410-7b73181295a8@6c48a"
+    ],
+    "F:\\banya\\cocos\\project\\fish\\assets\\AssetsPackage\\GUI\\Animation\\bq_12\\skeleton.json": [
+      "d87523fb-93ed-45e0-b3fb-a2ba5850cd25@6c48a"
+    ],
+    "F:\\banya\\cocos\\project\\shuiyu\\assets\\AssetsPackage\\GUI\\Animation\\bg_paopao\\bg_paopao.json": [
+      "ad9f967e-15d7-48ed-934f-24127a6a178a@6c48a"
+    ],
+    "F:\\banya\\cocos\\project\\shuiyu\\assets\\AssetsPackage\\GUI\\Animation\\bq_1\\skeleton.json": [
+      "d70e22c9-8c6e-4f9e-b0c9-b0138c5a639a@6c48a"
+    ],
+    "F:\\banya\\cocos\\project\\shuiyu\\assets\\AssetsPackage\\GUI\\Animation\\bq_10\\skeleton.json": [
+      "e661d33a-1966-4d65-a667-d44d298ba77e@6c48a"
+    ],
+    "F:\\banya\\cocos\\project\\shuiyu\\assets\\AssetsPackage\\GUI\\Animation\\bq_11\\skeleton.json": [
+      "0e2e9534-2359-401f-a410-7b73181295a8@6c48a"
+    ],
+    "F:\\banya\\cocos\\project\\shuiyu\\assets\\AssetsPackage\\GUI\\Animation\\bq_12\\skeleton.json": [
+      "d87523fb-93ed-45e0-b3fb-a2ba5850cd25@6c48a"
+    ],
+    "F:\\banya\\cocos\\project\\shuiyu\\assets\\AssetsPackage\\GUI\\Animation\\bq_2\\skeleton.json": [
+      "714da425-e5f1-46d0-84c8-e8983cc375d0@6c48a"
+    ],
+    "F:\\banya\\cocos\\project\\shuiyu\\assets\\AssetsPackage\\GUI\\Animation\\bq_3\\skeleton.json": [
+      "90b03817-b726-4f5b-924b-fe25dbaa73ca@6c48a"
+    ],
+    "F:\\banya\\cocos\\project\\shuiyu\\assets\\AssetsPackage\\GUI\\Animation\\bq_4\\skeleton.json": [
+      "5ef50c00-327f-486e-8c94-8a391f078437@6c48a"
+    ],
+    "F:\\banya\\cocos\\project\\shuiyu\\assets\\AssetsPackage\\GUI\\Animation\\bq_5\\skeleton.json": [
+      "b3bc9b8b-5ca9-4ae1-995e-6560c94c3ec7@6c48a"
+    ],
+    "F:\\banya\\cocos\\project\\shuiyu\\assets\\AssetsPackage\\GUI\\Animation\\bq_6\\skeleton.json": [
+      "1d8469a3-e5f4-430c-a2b3-21afdd79dd12@6c48a"
+    ],
+    "F:\\banya\\cocos\\project\\shuiyu\\assets\\AssetsPackage\\GUI\\Animation\\bq_7\\skeleton.json": [
+      "dd1dd5b7-d96a-4f52-8ae8-8fbb4b4e6925@6c48a"
+    ],
+    "F:\\banya\\cocos\\project\\shuiyu\\assets\\AssetsPackage\\GUI\\Animation\\bq_8\\skeleton.json": [
+      "ed33529a-a6e4-4e01-aa92-62dda299b1d5@6c48a"
+    ],
+    "F:\\banya\\cocos\\project\\shuiyu\\assets\\AssetsPackage\\GUI\\Animation\\bq_9\\skeleton.json": [
+      "1b77b64b-0547-4bcc-8ad8-30cdf79dcf70@6c48a"
+    ],
+    "F:\\banya\\cocos\\project\\shuiyu\\assets\\AssetsPackage\\GUI\\Animation\\create_room_btn\\ui_chuangjian.json": [
+      "a8d85546-cef7-4733-a279-3bb95369cef1@6c48a"
+    ],
+    "F:\\banya\\cocos\\project\\shuiyu\\assets\\AssetsPackage\\GUI\\Animation\\ddz_btn\\ui_doudizhu.json": [
+      "46907a56-7f12-49da-8360-b95d3242c722@6c48a"
+    ],
+    "F:\\banya\\cocos\\project\\shuiyu\\assets\\AssetsPackage\\GUI\\Animation\\hall_yu\\shouye-yu.json": [
+      "007518b7-09e3-4d8e-9524-d14170b7fca3@6c48a"
+    ],
+    "F:\\banya\\cocos\\project\\shuiyu\\assets\\AssetsPackage\\GUI\\Animation\\jiazai_yu\\jiazai_yu.json": [
+      "8c003e5a-56c3-435f-80f9-f9fcbf131b27@6c48a"
+    ],
+    "F:\\banya\\cocos\\project\\shuiyu\\assets\\AssetsPackage\\GUI\\Animation\\join_room_btn\\ui_jiaru.json": [
+      "d8e072fc-3df6-481e-9308-c6cf4434cf49@6c48a"
+    ],
+    "F:\\banya\\cocos\\project\\shuiyu\\assets\\AssetsPackage\\GUI\\Animation\\pub_btn\\ui_shuiyu.json": [
+      "042eef45-ea45-4034-b641-63e2ef136db0@6c48a"
+    ],
+    "F:\\banya\\cocos\\project\\shuiyu\\assets\\AssetsPackage\\GUI\\Animation\\rest_btn\\ui_xiuxianchang.json": [
+      "2982c2a2-e3b4-4b6e-af42-bdc6bb0f0d72@6c48a"
+    ],
+    "F:\\banya\\cocos\\project\\shuiyu\\assets\\AssetsPackage\\GUI\\Animation\\sign_in_btn\\ui_02.json": [
+      "94f6c224-4866-4111-8703-e143612cc79b@6c48a"
+    ],
+    "F:\\banya\\cocos\\project\\shuiyu\\assets\\AssetsPackage\\GUI\\Animation\\turntable_btn\\ui_03.json": [
+      "50bd75da-d07e-4053-919c-63e51140ab7d@6c48a"
+    ],
+    "F:\\banya\\cocos\\project\\shuiyu\\assets\\AssetsPackage\\GUI\\Animation\\vip_btn\\ui_01.json": [
+      "29af9217-2c44-48fb-b80d-0ee24970c87c@6c48a"
+    ],
+    "F:\\banya\\cocos\\project\\shuiyu\\assets\\AssetsPackage\\GUI\\Animation\\win\\dzz_cj_wl.json": [
+      "0c14b03d-d888-4987-b148-da719df7f4df@6c48a"
+    ],
+    "F:\\banya\\cocos\\project\\shuiyu\\assets\\AssetsPackage\\GUI\\Animation\\yun\\yun.json": [
+      "376cac8c-5bcb-4c34-ae19-6a1868f2e94f@6c48a"
+    ],
+    "C:\\Users\\Administrator\\Desktop\\11\\前端源码\\shuiyu\\assets\\AssetsPackage\\GUI\\Animation\\bq_1\\skeleton.json": [
+      "d70e22c9-8c6e-4f9e-b0c9-b0138c5a639a@6c48a"
+    ],
+    "C:\\Users\\Administrator\\Desktop\\11\\前端源码\\shuiyu\\assets\\AssetsPackage\\GUI\\Animation\\bq_10\\skeleton.json": [
+      "e661d33a-1966-4d65-a667-d44d298ba77e@6c48a"
+    ],
+    "C:\\Users\\Administrator\\Desktop\\11\\前端源码\\shuiyu\\assets\\AssetsPackage\\GUI\\Animation\\bq_11\\skeleton.json": [
+      "0e2e9534-2359-401f-a410-7b73181295a8@6c48a"
+    ],
+    "C:\\Users\\Administrator\\Desktop\\11\\前端源码\\shuiyu\\assets\\AssetsPackage\\GUI\\Animation\\bq_12\\skeleton.json": [
+      "d87523fb-93ed-45e0-b3fb-a2ba5850cd25@6c48a"
+    ],
+    "C:\\Users\\Administrator\\Desktop\\11\\前端源码\\shuiyu\\assets\\AssetsPackage\\GUI\\Animation\\bq_2\\skeleton.json": [
+      "714da425-e5f1-46d0-84c8-e8983cc375d0@6c48a"
+    ],
+    "C:\\Users\\Administrator\\Desktop\\11\\前端源码\\shuiyu\\assets\\AssetsPackage\\GUI\\Animation\\bq_3\\skeleton.json": [
+      "90b03817-b726-4f5b-924b-fe25dbaa73ca@6c48a"
+    ],
+    "C:\\Users\\Administrator\\Desktop\\11\\前端源码\\shuiyu\\assets\\AssetsPackage\\GUI\\Animation\\bq_4\\skeleton.json": [
+      "5ef50c00-327f-486e-8c94-8a391f078437@6c48a"
+    ],
+    "C:\\Users\\Administrator\\Desktop\\11\\前端源码\\shuiyu\\assets\\AssetsPackage\\GUI\\Animation\\bq_5\\skeleton.json": [
+      "b3bc9b8b-5ca9-4ae1-995e-6560c94c3ec7@6c48a"
+    ],
+    "C:\\Users\\Administrator\\Desktop\\11\\前端源码\\shuiyu\\assets\\AssetsPackage\\GUI\\Animation\\bq_6\\skeleton.json": [
+      "1d8469a3-e5f4-430c-a2b3-21afdd79dd12@6c48a"
+    ],
+    "C:\\Users\\Administrator\\Desktop\\11\\前端源码\\shuiyu\\assets\\AssetsPackage\\GUI\\Animation\\bq_7\\skeleton.json": [
+      "dd1dd5b7-d96a-4f52-8ae8-8fbb4b4e6925@6c48a"
+    ],
+    "C:\\Users\\Administrator\\Desktop\\11\\前端源码\\shuiyu\\assets\\AssetsPackage\\GUI\\Animation\\bq_8\\skeleton.json": [
+      "ed33529a-a6e4-4e01-aa92-62dda299b1d5@6c48a"
+    ],
+    "C:\\Users\\Administrator\\Desktop\\11\\前端源码\\shuiyu\\assets\\AssetsPackage\\GUI\\Animation\\bq_9\\skeleton.json": [
+      "1b77b64b-0547-4bcc-8ad8-30cdf79dcf70@6c48a"
+    ],
+    "C:\\Users\\Administrator\\Desktop\\11\\前端源码\\shuiyu\\assets\\AssetsPackage\\GUI\\Animation\\win\\dzz_cj_wl.json": [
+      "0c14b03d-d888-4987-b148-da719df7f4df@6c48a"
+    ],
+    "C:\\Users\\Administrator\\Desktop\\zixshuiu\\assets\\AssetsPackage\\GUI\\Animation\\bq_1\\skeleton.json": [
+      "d70e22c9-8c6e-4f9e-b0c9-b0138c5a639a@6c48a"
+    ],
+    "C:\\Users\\Administrator\\Desktop\\zixshuiu\\assets\\AssetsPackage\\GUI\\Animation\\bq_10\\skeleton.json": [
+      "e661d33a-1966-4d65-a667-d44d298ba77e@6c48a"
+    ],
+    "C:\\Users\\Administrator\\Desktop\\zixshuiu\\assets\\AssetsPackage\\GUI\\Animation\\bq_11\\skeleton.json": [
+      "0e2e9534-2359-401f-a410-7b73181295a8@6c48a"
+    ],
+    "C:\\Users\\Administrator\\Desktop\\zixshuiu\\assets\\AssetsPackage\\GUI\\Animation\\bq_12\\skeleton.json": [
+      "d87523fb-93ed-45e0-b3fb-a2ba5850cd25@6c48a"
+    ],
+    "C:\\Users\\Administrator\\Desktop\\zixshuiu\\assets\\AssetsPackage\\GUI\\Animation\\bq_2\\skeleton.json": [
+      "714da425-e5f1-46d0-84c8-e8983cc375d0@6c48a"
+    ],
+    "C:\\Users\\Administrator\\Desktop\\zixshuiu\\assets\\AssetsPackage\\GUI\\Animation\\bq_3\\skeleton.json": [
+      "90b03817-b726-4f5b-924b-fe25dbaa73ca@6c48a"
+    ],
+    "C:\\Users\\Administrator\\Desktop\\zixshuiu\\assets\\AssetsPackage\\GUI\\Animation\\bq_4\\skeleton.json": [
+      "5ef50c00-327f-486e-8c94-8a391f078437@6c48a"
+    ],
+    "C:\\Users\\Administrator\\Desktop\\zixshuiu\\assets\\AssetsPackage\\GUI\\Animation\\bq_5\\skeleton.json": [
+      "b3bc9b8b-5ca9-4ae1-995e-6560c94c3ec7@6c48a"
+    ],
+    "C:\\Users\\Administrator\\Desktop\\zixshuiu\\assets\\AssetsPackage\\GUI\\Animation\\bq_6\\skeleton.json": [
+      "1d8469a3-e5f4-430c-a2b3-21afdd79dd12@6c48a"
+    ],
+    "C:\\Users\\Administrator\\Desktop\\zixshuiu\\assets\\AssetsPackage\\GUI\\Animation\\bq_7\\skeleton.json": [
+      "dd1dd5b7-d96a-4f52-8ae8-8fbb4b4e6925@6c48a"
+    ],
+    "C:\\Users\\Administrator\\Desktop\\zixshuiu\\assets\\AssetsPackage\\GUI\\Animation\\bq_8\\skeleton.json": [
+      "ed33529a-a6e4-4e01-aa92-62dda299b1d5@6c48a"
+    ],
+    "C:\\Users\\Administrator\\Desktop\\zixshuiu\\assets\\AssetsPackage\\GUI\\Animation\\bq_9\\skeleton.json": [
+      "1b77b64b-0547-4bcc-8ad8-30cdf79dcf70@6c48a"
+    ],
+    "C:\\Users\\Administrator\\Desktop\\zixshuiu\\assets\\AssetsPackage\\GUI\\Animation\\win\\dzz_cj_wl.json": [
+      "0c14b03d-d888-4987-b148-da719df7f4df@6c48a"
+    ],
+    "C:\\Users\\Administrator\\Desktop\\zixshuiu\\assets\\wdjb\\jb.mtl": [
+      "1baf0fc9-befa-459c-8bdd-af1a450a0319"
+    ],
+    "C:\\Users\\Admin\\Desktop\\yu\\前端-水鱼Cocos3.5.2-主开发版\\assets\\wdjb\\jb.mtl": [
+      "1baf0fc9-befa-459c-8bdd-af1a450a0319"
+    ],
+    "C:\\Users\\Admin\\Desktop\\yu\\前端-水鱼Cocos3.5.2-主开发版\\assets\\AssetsPackage\\GUI\\Animation\\bq_1\\skeleton.json": [
+      "d70e22c9-8c6e-4f9e-b0c9-b0138c5a639a@6c48a"
+    ],
+    "C:\\Users\\Admin\\Desktop\\yu\\前端-水鱼Cocos3.5.2-主开发版\\assets\\AssetsPackage\\GUI\\Animation\\bq_10\\skeleton.json": [
+      "e661d33a-1966-4d65-a667-d44d298ba77e@6c48a"
+    ],
+    "C:\\Users\\Admin\\Desktop\\yu\\前端-水鱼Cocos3.5.2-主开发版\\assets\\AssetsPackage\\GUI\\Animation\\bq_11\\skeleton.json": [
+      "0e2e9534-2359-401f-a410-7b73181295a8@6c48a"
+    ],
+    "C:\\Users\\Admin\\Desktop\\yu\\前端-水鱼Cocos3.5.2-主开发版\\assets\\AssetsPackage\\GUI\\Animation\\bq_12\\skeleton.json": [
+      "d87523fb-93ed-45e0-b3fb-a2ba5850cd25@6c48a"
+    ],
+    "C:\\Users\\Admin\\Desktop\\yu\\前端-水鱼Cocos3.5.2-主开发版\\assets\\AssetsPackage\\GUI\\Animation\\bq_2\\skeleton.json": [
+      "714da425-e5f1-46d0-84c8-e8983cc375d0@6c48a"
+    ],
+    "C:\\Users\\Admin\\Desktop\\yu\\前端-水鱼Cocos3.5.2-主开发版\\assets\\AssetsPackage\\GUI\\Animation\\bq_3\\skeleton.json": [
+      "90b03817-b726-4f5b-924b-fe25dbaa73ca@6c48a"
+    ],
+    "C:\\Users\\Admin\\Desktop\\yu\\前端-水鱼Cocos3.5.2-主开发版\\assets\\AssetsPackage\\GUI\\Animation\\bq_4\\skeleton.json": [
+      "5ef50c00-327f-486e-8c94-8a391f078437@6c48a"
+    ],
+    "C:\\Users\\Admin\\Desktop\\yu\\前端-水鱼Cocos3.5.2-主开发版\\assets\\AssetsPackage\\GUI\\Animation\\bq_5\\skeleton.json": [
+      "b3bc9b8b-5ca9-4ae1-995e-6560c94c3ec7@6c48a"
+    ],
+    "C:\\Users\\Admin\\Desktop\\yu\\前端-水鱼Cocos3.5.2-主开发版\\assets\\AssetsPackage\\GUI\\Animation\\bq_6\\skeleton.json": [
+      "1d8469a3-e5f4-430c-a2b3-21afdd79dd12@6c48a"
+    ],
+    "C:\\Users\\Admin\\Desktop\\yu\\前端-水鱼Cocos3.5.2-主开发版\\assets\\AssetsPackage\\GUI\\Animation\\bq_7\\skeleton.json": [
+      "dd1dd5b7-d96a-4f52-8ae8-8fbb4b4e6925@6c48a"
+    ],
+    "C:\\Users\\Admin\\Desktop\\yu\\前端-水鱼Cocos3.5.2-主开发版\\assets\\AssetsPackage\\GUI\\Animation\\bq_8\\skeleton.json": [
+      "ed33529a-a6e4-4e01-aa92-62dda299b1d5@6c48a"
+    ],
+    "C:\\Users\\Admin\\Desktop\\yu\\前端-水鱼Cocos3.5.2-主开发版\\assets\\AssetsPackage\\GUI\\Animation\\bq_9\\skeleton.json": [
+      "1b77b64b-0547-4bcc-8ad8-30cdf79dcf70@6c48a"
+    ],
+    "C:\\Users\\Admin\\Desktop\\yu\\前端-水鱼Cocos3.5.2-主开发版\\assets\\AssetsPackage\\GUI\\Animation\\win\\dzz_cj_wl.json": [
+      "0c14b03d-d888-4987-b148-da719df7f4df@6c48a"
+    ],
+    "C:\\Users\\Admin\\Desktop\\yu\\备份-微信登录-前端\\assets\\wdjb\\jb.mtl": [
+      "1baf0fc9-befa-459c-8bdd-af1a450a0319"
+    ],
+    "C:\\Users\\Admin\\Desktop\\yu\\备份-微信登录-前端\\assets\\AssetsPackage\\GUI\\Animation\\bq_1\\skeleton.json": [
+      "d70e22c9-8c6e-4f9e-b0c9-b0138c5a639a@6c48a"
+    ],
+    "C:\\Users\\Admin\\Desktop\\yu\\备份-微信登录-前端\\assets\\AssetsPackage\\GUI\\Animation\\bq_10\\skeleton.json": [
+      "e661d33a-1966-4d65-a667-d44d298ba77e@6c48a"
+    ],
+    "C:\\Users\\Admin\\Desktop\\yu\\备份-微信登录-前端\\assets\\AssetsPackage\\GUI\\Animation\\bq_11\\skeleton.json": [
+      "0e2e9534-2359-401f-a410-7b73181295a8@6c48a"
+    ],
+    "C:\\Users\\Admin\\Desktop\\yu\\备份-微信登录-前端\\assets\\AssetsPackage\\GUI\\Animation\\bq_12\\skeleton.json": [
+      "d87523fb-93ed-45e0-b3fb-a2ba5850cd25@6c48a"
+    ],
+    "C:\\Users\\Admin\\Desktop\\yu\\备份-微信登录-前端\\assets\\AssetsPackage\\GUI\\Animation\\bq_2\\skeleton.json": [
+      "714da425-e5f1-46d0-84c8-e8983cc375d0@6c48a"
+    ],
+    "C:\\Users\\Admin\\Desktop\\yu\\备份-微信登录-前端\\assets\\AssetsPackage\\GUI\\Animation\\bq_3\\skeleton.json": [
+      "90b03817-b726-4f5b-924b-fe25dbaa73ca@6c48a"
+    ],
+    "C:\\Users\\Admin\\Desktop\\yu\\备份-微信登录-前端\\assets\\AssetsPackage\\GUI\\Animation\\bq_4\\skeleton.json": [
+      "5ef50c00-327f-486e-8c94-8a391f078437@6c48a"
+    ],
+    "C:\\Users\\Admin\\Desktop\\yu\\备份-微信登录-前端\\assets\\AssetsPackage\\GUI\\Animation\\bq_5\\skeleton.json": [
+      "b3bc9b8b-5ca9-4ae1-995e-6560c94c3ec7@6c48a"
+    ],
+    "C:\\Users\\Admin\\Desktop\\yu\\备份-微信登录-前端\\assets\\AssetsPackage\\GUI\\Animation\\bq_6\\skeleton.json": [
+      "1d8469a3-e5f4-430c-a2b3-21afdd79dd12@6c48a"
+    ],
+    "C:\\Users\\Admin\\Desktop\\yu\\备份-微信登录-前端\\assets\\AssetsPackage\\GUI\\Animation\\bq_7\\skeleton.json": [
+      "dd1dd5b7-d96a-4f52-8ae8-8fbb4b4e6925@6c48a"
+    ],
+    "C:\\Users\\Admin\\Desktop\\yu\\备份-微信登录-前端\\assets\\AssetsPackage\\GUI\\Animation\\bq_8\\skeleton.json": [
+      "ed33529a-a6e4-4e01-aa92-62dda299b1d5@6c48a"
+    ],
+    "C:\\Users\\Admin\\Desktop\\yu\\备份-微信登录-前端\\assets\\AssetsPackage\\GUI\\Animation\\bq_9\\skeleton.json": [
+      "1b77b64b-0547-4bcc-8ad8-30cdf79dcf70@6c48a"
+    ],
+    "C:\\Users\\Admin\\Desktop\\yu\\备份-微信登录-前端\\assets\\AssetsPackage\\GUI\\Animation\\win\\dzz_cj_wl.json": [
+      "0c14b03d-d888-4987-b148-da719df7f4df@6c48a"
+    ],
+    "C:\\Users\\Admin\\Desktop\\weixin - 副本\\qianduan\\assets\\wdjb\\jb.mtl": [
+      "1baf0fc9-befa-459c-8bdd-af1a450a0319"
+    ],
+    "C:\\Users\\Admin\\Desktop\\weixin - 副本\\qianduan\\assets\\AssetsPackage\\GUI\\Animation\\bq_1\\skeleton.json": [
+      "d70e22c9-8c6e-4f9e-b0c9-b0138c5a639a@6c48a"
+    ],
+    "C:\\Users\\Admin\\Desktop\\weixin - 副本\\qianduan\\assets\\AssetsPackage\\GUI\\Animation\\bq_10\\skeleton.json": [
+      "e661d33a-1966-4d65-a667-d44d298ba77e@6c48a"
+    ],
+    "C:\\Users\\Admin\\Desktop\\weixin - 副本\\qianduan\\assets\\AssetsPackage\\GUI\\Animation\\bq_11\\skeleton.json": [
+      "0e2e9534-2359-401f-a410-7b73181295a8@6c48a"
+    ],
+    "C:\\Users\\Admin\\Desktop\\weixin - 副本\\qianduan\\assets\\AssetsPackage\\GUI\\Animation\\bq_12\\skeleton.json": [
+      "d87523fb-93ed-45e0-b3fb-a2ba5850cd25@6c48a"
+    ],
+    "C:\\Users\\Admin\\Desktop\\weixin - 副本\\qianduan\\assets\\AssetsPackage\\GUI\\Animation\\bq_2\\skeleton.json": [
+      "714da425-e5f1-46d0-84c8-e8983cc375d0@6c48a"
+    ],
+    "C:\\Users\\Admin\\Desktop\\weixin - 副本\\qianduan\\assets\\AssetsPackage\\GUI\\Animation\\bq_3\\skeleton.json": [
+      "90b03817-b726-4f5b-924b-fe25dbaa73ca@6c48a"
+    ],
+    "C:\\Users\\Admin\\Desktop\\weixin - 副本\\qianduan\\assets\\AssetsPackage\\GUI\\Animation\\bq_4\\skeleton.json": [
+      "5ef50c00-327f-486e-8c94-8a391f078437@6c48a"
+    ],
+    "C:\\Users\\Admin\\Desktop\\weixin - 副本\\qianduan\\assets\\AssetsPackage\\GUI\\Animation\\bq_5\\skeleton.json": [
+      "b3bc9b8b-5ca9-4ae1-995e-6560c94c3ec7@6c48a"
+    ],
+    "C:\\Users\\Admin\\Desktop\\weixin - 副本\\qianduan\\assets\\AssetsPackage\\GUI\\Animation\\bq_6\\skeleton.json": [
+      "1d8469a3-e5f4-430c-a2b3-21afdd79dd12@6c48a"
+    ],
+    "C:\\Users\\Admin\\Desktop\\weixin - 副本\\qianduan\\assets\\AssetsPackage\\GUI\\Animation\\bq_7\\skeleton.json": [
+      "dd1dd5b7-d96a-4f52-8ae8-8fbb4b4e6925@6c48a"
+    ],
+    "C:\\Users\\Admin\\Desktop\\weixin - 副本\\qianduan\\assets\\AssetsPackage\\GUI\\Animation\\bq_8\\skeleton.json": [
+      "ed33529a-a6e4-4e01-aa92-62dda299b1d5@6c48a"
+    ],
+    "C:\\Users\\Admin\\Desktop\\weixin - 副本\\qianduan\\assets\\AssetsPackage\\GUI\\Animation\\bq_9\\skeleton.json": [
+      "1b77b64b-0547-4bcc-8ad8-30cdf79dcf70@6c48a"
+    ],
+    "C:\\Users\\Admin\\Desktop\\weixin - 副本\\qianduan\\assets\\AssetsPackage\\GUI\\Animation\\win\\dzz_cj_wl.json": [
+      "0c14b03d-d888-4987-b148-da719df7f4df@6c48a"
+    ]
+  }
+}

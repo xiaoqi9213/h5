@@ -1,0 +1,30 @@
+{
+  "__type__": "cc.SpriteFrame",
+  "content": {
+    "name": "handle_show_menpai",
+    "atlas": "",
+    "rect": {
+      "x": 0,
+      "y": 2,
+      "width": 137,
+      "height": 72
+    },
+    "offset": {
+      "x": 0,
+      "y": -1
+    },
+    "originalSize": {
+      "width": 137,
+      "height": 74
+    },
+    "rotated": false,
+    "capInsets": [
+      0,
+      0,
+      0,
+      0
+    ],
+    "texture": "b7cecf55-9dab-46e5-b434-114f60bbda90@6c48a",
+    "packable": true
+  }
+}

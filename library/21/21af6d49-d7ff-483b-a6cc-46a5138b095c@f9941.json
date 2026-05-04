@@ -1,0 +1,30 @@
+{
+  "__type__": "cc.SpriteFrame",
+  "content": {
+    "name": "avatar_border_2",
+    "atlas": "",
+    "rect": {
+      "x": 2,
+      "y": 2,
+      "width": 158,
+      "height": 159
+    },
+    "offset": {
+      "x": 1,
+      "y": -1
+    },
+    "originalSize": {
+      "width": 160,
+      "height": 161
+    },
+    "rotated": false,
+    "capInsets": [
+      0,
+      0,
+      0,
+      0
+    ],
+    "texture": "21af6d49-d7ff-483b-a6cc-46a5138b095c@6c48a",
+    "packable": true
+  }
+}

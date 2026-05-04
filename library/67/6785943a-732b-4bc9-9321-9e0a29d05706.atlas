@@ -1,0 +1,139 @@
+
+skeleton.png
+size: 1024,1024
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+bang
+  rotate: false
+  xy: 446, 99
+  size: 152, 149
+  orig: 152, 149
+  offset: 0, 0
+  index: -1
+hao
+  rotate: false
+  xy: 600, 100
+  size: 148, 148
+  orig: 148, 148
+  offset: 0, 0
+  index: -1
+huabao
+  rotate: false
+  xy: 667, 521
+  size: 201, 208
+  orig: 201, 208
+  offset: 0, 0
+  index: -1
+huabao1
+  rotate: false
+  xy: 475, 503
+  size: 190, 226
+  orig: 190, 226
+  offset: 0, 0
+  index: -1
+liuhai1
+  rotate: false
+  xy: 647, 360
+  size: 127, 141
+  orig: 127, 141
+  offset: 0, 0
+  index: -1
+liuhai2
+  rotate: true
+  xy: 870, 505
+  size: 224, 103
+  orig: 224, 103
+  offset: 0, 0
+  index: -1
+liuhai3
+  rotate: true
+  xy: 287, 70
+  size: 215, 157
+  orig: 215, 157
+  offset: 0, 0
+  index: -1
+shou1
+  rotate: true
+  xy: 915, 347
+  size: 75, 53
+  orig: 75, 53
+  offset: 0, 0
+  index: -1
+shou2
+  rotate: true
+  xy: 975, 694
+  size: 35, 49
+  orig: 35, 49
+  offset: 0, 0
+  index: -1
+shou3
+  rotate: false
+  xy: 287, 14
+  size: 101, 54
+  orig: 101, 54
+  offset: 0, 0
+  index: -1
+tou
+  rotate: false
+  xy: 0, 287
+  size: 473, 728
+  orig: 473, 728
+  offset: 0, 0
+  index: -1
+toushi
+  rotate: false
+  xy: 776, 365
+  size: 137, 138
+  orig: 137, 138
+  offset: 0, 0
+  index: -1
+xing
+  rotate: false
+  xy: 475, 731
+  size: 522, 284
+  orig: 522, 284
+  offset: 0, 0
+  index: -1
+xing1
+  rotate: false
+  xy: 446, 53
+  size: 88, 44
+  orig: 88, 44
+  offset: 0, 0
+  index: -1
+xiuzi
+  rotate: false
+  xy: 390, 0
+  size: 53, 68
+  orig: 53, 68
+  offset: 0, 0
+  index: -1
+xiuzi2
+  rotate: false
+  xy: 915, 424
+  size: 56, 79
+  orig: 56, 79
+  offset: 0, 0
+  index: -1
+yan1
+  rotate: false
+  xy: 0, 0
+  size: 285, 285
+  orig: 285, 285
+  offset: 0, 0
+  index: -1
+yifu
+  rotate: false
+  xy: 475, 341
+  size: 170, 160
+  orig: 170, 160
+  offset: 0, 0
+  index: -1
+zuiba
+  rotate: false
+  xy: 475, 250
+  size: 175, 89
+  orig: 175, 89
+  offset: 0, 0
+  index: -1

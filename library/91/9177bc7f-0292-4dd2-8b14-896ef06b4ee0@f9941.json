@@ -1,0 +1,30 @@
+{
+  "__type__": "cc.SpriteFrame",
+  "content": {
+    "name": "clear_share_btn",
+    "atlas": "",
+    "rect": {
+      "x": 0,
+      "y": 1,
+      "width": 228,
+      "height": 80
+    },
+    "offset": {
+      "x": 0,
+      "y": -0.5
+    },
+    "originalSize": {
+      "width": 228,
+      "height": 81
+    },
+    "rotated": false,
+    "capInsets": [
+      0,
+      0,
+      0,
+      0
+    ],
+    "texture": "9177bc7f-0292-4dd2-8b14-896ef06b4ee0@6c48a",
+    "packable": true
+  }
+}

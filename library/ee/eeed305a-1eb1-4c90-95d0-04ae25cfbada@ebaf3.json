@@ -1,0 +1,30 @@
+{
+  "__type__": "cc.SpriteFrame",
+  "content": {
+    "name": "图层-72",
+    "atlas": "eeed305a-1eb1-4c90-95d0-04ae25cfbada",
+    "rect": {
+      "x": 941,
+      "y": 1,
+      "width": 58,
+      "height": 37
+    },
+    "offset": {
+      "x": 0,
+      "y": 0
+    },
+    "originalSize": {
+      "width": 58,
+      "height": 37
+    },
+    "rotated": true,
+    "capInsets": [
+      0,
+      0,
+      0,
+      0
+    ],
+    "texture": "b296562c-075c-4e63-8c6c-dbb6d8a6a3d4@6c48a",
+    "packable": true
+  }
+}

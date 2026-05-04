@@ -1,0 +1,30 @@
+{
+  "__type__": "cc.SpriteFrame",
+  "content": {
+    "name": "chat_line",
+    "atlas": "",
+    "rect": {
+      "x": 1,
+      "y": 1,
+      "width": 470,
+      "height": 4
+    },
+    "offset": {
+      "x": 0,
+      "y": 0
+    },
+    "originalSize": {
+      "width": 472,
+      "height": 6
+    },
+    "rotated": false,
+    "capInsets": [
+      0,
+      0,
+      0,
+      0
+    ],
+    "texture": "7bf1f149-434e-4120-a6ff-0b6778b900f4@6c48a",
+    "packable": true
+  }
+}

@@ -1,0 +1,30 @@
+{
+  "__type__": "cc.SpriteFrame",
+  "content": {
+    "name": "double_btn_text",
+    "atlas": "",
+    "rect": {
+      "x": 17,
+      "y": 0,
+      "width": 106,
+      "height": 56
+    },
+    "offset": {
+      "x": 0,
+      "y": 0
+    },
+    "originalSize": {
+      "width": 140,
+      "height": 56
+    },
+    "rotated": false,
+    "capInsets": [
+      0,
+      0,
+      0,
+      0
+    ],
+    "texture": "a6fccfbd-e9f9-44e9-b324-244e933010f4@6c48a",
+    "packable": true
+  }
+}

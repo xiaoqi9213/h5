@@ -1,0 +1,30 @@
+{
+  "__type__": "cc.SpriteFrame",
+  "content": {
+    "name": "handle_show_kai",
+    "atlas": "",
+    "rect": {
+      "x": 1,
+      "y": 0,
+      "width": 137,
+      "height": 75
+    },
+    "offset": {
+      "x": 0.5,
+      "y": 0
+    },
+    "originalSize": {
+      "width": 138,
+      "height": 75
+    },
+    "rotated": false,
+    "capInsets": [
+      0,
+      0,
+      0,
+      0
+    ],
+    "texture": "18496e21-fd6b-411a-8927-2a4935dd75df@6c48a",
+    "packable": true
+  }
+}

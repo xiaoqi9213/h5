@@ -1,0 +1,30 @@
+{
+  "__type__": "cc.SpriteFrame",
+  "content": {
+    "name": "close_btn",
+    "atlas": "",
+    "rect": {
+      "x": 0,
+      "y": 5,
+      "width": 83,
+      "height": 250
+    },
+    "offset": {
+      "x": 0,
+      "y": -2.5
+    },
+    "originalSize": {
+      "width": 83,
+      "height": 255
+    },
+    "rotated": false,
+    "capInsets": [
+      0,
+      0,
+      0,
+      0
+    ],
+    "texture": "78c77a45-3d72-4d43-8435-54d8d3dd6fc9@6c48a",
+    "packable": true
+  }
+}

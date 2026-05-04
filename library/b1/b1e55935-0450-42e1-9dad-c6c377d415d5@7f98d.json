@@ -1,0 +1,30 @@
+{
+  "__type__": "cc.SpriteFrame",
+  "content": {
+    "name": "warning",
+    "atlas": "b1e55935-0450-42e1-9dad-c6c377d415d5",
+    "rect": {
+      "x": 1283,
+      "y": 1,
+      "width": 649,
+      "height": 344
+    },
+    "offset": {
+      "x": 0,
+      "y": 0
+    },
+    "originalSize": {
+      "width": 649,
+      "height": 344
+    },
+    "rotated": false,
+    "capInsets": [
+      0,
+      0,
+      0,
+      0
+    ],
+    "texture": "ca450644-78be-4f27-9e88-cb4614a878d2@6c48a",
+    "packable": true
+  }
+}

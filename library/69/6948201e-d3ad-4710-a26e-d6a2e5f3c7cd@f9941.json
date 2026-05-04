@@ -1,0 +1,30 @@
+{
+  "__type__": "cc.SpriteFrame",
+  "content": {
+    "name": "clear_title",
+    "atlas": "",
+    "rect": {
+      "x": 1,
+      "y": 1,
+      "width": 1080,
+      "height": 459
+    },
+    "offset": {
+      "x": 0,
+      "y": -0.5
+    },
+    "originalSize": {
+      "width": 1082,
+      "height": 460
+    },
+    "rotated": false,
+    "capInsets": [
+      0,
+      0,
+      0,
+      0
+    ],
+    "texture": "6948201e-d3ad-4710-a26e-d6a2e5f3c7cd@6c48a",
+    "packable": true
+  }
+}

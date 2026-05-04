@@ -1,0 +1,30 @@
+{
+  "__type__": "cc.SpriteFrame",
+  "content": {
+    "name": "DLJM_gezi1-fbd952ca46",
+    "atlas": "e817869d-e23a-453e-8639-c62fca273d55",
+    "rect": {
+      "x": 1607,
+      "y": 962,
+      "width": 104,
+      "height": 188
+    },
+    "offset": {
+      "x": 0,
+      "y": 0
+    },
+    "originalSize": {
+      "width": 104,
+      "height": 188
+    },
+    "rotated": true,
+    "capInsets": [
+      0,
+      0,
+      0,
+      0
+    ],
+    "texture": "f5f0c240-9b6e-4e0c-9232-b8f1da4829e4@6c48a",
+    "packable": true
+  }
+}

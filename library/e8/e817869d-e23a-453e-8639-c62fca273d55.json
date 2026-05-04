@@ -1,0 +1,22 @@
+{
+  "__type__": "cc.SpriteAtlas",
+  "content": {
+    "name": "2",
+    "spriteFrames": [
+      "DLJM_gezi1-fbd952ca46",
+      "e817869d-e23a-453e-8639-c62fca273d55@8cdfa",
+      "DLJM_yun01-e0601297a9",
+      "e817869d-e23a-453e-8639-c62fca273d55@81ddc",
+      "DLJM_yun02-aeec46ccf7",
+      "e817869d-e23a-453e-8639-c62fca273d55@b0c5c",
+      "DLJM_yun03-a607cf252f",
+      "e817869d-e23a-453e-8639-c62fca273d55@bc23f",
+      "login_bg-4e8007ea2a",
+      "e817869d-e23a-453e-8639-c62fca273d55@914e4",
+      "微信图片_20220812112352",
+      "e817869d-e23a-453e-8639-c62fca273d55@79808",
+      "微信图片_20220812112358",
+      "e817869d-e23a-453e-8639-c62fca273d55@92d73"
+    ]
+  }
+}

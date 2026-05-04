@@ -1,0 +1,30 @@
+{
+  "__type__": "cc.SpriteFrame",
+  "content": {
+    "name": "skeleton",
+    "atlas": "",
+    "rect": {
+      "x": 1,
+      "y": 1,
+      "width": 998,
+      "height": 994
+    },
+    "offset": {
+      "x": -12,
+      "y": 14
+    },
+    "originalSize": {
+      "width": 1024,
+      "height": 1024
+    },
+    "rotated": false,
+    "capInsets": [
+      0,
+      0,
+      0,
+      0
+    ],
+    "texture": "ed33529a-a6e4-4e01-aa92-62dda299b1d5@6c48a",
+    "packable": true
+  }
+}

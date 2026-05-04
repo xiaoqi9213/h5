@@ -1,0 +1,30 @@
+{
+  "__type__": "cc.SpriteFrame",
+  "content": {
+    "name": "chat_btn",
+    "atlas": "",
+    "rect": {
+      "x": 5,
+      "y": 0,
+      "width": 72,
+      "height": 74
+    },
+    "offset": {
+      "x": 0,
+      "y": 0
+    },
+    "originalSize": {
+      "width": 82,
+      "height": 74
+    },
+    "rotated": false,
+    "capInsets": [
+      0,
+      0,
+      0,
+      0
+    ],
+    "texture": "a2ab18b9-2d1d-46ee-ad99-6c15977aa7fc@6c48a",
+    "packable": true
+  }
+}

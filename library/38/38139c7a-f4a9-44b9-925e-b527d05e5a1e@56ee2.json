@@ -1,0 +1,30 @@
+{
+  "__type__": "cc.SpriteFrame",
+  "content": {
+    "name": "yxtc",
+    "atlas": "38139c7a-f4a9-44b9-925e-b527d05e5a1e",
+    "rect": {
+      "x": 1,
+      "y": 1,
+      "width": 602,
+      "height": 373
+    },
+    "offset": {
+      "x": 0,
+      "y": 0
+    },
+    "originalSize": {
+      "width": 602,
+      "height": 373
+    },
+    "rotated": false,
+    "capInsets": [
+      0,
+      0,
+      0,
+      0
+    ],
+    "texture": "b95ae8ea-d7f3-4627-9fc3-aaafa918c960@6c48a",
+    "packable": true
+  }
+}

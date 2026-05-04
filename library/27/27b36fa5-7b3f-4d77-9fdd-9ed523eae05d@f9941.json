@@ -1,0 +1,30 @@
+{
+  "__type__": "cc.SpriteFrame",
+  "content": {
+    "name": "undouble_btn_text",
+    "atlas": "",
+    "rect": {
+      "x": 0,
+      "y": 0,
+      "width": 140,
+      "height": 56
+    },
+    "offset": {
+      "x": 0,
+      "y": 0
+    },
+    "originalSize": {
+      "width": 140,
+      "height": 56
+    },
+    "rotated": false,
+    "capInsets": [
+      0,
+      0,
+      0,
+      0
+    ],
+    "texture": "27b36fa5-7b3f-4d77-9fdd-9ed523eae05d@6c48a",
+    "packable": true
+  }
+}

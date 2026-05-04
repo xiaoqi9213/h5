@@ -1,0 +1,30 @@
+{
+  "__type__": "cc.SpriteFrame",
+  "content": {
+    "name": "lose_score_num_0",
+    "atlas": "",
+    "rect": {
+      "x": 1,
+      "y": 1,
+      "width": 223,
+      "height": 166
+    },
+    "offset": {
+      "x": -7.5,
+      "y": 16
+    },
+    "originalSize": {
+      "width": 240,
+      "height": 200
+    },
+    "rotated": false,
+    "capInsets": [
+      0,
+      0,
+      0,
+      0
+    ],
+    "texture": "75e742a4-747d-4eb4-97ae-15a089407792@6c48a",
+    "packable": true
+  }
+}

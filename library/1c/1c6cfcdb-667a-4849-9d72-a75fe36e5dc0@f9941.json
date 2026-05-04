@@ -1,0 +1,30 @@
+{
+  "__type__": "cc.SpriteFrame",
+  "content": {
+    "name": "switch_open",
+    "atlas": "",
+    "rect": {
+      "x": 1,
+      "y": 1,
+      "width": 136,
+      "height": 39
+    },
+    "offset": {
+      "x": 0,
+      "y": 0
+    },
+    "originalSize": {
+      "width": 138,
+      "height": 41
+    },
+    "rotated": false,
+    "capInsets": [
+      23,
+      18,
+      26,
+      18
+    ],
+    "texture": "1c6cfcdb-667a-4849-9d72-a75fe36e5dc0@6c48a",
+    "packable": true
+  }
+}
